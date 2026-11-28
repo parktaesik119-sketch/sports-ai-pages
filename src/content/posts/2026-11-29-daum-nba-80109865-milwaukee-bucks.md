@@ -19,7 +19,7 @@ summary: "밀워키 벅스와 오클라호마시티 썬더는 현재 전력 차�
 homeRecent: "[{\"date\":\"26.11.26\",\"home\":\"밀워키 벅스\",\"away\":\"브루클린 네츠\",\"score\":\"97-104\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"토론토 랩터스\",\"away\":\"밀워키 벅스\",\"score\":\"111-116\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"필라델피아 76ers\",\"away\":\"밀워키 벅스\",\"score\":\"132-129\",\"result\":\"🔴패\"},{\"date\":\"26.11.20\",\"home\":\"밀워키 벅스\",\"away\":\"포틀랜드 트레일블레이저스\",\"score\":\"114-124\",\"result\":\"🔴패\"},{\"date\":\"26.11.19\",\"home\":\"마이애미 히트\",\"away\":\"밀워키 벅스\",\"score\":\"137-130\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.26\",\"home\":\"오클라호마시티 썬더\",\"away\":\"미네소타 팀버울브스\",\"score\":\"106-113\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"인디애나 페이서스\",\"away\":\"오클라호마시티 썬더\",\"score\":\"125-120\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"마이애미 히트\",\"away\":\"오클라호마시티 썬더\",\"score\":\"123-113\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"오클라호마시티 썬더\",\"away\":\"뉴올리언스 펠리컨스\",\"score\":\"126-120\",\"result\":\"🟢승\"},{\"date\":\"26.11.19\",\"home\":\"오클라호마시티 썬더\",\"away\":\"애틀랜타 호크스\",\"score\":\"112-117\",\"result\":\"🔴패\"}]"
 injuryHome: "Kasparas Jakucionis[주요](Out) | Jaime Jaquez Jr.[주요](Out) | Tyler Herro[주요](Out - Soreness) | Kyle Kuzma[주요](Out - Soreness)"
-injuryAway: "Nikola Topic[주요](Out - Strain) | Aday Mara[주요](Out - Bruise) | Jaylin Williams[주요](Out - Spasms) | Jalen Williams[주요](Out - Fracture) | Thomas Sorber[주요](Out)"
+injuryAway: "Jaylin Williams[주요](Out - Spasms) | Nikola Topic[주요](Out - Strain) | Aday Mara[주요](Out - Bruise) | Jalen Williams[주요](Out - Fracture) | Thomas Sorber[주요](Out)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
