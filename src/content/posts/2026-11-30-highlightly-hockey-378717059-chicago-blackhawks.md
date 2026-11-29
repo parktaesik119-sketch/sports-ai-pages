@@ -19,7 +19,7 @@ summary: "시카고 블랙호크스는 최근 3연승으로 분위기를 끌어�
 homeRecent: "[{\"date\":\"26.11.26\",\"home\":\"시애틀 크라켄\",\"away\":\"시카고 블랙호크스\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"밴쿠버 카넉스\",\"away\":\"시카고 블랙호크스\",\"score\":\"3-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"캘거리 플레임스\",\"away\":\"시카고 블랙호크스\",\"score\":\"3-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"시카고 블랙호크스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"2-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.18\",\"home\":\"시카고 블랙호크스\",\"away\":\"토론토 메이플 리프스\",\"score\":\"6-3\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"미네소타 와일드\",\"away\":\"콜로라도 애벌랜치\",\"score\":\"3-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"미네소타 와일드\",\"away\":\"유타 매머드\",\"score\":\"3-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"산호세 샤크스\",\"away\":\"미네소타 와일드\",\"score\":\"2-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"밴쿠버 카넉스\",\"away\":\"미네소타 와일드\",\"score\":\"4-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.20\",\"home\":\"캘거리 플레임스\",\"away\":\"미네소타 와일드\",\"score\":\"1-4\",\"result\":\"🟢승\"}]"
 injuryHome: "Tyler Bertuzzi[주요](Out) | Jordan Greenway[주요](Out) | Patrick Kane[주요](Injured Reserve) | Connor Bedard[주요](Injured Reserve) | Bowen Byram[주요](Injured Reserve)"
-injuryAway: "Olli Maatta[주요](Injured Reserve) | Quinn Hughes[주요](Injured Reserve)"
+injuryAway: "Danila Yurov[주요](Out) | Olli Maatta[주요](Injured Reserve) | Quinn Hughes[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 S. Knight|https://a.espncdn.com/i/headshots/mlb/players/full/4565234.png\"]"
 awayLineup: "[\"선발투수 J. Wallstedt|https://a.espncdn.com/i/headshots/mlb/players/full/4874737.png\"]"
 homeFormation: ""
