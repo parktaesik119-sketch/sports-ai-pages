@@ -19,7 +19,7 @@ summary: "골든스테이트 워리어스는 홈에서 안정적인 운영을 �
 homeRecent: "[{\"date\":\"26.11.28\",\"home\":\"포틀랜드 트레일블레이저스\",\"away\":\"골든스테이트 워리어스\",\"score\":\"116-94\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"골든스테이트 워리어스\",\"away\":\"새크라멘토 킹스\",\"score\":\"129-110\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"골든스테이트 워리어스\",\"away\":\"보스턴 셀틱스\",\"score\":\"88-87\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"멤피스 그리즐리\",\"away\":\"골든스테이트 워리어스\",\"score\":\"126-98\",\"result\":\"🔴패\"},{\"date\":\"26.11.19\",\"home\":\"댈러스 매버릭스\",\"away\":\"골든스테이트 워리어스\",\"score\":\"116-94\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"LA 클리퍼스\",\"away\":\"뉴올리언스 펠리컨스\",\"score\":\"104-105\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"멤피스 그리즐리\",\"away\":\"LA 클리퍼스\",\"score\":\"115-97\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"휴스턴 로키츠\",\"away\":\"LA 클리퍼스\",\"score\":\"116-104\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"댈러스 매버릭스\",\"away\":\"LA 클리퍼스\",\"score\":\"110-100\",\"result\":\"🔴패\"},{\"date\":\"26.11.20\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"LA 클리퍼스\",\"score\":\"124-112\",\"result\":\"🔴패\"}]"
 injuryHome: "Gui Santos[경미](Day-To-Day - Soreness) | Stephen Curry[주요](Out) | Kristaps Porzingis[주요](Out) | Moses Moody[주요](Out - Surgery) | Jimmy Butler III[주요](Out - Surgery)"
-injuryAway: "Yanic Konan Niederhauser[경미](Day-To-Day) | Bradley Beal[주요](Out - Inflammation) | Jordan Miller[주요](Out - Surgery)"
+injuryAway: "Yanic Konan Niederhauser[주요](Out - Soreness) | Bradley Beal[주요](Out - Inflammation) | Jordan Miller[주요](Out - Surgery)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
