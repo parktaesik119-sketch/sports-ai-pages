@@ -19,7 +19,7 @@ summary: "뉴욕 닉스는 최근 10경기에서 7승 3패로 평균 107.5득점
 homeRecent: "[{\"date\":\"26.11.28\",\"home\":\"뉴욕 닉스\",\"away\":\"마이애미 히트\",\"score\":\"105-108\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"뉴욕 닉스\",\"away\":\"클리블랜드 캐벌리어스\",\"score\":\"121-102\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"뉴욕 닉스\",\"away\":\"인디애나 페이서스\",\"score\":\"113-106\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"뉴욕 닉스\",\"away\":\"포틀랜드 트레일블레이저스\",\"score\":\"97-96\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"미네소타 팀버울브스\",\"away\":\"뉴욕 닉스\",\"score\":\"99-102\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"보스턴 셀틱스\",\"away\":\"애틀랜타 호크스\",\"score\":\"86-87\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"애틀랜타 호크스\",\"away\":\"디트로이트 피스톤스\",\"score\":\"107-97\",\"result\":\"🟢승\"},{\"date\":\"26.11.21\",\"home\":\"애틀랜타 호크스\",\"away\":\"샬럿 호네츠\",\"score\":\"111-97\",\"result\":\"🟢승\"},{\"date\":\"26.11.19\",\"home\":\"오클라호마시티 썬더\",\"away\":\"애틀랜타 호크스\",\"score\":\"112-117\",\"result\":\"🟢승\"},{\"date\":\"26.11.16\",\"home\":\"밀워키 벅스\",\"away\":\"애틀랜타 호크스\",\"score\":\"106-113\",\"result\":\"🟢승\"}]"
 injuryHome: "Andre Drummond[주요](Out - Not Specified) | Jordan Clarkson[주요](Out - Plantar Fasciitis) | Josh Hart[경미](Day-To-Day) | Miles McBride[주요](Out - Soreness) | OG Anunoby[주요](Out - Soreness)"
-injuryAway: "Jock Landale[주요](Out - Inflammation) | Asa Newell[주요](Out) | CJ McCollum[주요](Out - Strain) | Mouhamed Gueye[주요](Out - Fracture) | Henri Veesaar[주요](Out)"
+injuryAway: "Jock Landale[주요](Out - Sprain) | Asa Newell[주요](Out) | CJ McCollum[주요](Out - Strain) | Mouhamed Gueye[주요](Out - Fracture) | Henri Veesaar[주요](Out)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
