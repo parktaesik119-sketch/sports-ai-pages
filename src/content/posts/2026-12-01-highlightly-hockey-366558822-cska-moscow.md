@@ -1,6 +1,6 @@
 ---
 title: "CSFA 모스크바 vs 쿤룬 하키분석·승부예측 (12월 1일) - 픽천국"
-date: "2026-11-30T16:30:00.000Z"
+date: 2026-11-30T16:30:00.000Z
 description: "CSFA 모스크바 vs 쿤룬 하키분석: CSFA 모스크바는 전반적인 전력에서 쿤룬을 압도하는 모습입니다. 득점력에서 큰 차이가 보이며 특히 홈 구장에서의 안정감이 돋… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-highlightly-hockey-366558822-2026-12-01-cska-moscow"
 category: "hockey"

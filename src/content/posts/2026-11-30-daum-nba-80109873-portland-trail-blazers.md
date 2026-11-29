@@ -1,6 +1,6 @@
 ---
 title: "포틀랜드 트레일블레이저스 vs 뉴올리언스 펠리컨스 농구분석·승부예측 (11월 30일) - 픽천국"
-date: "2026-11-29T23:00:00.000Z"
+date: 2026-11-29T23:00:00.000Z
 description: "포틀랜드 트레일블레이저스 vs 뉴올리언스 펠리컨스 농구분석: 3+ sentences, polite, no \"시즌\", no forbidden source-mention phrases, no… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-daum-nba-80109873-2026-11-30-portland-trail-blazers"
 category: "basketball"
