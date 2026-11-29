@@ -19,7 +19,7 @@ summary: "디트로이트 피스톤스는 앞선 26경기 16승 10패로 승률 
 homeRecent: "[{\"date\":\"26.11.28\",\"home\":\"디트로이트 피스톤스\",\"away\":\"밀워키 벅스\",\"score\":\"113-98\",\"result\":\"🟢승\"},{\"date\":\"26.11.25\",\"home\":\"올랜도 매직\",\"away\":\"디트로이트 피스톤스\",\"score\":\"86-104\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"애틀랜타 호크스\",\"away\":\"디트로이트 피스톤스\",\"score\":\"107-97\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"디트로이트 피스톤스\",\"away\":\"토론토 랩터스\",\"score\":\"102-105\",\"result\":\"🔴패\"},{\"date\":\"26.11.19\",\"home\":\"뉴올리언스 펠리컨스\",\"away\":\"디트로이트 피스톤스\",\"score\":\"109-122\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.29\",\"home\":\"워싱턴 위저즈\",\"away\":\"올랜도 매직\",\"score\":\"91-116\",\"result\":\"🟢승\"},{\"date\":\"26.11.25\",\"home\":\"올랜도 매직\",\"away\":\"디트로이트 피스톤스\",\"score\":\"86-104\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"워싱턴 위저즈\",\"away\":\"올랜도 매직\",\"score\":\"116-96\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"브루클린 네츠\",\"away\":\"올랜도 매직\",\"score\":\"111-113\",\"result\":\"🟢승\"},{\"date\":\"26.11.19\",\"home\":\"올랜도 매직\",\"away\":\"필라델피아 76ers\",\"score\":\"116-121\",\"result\":\"🔴패\"}]"
 injuryHome: "Duncan Robinson[주요](Out - Strain) | Jalen Duren[주요](Out - Strain) | Cade Cunningham[주요](Out) | Ebuka Okorie[주요](Out - Strain) | Taurean Prince[주요](Out - Surgery)"
-injuryAway: "Izaiyah Nelson[주요](Out - Surgery) | Jonathan Isaac[주요](Out - Not Specified) | Noah Penda[주요](Out - Strain) | Paolo Banchero[주요](Out - Sprain) | Kevin Porter Jr.[주요](Out)"
+injuryAway: "Paolo Banchero[주요](Out - Sprain) | Izaiyah Nelson[주요](Out - Surgery) | Jonathan Isaac[주요](Out - Not Specified) | Noah Penda[주요](Out - Strain) | Kevin Porter Jr.[주요](Out)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
