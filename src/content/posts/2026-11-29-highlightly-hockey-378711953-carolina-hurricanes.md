@@ -19,7 +19,7 @@ summary: "캐롤라이나 허리케인스는 최근 흐름과 전체 전적 모�
 homeRecent: "[{\"date\":\"26.11.26\",\"home\":\"탬파베이 라이트닝\",\"away\":\"캐롤라이나 허리케인스\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"뉴욕 레인저스\",\"away\":\"캐롤라이나 허리케인스\",\"score\":\"2-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"에드먼턴 오일러스\",\"score\":\"7-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"1-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.15\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"시애틀 크라켄\",\"score\":\"5-1\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"탬파베이 라이트닝\",\"away\":\"오타와 세너터스\",\"score\":\"2-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"플로리다 팬더스\",\"away\":\"오타와 세너터스\",\"score\":\"5-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"오타와 세너터스\",\"away\":\"캘거리 플레임스\",\"score\":\"2-1\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"오타와 세너터스\",\"away\":\"LA 킹스\",\"score\":\"4-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"오타와 세너터스\",\"away\":\"필라델피아 플라이어스\",\"score\":\"5-6\",\"result\":\"🔴패\"}]"
 injuryHome: "Nikolaj Ehlers[경미](Day-To-Day)"
-injuryAway: "Warren Foegele[주요](Injured Reserve) | William Eklund[주요](Injured Reserve)"
+injuryAway: "William Eklund[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 P. Kochetkov|https://a.espncdn.com/i/headshots/mlb/players/full/4565259.png\"]"
 awayLineup: "[\"선발투수 S. Ersson|https://a.espncdn.com/i/headshots/mlb/players/full/4587815.png\"]"
 homeFormation: ""
