@@ -19,7 +19,7 @@ summary: "CD Extremadura는 최근 10경기에서 6승을 거두며 2.9득점의
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"CD Extremadura\",\"away\":\"Cacereño\",\"score\":\"3-1\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"Ponferradina\",\"away\":\"CD Extremadura\",\"score\":\"2-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.15\",\"home\":\"CD Extremadura\",\"away\":\"Pontevedra\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.07\",\"home\":\"Real Avilés CF\",\"away\":\"CD Extremadura\",\"score\":\"5-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.02\",\"home\":\"CD Extremadura\",\"away\":\"Unionistas de Salamanca\",\"score\":\"3-0\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"레알 베티스\",\"away\":\"라요 바예카노\",\"score\":\"0-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.25\",\"home\":\"슬로반 브라티슬라바\",\"away\":\"레알 베티스\",\"score\":\"0-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"세비야\",\"away\":\"레알 베티스\",\"score\":\"1-1\",\"result\":\"🟡무\"},{\"date\":\"26.11.13\",\"home\":\"Navalcarnero\",\"away\":\"레알 베티스\",\"score\":\"2-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.08\",\"home\":\"엘체\",\"away\":\"레알 베티스\",\"score\":\"0-2\",\"result\":\"🟢승\"}]"
 injuryHome: "없음"
-injuryAway: "Giovani Lo Celso (무릎 부상)|Dani Ceballos (등 부상)"
+injuryAway: "Giovani Lo Celso[주요](무릎 부상 - 복귀예정 Mid December 2026) | Dani Ceballos[주요](등 부상 - 복귀예정 Early December 2026)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
