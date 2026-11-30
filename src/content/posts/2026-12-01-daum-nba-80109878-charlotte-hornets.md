@@ -19,7 +19,7 @@ summary: "샬럿 호네츠는 최근 16경기에서 3승 13패로 승률 19%에 
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"샬럿 호네츠\",\"away\":\"브루클린 네츠\",\"score\":\"116-118\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"샬럿 호네츠\",\"away\":\"시카고 불스\",\"score\":\"105-107\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"샬럿 호네츠\",\"away\":\"멤피스 그리즐리\",\"score\":\"111-117\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"애틀랜타 호크스\",\"away\":\"샬럿 호네츠\",\"score\":\"111-97\",\"result\":\"🔴패\"},{\"date\":\"26.11.18\",\"home\":\"LA 레이커스\",\"away\":\"샬럿 호네츠\",\"score\":\"118-114\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.29\",\"home\":\"워싱턴 위저즈\",\"away\":\"올랜도 매직\",\"score\":\"91-116\",\"result\":\"🔴패\"},{\"date\":\"26.11.25\",\"home\":\"워싱턴 위저즈\",\"away\":\"보스턴 셀틱스\",\"score\":\"116-131\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"워싱턴 위저즈\",\"away\":\"올랜도 매직\",\"score\":\"116-96\",\"result\":\"🟢승\"},{\"date\":\"26.11.21\",\"home\":\"시카고 불스\",\"away\":\"워싱턴 위저즈\",\"score\":\"94-98\",\"result\":\"🟢승\"},{\"date\":\"26.11.19\",\"home\":\"토론토 랩터스\",\"away\":\"워싱턴 위저즈\",\"score\":\"99-103\",\"result\":\"🟢승\"}]"
 injuryHome: "Dennis Schroder[주요](Out - Strain) | Kon Knueppel[주요](Out - Strain)"
-injuryAway: "Felix Okpara[주요](Suspension) | Tristan Vukcevic[주요](Out - Pinched Nerve) | Reece Beekman[주요](Out) | Justin Champagnie[주요](Out - Not Specified) | Jamir Watkins[주요](Out - Surgery)"
+injuryAway: "Felix Okpara[주요](Suspension) | Tristan Vukcevic[주요](Out - Pinched Nerve) | Justin Champagnie[주요](Out - Not Specified) | Jamir Watkins[주요](Out - Surgery)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
