@@ -76,6 +76,14 @@ const TEAM_NAME_MAP = {
   "Valencia": "발렌시아",
   "Villarreal": "비야레알",
 
+  // ===== 🇪🇸 코파 델 레이 (Copa del Rey) =====
+  "Numancia": "누만시아",
+  "Reus": "레우스",
+  "CE Europa": "CE 에우로파",
+  "Antequera": "안테케라",
+  "Cartagena": "카르타헤나",
+  "CD Extremadura": "CD 엑스트레마두라",
+
   // ===== 🇩🇪 분데스리가 (Bundesliga) =====
   "Hamburger SV": "함부르크",
   "SV Elversberg": "엘버스베르크",

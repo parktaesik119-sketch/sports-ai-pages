@@ -99,7 +99,10 @@ async function main() {
         const { league, country, matches } = leagues[leagueKey];
         // league 필드가 없던 글은 리그 소제목 없이 경기 목록만
         if (!league) return matches.join('\n');
-        const leagueLabel = country ? `${country} ${league}` : league;
+        const displayLeague = league === 'K League 2 - Promotion Play-offs - Semi-finals'
+          ? 'K League 2 - Semi-final'
+          : league;
+        const leagueLabel = country ? `${country} ${displayLeague}` : displayLeague;
         return [`<b>${leagueLabel}</b>`, ...matches].join('\n');
       });
       return [`<b>${sportLabel}</b>`, leagueBlocks.join('\n\n')].join('\n');
