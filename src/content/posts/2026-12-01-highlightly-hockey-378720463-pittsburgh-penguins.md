@@ -19,7 +19,7 @@ summary: "피츠버그 펭귄스가 최근 2경기에서 연승을 거두며 반
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"피츠버그 펭귄스\",\"away\":\"토론토 메이플 리프스\",\"score\":\"3-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"버펄로 세이버스\",\"away\":\"피츠버그 펭귄스\",\"score\":\"3-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"피츠버그 펭귄스\",\"away\":\"캘거리 플레임스\",\"score\":\"3-6\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"댈러스 스타스\",\"away\":\"피츠버그 펭귄스\",\"score\":\"1-0\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"내슈빌 프레데터스\",\"away\":\"피츠버그 펭귄스\",\"score\":\"4-3\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"콜럼버스 블루재킷츠\",\"away\":\"디트로이트 레드윙스\",\"score\":\"0-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"콜럼버스 블루재킷츠\",\"away\":\"뉴저지 데블스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"뉴저지 데블스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"3-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"토론토 메이플 리프스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"3-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"시카고 블랙호크스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"2-4\",\"result\":\"🟢승\"}]"
 injuryHome: "Rickard Rakell[경미](Day-To-Day) | Egor Chinakhov[주요](Injured Reserve) | Bryan Rust[주요](Injured Reserve) | Nick Robertson[주요](Injured Reserve - Not Specified) | Elmer Soderblom[주요](Injured Reserve)"
-injuryAway: "Denton Mateychuk[경미](Day-To-Day)"
+injuryAway: "Denton Mateychuk[주요](Out)"
 homeLineup: "[\"선발투수 A. Silovs|https://a.espncdn.com/i/headshots/mlb/players/full/4576894.png\"]"
 awayLineup: "[\"선발투수 C. Talbot|https://a.espncdn.com/i/headshots/mlb/players/full/5734.png\"]"
 homeFormation: ""
