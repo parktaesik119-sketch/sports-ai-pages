@@ -1,6 +1,6 @@
 ---
 title: "CD Extremadura vs 레알 베티스 축구분석·승부예측 (12월 2일) - 픽천국"
-date: "2026-12-01T20:00:00.000Z"
+date: 2026-12-01T20:00:00.000Z
 description: "CD Extremadura vs 레알 베티스 축구분석: CD Extremadura는 최근 10경기에서 6승을 거두며 2.9득점의 공격력을 보여주고 있습니다. 반면 레알 베티스는 32… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-fotmob-1000024666-2026-12-02-cd-extremadura"
 category: "soccer"

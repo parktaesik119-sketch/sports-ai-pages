@@ -1,6 +1,6 @@
 ---
 title: "유타 매머드 vs 몬트리올 캐네이디언스 하키분석·승부예측 (12월 1일) - 픽천국"
-date: "2026-12-01T02:30:00.000Z"
+date: 2026-12-01T02:30:00.000Z
 description: "유타 매머드 vs 몬트리올 캐네이디언스 하키분석: 유타 매머드 and CF 몽레알 Canadiens both sit on a 49% win rate, so the overall… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-highlightly-hockey-378723016-2026-12-01-utah-mammoth"
 category: "hockey"
