@@ -19,7 +19,7 @@ summary: "전력 비교를 보면 뉴올리언스 펠리컨스가 새크라멘�
 homeRecent: "[{\"date\":\"26.11.26\",\"home\":\"골든스테이트 워리어스\",\"away\":\"새크라멘토 킹스\",\"score\":\"129-110\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"새크라멘토 킹스\",\"away\":\"샌안토니오 스퍼스\",\"score\":\"107-123\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"새크라멘토 킹스\",\"away\":\"보스턴 셀틱스\",\"score\":\"97-96\",\"result\":\"🟢승\"},{\"date\":\"26.11.21\",\"home\":\"LA 레이커스\",\"away\":\"새크라멘토 킹스\",\"score\":\"106-104\",\"result\":\"🔴패\"},{\"date\":\"26.11.19\",\"home\":\"새크라멘토 킹스\",\"away\":\"피닉스 선즈\",\"score\":\"107-128\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"LA 클리퍼스\",\"away\":\"뉴올리언스 펠리컨스\",\"score\":\"104-105\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"뉴올리언스 펠리컨스\",\"away\":\"피닉스 선즈\",\"score\":\"119-123\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"뉴올리언스 펠리컨스\",\"score\":\"114-91\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"오클라호마시티 썬더\",\"away\":\"뉴올리언스 펠리컨스\",\"score\":\"126-120\",\"result\":\"🔴패\"},{\"date\":\"26.11.19\",\"home\":\"뉴올리언스 펠리컨스\",\"away\":\"디트로이트 피스톤스\",\"score\":\"109-122\",\"result\":\"🔴패\"}]"
 injuryHome: "Zach LaVine[경미](Day-To-Day - Soreness) | Ben Simmons[주요](Out - Surgery)"
-injuryAway: "Trey Murphy III[주요](Out) | Bennedict Mathurin[주요](Out - Plantar Fasciitis) | Julian Reese[경미](Day-To-Day) | Dejounte Murray[주요](Out)"
+injuryAway: "Bennedict Mathurin[주요](Out - Plantar Fasciitis) | Herbert Jones[주요](Out - Tendinitis) | Yves Missi[주요](Out - Soreness) | Trey Murphy III[주요](Out) | Julian Reese[경미](Day-To-Day)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
