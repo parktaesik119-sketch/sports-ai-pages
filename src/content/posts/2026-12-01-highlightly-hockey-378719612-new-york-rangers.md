@@ -19,7 +19,7 @@ summary: "캐롤라이나 허리케인스는 현재 리그순위 1위로, 45경�
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"뉴욕 레인저스\",\"away\":\"캘거리 플레임스\",\"score\":\"1-0\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"시카고 블랙호크스\",\"away\":\"뉴욕 레인저스\",\"score\":\"2-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"버펄로 세이버스\",\"away\":\"뉴욕 레인저스\",\"score\":\"5-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"뉴욕 레인저스\",\"away\":\"캐롤라이나 허리케인스\",\"score\":\"2-5\",\"result\":\"🔴패\"},{\"date\":\"26.11.17\",\"home\":\"뉴욕 레인저스\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"3-1\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.29\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"오타와 세너터스\",\"score\":\"3-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"탬파베이 라이트닝\",\"away\":\"캐롤라이나 허리케인스\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"뉴욕 레인저스\",\"away\":\"캐롤라이나 허리케인스\",\"score\":\"2-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"에드먼턴 오일러스\",\"score\":\"7-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"1-2\",\"result\":\"🔴패\"}]"
 injuryHome: "Pavel Dorofeyev[주요](Injured Reserve) | Gabe Perreault[주요](Injured Reserve) | Alberts Smits[주요](Injured Reserve) | Joe Veleno[주요](Injured Reserve) | Aidan Thompson[주요](Injured Reserve - Not Specified)"
-injuryAway: "Nikolaj Ehlers[경미](Day-To-Day)"
+injuryAway: "Logan Stankoven[경미](Day-To-Day) | Nikolaj Ehlers[경미](Day-To-Day)"
 homeLineup: "[\"선발투수 D. Garand|https://a.espncdn.com/i/headshots/mlb/players/full/4697705.png\"]"
 awayLineup: "[\"선발투수 P. Kochetkov|https://a.espncdn.com/i/headshots/mlb/players/full/4565259.png\"]"
 homeFormation: ""
