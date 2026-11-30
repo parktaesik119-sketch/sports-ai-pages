@@ -19,7 +19,7 @@ summary: "전력 비교를 보면 미네소타 팀버울브스가 최근 평균 
 homeRecent: "[{\"date\":\"26.11.26\",\"home\":\"골든스테이트 워리어스\",\"away\":\"새크라멘토 킹스\",\"score\":\"129-110\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"새크라멘토 킹스\",\"away\":\"샌안토니오 스퍼스\",\"score\":\"107-123\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"새크라멘토 킹스\",\"away\":\"보스턴 셀틱스\",\"score\":\"97-96\",\"result\":\"🟢승\"},{\"date\":\"26.11.21\",\"home\":\"LA 레이커스\",\"away\":\"새크라멘토 킹스\",\"score\":\"106-104\",\"result\":\"🔴패\"},{\"date\":\"26.11.19\",\"home\":\"새크라멘토 킹스\",\"away\":\"피닉스 선즈\",\"score\":\"107-128\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"미네소타 팀버울브스\",\"away\":\"멤피스 그리즐리\",\"score\":\"109-114\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"오클라호마시티 썬더\",\"away\":\"미네소타 팀버울브스\",\"score\":\"106-113\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"미네소타 팀버울브스\",\"away\":\"브루클린 네츠\",\"score\":\"142-116\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"미네소타 팀버울브스\",\"away\":\"멤피스 그리즐리\",\"score\":\"104-95\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"미네소타 팀버울브스\",\"away\":\"뉴욕 닉스\",\"score\":\"99-102\",\"result\":\"🔴패\"}]"
 injuryHome: "Zach LaVine[주요](Out - Soreness) | Maxime Raynaud[주요](Out - Dislocated) | Ben Simmons[주요](Out - Surgery)"
-injuryAway: "Jaylen Clark[주요](Out - Strain) | Rocco Zikarsky[경미](Day-To-Day - Sprain) | Rudy Gobert[경미](Day-To-Day - Soreness) | LaMelo Ball[주요](Out) | Donte DiVincenzo[주요](Out - Surgery)"
+injuryAway: "Jaylen Clark[주요](Out - Strain) | Rocco Zikarsky[경미](Day-To-Day - Sprain) | LaMelo Ball[주요](Out) | Donte DiVincenzo[주요](Out - Surgery) | Anthony Edwards[주요](Out - Surgery)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
