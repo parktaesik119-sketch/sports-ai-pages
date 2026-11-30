@@ -19,7 +19,7 @@ summary: "두 팀의 전력 차이를 보면 댈러스 매버릭스가 최근 5�
 homeRecent: "[{\"date\":\"26.11.28\",\"home\":\"피닉스 선즈\",\"away\":\"댈러스 매버릭스\",\"score\":\"109-113\",\"result\":\"🟢승\"},{\"date\":\"26.11.25\",\"home\":\"덴버 너기츠\",\"away\":\"댈러스 매버릭스\",\"score\":\"101-120\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"유타 재즈\",\"away\":\"댈러스 매버릭스\",\"score\":\"114-116\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"댈러스 매버릭스\",\"away\":\"LA 클리퍼스\",\"score\":\"110-100\",\"result\":\"🟢승\"},{\"date\":\"26.11.19\",\"home\":\"댈러스 매버릭스\",\"away\":\"골든스테이트 워리어스\",\"score\":\"116-94\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.30\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"보스턴 셀틱스\",\"score\":\"126-105\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"보스턴 셀틱스\",\"away\":\"애틀랜타 호크스\",\"score\":\"86-87\",\"result\":\"🔴패\"},{\"date\":\"26.11.25\",\"home\":\"워싱턴 위저즈\",\"away\":\"보스턴 셀틱스\",\"score\":\"116-131\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"골든스테이트 워리어스\",\"away\":\"보스턴 셀틱스\",\"score\":\"88-87\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"새크라멘토 킹스\",\"away\":\"보스턴 셀틱스\",\"score\":\"97-96\",\"result\":\"🔴패\"}]"
 injuryHome: "Daniel Gafford[경미](Day-To-Day - Stinger) | Caleb Martin[경미](Day-To-Day - Sprain) | Tobi Lawal[주요](Out - Strain) | Dereck Lively II[주요](Out - Surgery) | Sergio de Larrea[주요](Out - Strain)"
-injuryAway: "Mitchell Robinson[주요](Out)"
+injuryAway: "Mitchell Robinson[주요](Out) | Paul George[주요](Out)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
