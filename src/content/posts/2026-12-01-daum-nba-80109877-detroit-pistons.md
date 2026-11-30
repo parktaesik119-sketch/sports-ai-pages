@@ -19,7 +19,7 @@ summary: "두 팀 모두 최근 10경기에서 6승 4패를 기록하며 승률�
 homeRecent: "[{\"date\":\"26.11.30\",\"home\":\"디트로이트 피스톤스\",\"away\":\"올랜도 매직\",\"score\":\"101-108\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"디트로이트 피스톤스\",\"away\":\"밀워키 벅스\",\"score\":\"113-98\",\"result\":\"🟢승\"},{\"date\":\"26.11.25\",\"home\":\"올랜도 매직\",\"away\":\"디트로이트 피스톤스\",\"score\":\"86-104\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"애틀랜타 호크스\",\"away\":\"디트로이트 피스톤스\",\"score\":\"107-97\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"디트로이트 피스톤스\",\"away\":\"토론토 랩터스\",\"score\":\"102-105\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.30\",\"home\":\"토론토 랩터스\",\"away\":\"덴버 너기츠\",\"score\":\"118-105\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"유타 재즈\",\"away\":\"덴버 너기츠\",\"score\":\"107-120\",\"result\":\"🟢승\"},{\"date\":\"26.11.25\",\"home\":\"덴버 너기츠\",\"away\":\"댈러스 매버릭스\",\"score\":\"101-120\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"시카고 불스\",\"away\":\"덴버 너기츠\",\"score\":\"145-151\",\"result\":\"🟢승\"},{\"date\":\"26.11.21\",\"home\":\"덴버 너기츠\",\"away\":\"휴스턴 로키츠\",\"score\":\"133-124\",\"result\":\"🟢승\"}]"
 injuryHome: "Paul Reed[경미](Day-To-Day - Sprain) | Kevin Huerter[경미](Day-To-Day - Bruise) | Duncan Robinson[주요](Out - Strain) | Jalen Duren[주요](Out - Strain) | Cade Cunningham[주요](Out)"
-injuryAway: "Aaron Gordon[주요](Out) | Christian Braun[주요](Out) | Jamal Murray[주요](Out) | DeMar DeRozan[주요](Out - Spasms) | Spencer Jones[주요](Out - Sprain)"
+injuryAway: "DeMar DeRozan[주요](Out - Spasms) | Aaron Gordon[주요](Out) | Christian Braun[주요](Out) | Jamal Murray[주요](Out) | Spencer Jones[주요](Out - Sprain)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
