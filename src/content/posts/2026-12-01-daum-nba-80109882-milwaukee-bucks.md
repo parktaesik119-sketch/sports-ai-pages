@@ -19,7 +19,7 @@ summary: "전력 비교를 보면 샌안토니오 스퍼스가 앞선 41경기 2
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"밀워키 벅스\",\"away\":\"오클라호마시티 썬더\",\"score\":\"119-111\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"디트로이트 피스톤스\",\"away\":\"밀워키 벅스\",\"score\":\"113-98\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"밀워키 벅스\",\"away\":\"브루클린 네츠\",\"score\":\"97-104\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"토론토 랩터스\",\"away\":\"밀워키 벅스\",\"score\":\"111-116\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"필라델피아 76ers\",\"away\":\"밀워키 벅스\",\"score\":\"132-129\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.30\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"보스턴 셀틱스\",\"score\":\"126-105\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"LA 레이커스\",\"score\":\"99-96\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"포틀랜드 트레일블레이저스\",\"away\":\"샌안토니오 스퍼스\",\"score\":\"116-111\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"새크라멘토 킹스\",\"away\":\"샌안토니오 스퍼스\",\"score\":\"107-123\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"뉴올리언스 펠리컨스\",\"score\":\"114-91\",\"result\":\"🟢승\"}]"
 injuryHome: "Kasparas Jakucionis[주요](Out) | Jaime Jaquez Jr.[경미](Day-To-Day) | Myles Turner[주요](Out - Sprain)"
-injuryAway: "Keldon Johnson[경미](Day-To-Day - Soreness) | Dylan Harper[주요](Out) | Victor Wembanyama[주요](Out) | Tobias Harris[주요](Out - Strain) | Jayden Quaintance[주요](Out - Surgery)"
+injuryAway: "Dylan Harper[주요](Out) | Victor Wembanyama[주요](Out) | Tobias Harris[주요](Out - Strain) | Jayden Quaintance[주요](Out - Surgery)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
