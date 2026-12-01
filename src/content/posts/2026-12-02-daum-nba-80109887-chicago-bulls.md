@@ -19,7 +19,7 @@ summary: "시카고 불스와 뉴욕 닉스는 최근 두 차례 맞대결에서
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"시카고 불스\",\"away\":\"인디애나 페이서스\",\"score\":\"108-107\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"샬럿 호네츠\",\"away\":\"시카고 불스\",\"score\":\"105-107\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"시카고 불스\",\"away\":\"클리블랜드 캐벌리어스\",\"score\":\"122-108\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"시카고 불스\",\"away\":\"덴버 너기츠\",\"score\":\"145-151\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"시카고 불스\",\"away\":\"워싱턴 위저즈\",\"score\":\"94-98\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.30\",\"home\":\"뉴욕 닉스\",\"away\":\"애틀랜타 호크스\",\"score\":\"108-132\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"뉴욕 닉스\",\"away\":\"마이애미 히트\",\"score\":\"105-108\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"뉴욕 닉스\",\"away\":\"클리블랜드 캐벌리어스\",\"score\":\"121-102\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"뉴욕 닉스\",\"away\":\"인디애나 페이서스\",\"score\":\"113-106\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"뉴욕 닉스\",\"away\":\"포틀랜드 트레일블레이저스\",\"score\":\"97-96\",\"result\":\"🟢승\"}]"
 injuryHome: "Leonard Miller[경미](Day-To-Day - Soreness) | Norman Powell[주요](Out - Strain) | Caleb Wilson[주요](Out)"
-injuryAway: "Jordan Clarkson[주요](Out) | Josh Hart[주요](Out) | Andre Drummond[주요](Out - Not Specified)"
+injuryAway: "Josh Hart[주요](Out) | Jordan Clarkson[주요](Out) | Andre Drummond[주요](Out - Not Specified)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
