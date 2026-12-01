@@ -19,7 +19,7 @@ summary: "전반적인 전력 흐름에서는 홈팀보다 원정팀이 우위�
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"피츠버그 펭귄스\",\"away\":\"토론토 메이플 리프스\",\"score\":\"3-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"보스턴 브루인스\",\"away\":\"토론토 메이플 리프스\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"뉴욕 아일런더스\",\"away\":\"토론토 메이플 리프스\",\"score\":\"2-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"토론토 메이플 리프스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"3-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.20\",\"home\":\"토론토 메이플 리프스\",\"away\":\"LA 킹스\",\"score\":\"3-4\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.29\",\"home\":\"필라델피아 플라이어스\",\"away\":\"뉴욕 아일런더스\",\"score\":\"1-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"필라델피아 플라이어스\",\"away\":\"밴쿠버 카넉스\",\"score\":\"5-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"워싱턴 캐피털스\",\"away\":\"필라델피아 플라이어스\",\"score\":\"7-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"몬트리올 캐네이디언스\",\"away\":\"필라델피아 플라이어스\",\"score\":\"3-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"오타와 세너터스\",\"away\":\"필라델피아 플라이어스\",\"score\":\"5-6\",\"result\":\"🟢승\"}]"
 injuryHome: "Chris Tanev[주요](Injured Reserve) | Cole McWard[주요](Injured Reserve) | Miles Wood[주요](Injured Reserve) | Marshall Rifai[주요](Injured Reserve) | Max Domi[주요](Injured Reserve - Surgery)"
-injuryAway: "Nikita Grebenkin[주요](Injured Reserve)"
+injuryAway: "없음"
 homeLineup: "[\"선발투수 A. Stolarz|https://a.espncdn.com/i/headshots/mlb/players/full/3067313.png\"]"
 awayLineup: "[\"선발투수 D. Vladar|https://a.espncdn.com/i/headshots/mlb/players/full/3942459.png\"]"
 homeFormation: ""
