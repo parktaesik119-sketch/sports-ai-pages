@@ -19,7 +19,7 @@ summary: "필라델피아 플라이어스는 평균 득점 2.3점으로 전반�
 homeRecent: "[{\"date\":\"26.11.28\",\"home\":\"필라델피아 플라이어스\",\"away\":\"밴쿠버 카넉스\",\"score\":\"5-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"워싱턴 캐피털스\",\"away\":\"필라델피아 플라이어스\",\"score\":\"7-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"몬트리올 캐네이디언스\",\"away\":\"필라델피아 플라이어스\",\"score\":\"3-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"오타와 세너터스\",\"away\":\"필라델피아 플라이어스\",\"score\":\"5-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.18\",\"home\":\"필라델피아 플라이어스\",\"away\":\"버펄로 세이버스\",\"score\":\"4-3\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.26\",\"home\":\"뉴욕 아일런더스\",\"away\":\"세인트루이스 블루스\",\"score\":\"3-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"뉴욕 아일런더스\",\"away\":\"토론토 메이플 리프스\",\"score\":\"2-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"디트로이트 레드윙스\",\"away\":\"뉴욕 아일런더스\",\"score\":\"2-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"위니펙 제츠\",\"away\":\"뉴욕 아일런더스\",\"score\":\"4-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.18\",\"home\":\"뉴욕 아일런더스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"5-1\",\"result\":\"🟢승\"}]"
 injuryHome: "Nikita Grebenkin[주요](Injured Reserve)"
-injuryAway: "Anthony Duclair[주요](Injured Reserve) | Kyle Palmieri[주요](Injured Reserve) | Ryan Pulock[주요](Out)"
+injuryAway: "Anthony Duclair[주요](Injured Reserve) | Kyle Palmieri[주요](Injured Reserve) | Ryan Pulock[주요](Out) | Alexander Romanov[주요](Injured Reserve - Surgery)"
 homeLineup: "[\"선발투수 J. Woll|https://a.espncdn.com/i/headshots/mlb/players/full/4271575.png\"]"
 awayLineup: "[\"선발투수 I. Sorokin|https://a.espncdn.com/i/headshots/mlb/players/full/3151981.png\"]"
 homeFormation: ""
