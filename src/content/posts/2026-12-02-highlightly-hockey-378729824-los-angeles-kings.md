@@ -1,6 +1,6 @@
 ---
 title: "LA 킹스 vs 베가스 골든나이츠 하키분석·승부예측 (12월 2일) - 픽천국"
-date: "2026-12-02T03:00:00.000Z"
+date: 2026-12-02T03:00:00.000Z
 description: "LA 킹스 vs 베가스 골든나이츠 하키분석: 3+ sentences, honorific style, no \"season\", no source-exposure phrases… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-highlightly-hockey-378729824-2026-12-02-los-angeles-kings"
 category: "hockey"

@@ -1,6 +1,6 @@
 ---
 title: "현대캐피탈 vs OK저축은행 배구분석·승부예측 (12월 2일) - 픽천국"
-date: "2026-12-02T10:00:00.000Z"
+date: 2026-12-02T10:00:00.000Z
 description: "현대캐피탈 vs OK저축은행 배구분석: 현대캐피탈은 10경기 6승 4패와 2.2세트의 평균 득점으로 안정적 공수 밸런스를 갖춘 팀이고, OK저축은행은 9경기 3승 6… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-daum-vl-80108265-2026-12-02-hyundai-capital-skywalkers"
 category: "volleyball"

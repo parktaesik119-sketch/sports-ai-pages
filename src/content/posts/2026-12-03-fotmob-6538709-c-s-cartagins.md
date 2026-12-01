@@ -1,6 +1,6 @@
 ---
 title: "C.S. Cartaginés vs LD Alajuelense 축구분석·승부예측 (12월 3일) - 픽천국"
-date: "2026-12-03T01:00:00.000Z"
+date: 2026-12-03T01:00:00.000Z
 description: "C.S. Cartaginés vs LD Alajuelense 축구분석: C.S. 카르타헤네스는 승률 57%로 LD 알라후엘렌세의 승률 48%보다 앞서 있고, 최근 10경기에서도 7승 2무 1패로 훨… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-fotmob-6538709-2026-12-03-c-s-cartagins"
 category: "soccer"

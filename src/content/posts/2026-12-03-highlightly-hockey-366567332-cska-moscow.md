@@ -1,6 +1,6 @@
 ---
 title: "CSFA 모스크바 vs 체레포베츠 하키분석·승부예측 (12월 3일) - 픽천국"
-date: "2026-12-02T16:30:00.000Z"
+date: 2026-12-02T16:30:00.000Z
 description: "CSFA 모스크바 vs 체레포베츠 하키분석: CSFA 모스크바는 전체 66경기에서 42승 18패로 승률 64%를 기록하고 있으며, 체레포베츠의 44경기 23승 20패 승률… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-highlightly-hockey-366567332-2026-12-03-cska-moscow"
 category: "hockey"

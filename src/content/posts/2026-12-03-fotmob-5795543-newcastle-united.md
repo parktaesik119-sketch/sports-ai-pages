@@ -1,6 +1,6 @@
 ---
 title: "뉴캐슬 vs 맨체스터 유나이티드 축구분석·승부예측 (12월 3일) - 픽천국"
-date: "2026-12-02T20:15:00.000Z"
+date: 2026-12-02T20:15:00.000Z
 description: "뉴캐슬 vs 맨체스터 유나이티드 축구분석: 3+ sentences, polite, friendly, explain power gap, goal/defense flow, … 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-fotmob-5795543-2026-12-03-newcastle-united"
 category: "soccer"
