@@ -19,7 +19,7 @@ summary: "양 팀의 전력 차이는 확연히 드러나며 미네소타 팀버
 homeRecent: "[{\"date\":\"26.11.30\",\"home\":\"골든스테이트 워리어스\",\"away\":\"LA 클리퍼스\",\"score\":\"105-103\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"LA 클리퍼스\",\"away\":\"뉴올리언스 펠리컨스\",\"score\":\"104-105\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"멤피스 그리즐리\",\"away\":\"LA 클리퍼스\",\"score\":\"115-97\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"휴스턴 로키츠\",\"away\":\"LA 클리퍼스\",\"score\":\"116-104\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"댈러스 매버릭스\",\"away\":\"LA 클리퍼스\",\"score\":\"110-100\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.30\",\"home\":\"새크라멘토 킹스\",\"away\":\"미네소타 팀버울브스\",\"score\":\"98-116\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"미네소타 팀버울브스\",\"away\":\"멤피스 그리즐리\",\"score\":\"109-114\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"오클라호마시티 썬더\",\"away\":\"미네소타 팀버울브스\",\"score\":\"106-113\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"미네소타 팀버울브스\",\"away\":\"브루클린 네츠\",\"score\":\"142-116\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"미네소타 팀버울브스\",\"away\":\"멤피스 그리즐리\",\"score\":\"104-95\",\"result\":\"🟢승\"}]"
 injuryHome: "Yanic Konan Niederhauser[경미](Day-To-Day - Soreness) | Bradley Beal[주요](Out - Inflammation) | Jordan Miller[주요](Out - Surgery)"
-injuryAway: "LaMelo Ball[주요](Out) | Jaylen Clark[주요](Out - Strain) | Donte DiVincenzo[주요](Out - Surgery) | Anthony Edwards[주요](Out - Surgery)"
+injuryAway: "LaMelo Ball[주요](Out - Sprain) | Jaylen Clark[주요](Out - Strain) | Donte DiVincenzo[주요](Out - Surgery) | Anthony Edwards[주요](Out - Surgery)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""

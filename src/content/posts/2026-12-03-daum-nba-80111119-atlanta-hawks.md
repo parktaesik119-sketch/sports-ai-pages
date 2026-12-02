@@ -19,7 +19,7 @@ summary: "두 팀의 전력 비교를 보면 애틀랜타 호크스가 승률 64
 homeRecent: "[{\"date\":\"26.11.30\",\"home\":\"뉴욕 닉스\",\"away\":\"애틀랜타 호크스\",\"score\":\"108-132\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"보스턴 셀틱스\",\"away\":\"애틀랜타 호크스\",\"score\":\"86-87\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"애틀랜타 호크스\",\"away\":\"디트로이트 피스톤스\",\"score\":\"107-97\",\"result\":\"🟢승\"},{\"date\":\"26.11.21\",\"home\":\"애틀랜타 호크스\",\"away\":\"샬럿 호네츠\",\"score\":\"111-97\",\"result\":\"🟢승\"},{\"date\":\"26.11.19\",\"home\":\"오클라호마시티 썬더\",\"away\":\"애틀랜타 호크스\",\"score\":\"112-117\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.29\",\"home\":\"시카고 불스\",\"away\":\"인디애나 페이서스\",\"score\":\"108-107\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"인디애나 페이서스\",\"away\":\"필라델피아 76ers\",\"score\":\"87-111\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"인디애나 페이서스\",\"away\":\"오클라호마시티 썬더\",\"score\":\"125-120\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"뉴욕 닉스\",\"away\":\"인디애나 페이서스\",\"score\":\"113-106\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"클리블랜드 캐벌리어스\",\"away\":\"인디애나 페이서스\",\"score\":\"128-119\",\"result\":\"🔴패\"}]"
 injuryHome: "Jock Landale[주요](Out - Sprain) | Asa Newell[주요](Out) | CJ McCollum[주요](Out - Strain) | Mouhamed Gueye[주요](Out - Fracture) | Henri Veesaar[주요](Out)"
-injuryAway: "Tyrese Haliburton[주요](Out) | Johnny Furphy[주요](Out - Surgery) | Ben Sheppard[주요](Out)"
+injuryAway: "Johnny Furphy[주요](Out - Surgery) | Tyrese Haliburton[주요](Out) | Ben Sheppard[주요](Out)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
