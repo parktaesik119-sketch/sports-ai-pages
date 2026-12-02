@@ -1153598,8 +1153598,8 @@
     "away": "Woori Card WON",
     "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/13/1004_300300.png",
     "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/13/1009_300300.png",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 1,
+    "awayScore": 3
   },
   {
     "id": "daum-wvl-80108401",
@@ -1153611,8 +1153611,8 @@
     "away": "Hyundai E&C Hillstate",
     "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/13/2004_300300.png",
     "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/13/2001_300300.png",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 3,
+    "awayScore": 1
   },
   {
     "id": "fotmob-6560039",
@@ -1153962,8 +1153962,8 @@
     "away": "Barys Astana",
     "homeLogo": "https://highlightly.net/hockey/images/teams/330972.png",
     "awayLogo": "https://highlightly.net/hockey/images/teams/315654.png",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 1,
+    "awayScore": 2
   },
   {
     "id": "fotmob-1000018635",
@@ -1154113,13 +1154113,13 @@
     "sport": "hockey",
     "country": "Russia",
     "league": "KHL",
-    "date": "2026-12-01T15:00:00.000Z",
+    "date": "2026-12-01T15:30:00.000Z",
     "home": "Lada",
     "away": "Tractor Chelyabinsk",
     "homeLogo": null,
     "awayLogo": "https://highlightly.net/hockey/images/teams/330121.png",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 0,
+    "awayScore": 4
   },
   {
     "id": "fotmob-6831648",
@@ -1154209,8 +1154209,8 @@
     "away": "Salavat Ufa",
     "homeLogo": "https://highlightly.net/hockey/images/teams/314803.png",
     "awayLogo": "https://highlightly.net/hockey/images/teams/326717.png",
-    "homeScore": null,
-    "awayScore": null
+    "homeScore": 0,
+    "awayScore": 2
   },
   {
     "id": "fotmob-5760540",
@@ -1157710,6 +1157710,19 @@
     "awayScore": null
   },
   {
+    "id": "highlightly-hockey-378731526",
+    "sport": "hockey",
+    "country": "USA",
+    "league": "NHL",
+    "date": "2026-12-03T00:30:00.000Z",
+    "home": "Montreal Canadiens",
+    "away": "Tampa Bay Lightning",
+    "homeLogo": "https://highlightly.net/hockey/images/teams/586272.png",
+    "awayLogo": "https://highlightly.net/hockey/images/teams/595633.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
     "id": "fotmob-6538709",
     "sport": "soccer",
     "country": "International",
@@ -1157827,6 +1157840,19 @@
     "awayScore": null
   },
   {
+    "id": "highlightly-hockey-378732377",
+    "sport": "hockey",
+    "country": "USA",
+    "league": "NHL",
+    "date": "2026-12-03T01:00:00.000Z",
+    "home": "St. Louis Blues",
+    "away": "Pittsburgh Penguins",
+    "homeLogo": "https://highlightly.net/hockey/images/teams/594782.png",
+    "awayLogo": "https://highlightly.net/hockey/images/teams/593080.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
     "id": "fotmob-6833997",
     "sport": "soccer",
     "country": "United States",
@@ -1157875,6 +1157901,19 @@
     "away": "Sacramento Kings",
     "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/12/21_300300.png",
     "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/12/23_300300.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "highlightly-hockey-378733228",
+    "sport": "hockey",
+    "country": "USA",
+    "league": "NHL",
+    "date": "2026-12-03T02:30:00.000Z",
+    "home": "Utah Mammoth",
+    "away": "Winnipeg Jets",
+    "homeLogo": null,
+    "awayLogo": "https://highlightly.net/hockey/images/teams/599888.png",
     "homeScore": null,
     "awayScore": null
   },
@@ -1158243,6 +1158282,32 @@
     "awayScore": null
   },
   {
+    "id": "highlightly-hockey-366569885",
+    "sport": "hockey",
+    "country": "Russia",
+    "league": "KHL",
+    "date": "2026-12-03T14:00:00.000Z",
+    "home": "Yekaterinburg",
+    "away": "Tractor Chelyabinsk",
+    "homeLogo": "https://highlightly.net/hockey/images/teams/330972.png",
+    "awayLogo": "https://highlightly.net/hockey/images/teams/330121.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "highlightly-hockey-366569034",
+    "sport": "hockey",
+    "country": "Russia",
+    "league": "KHL",
+    "date": "2026-12-03T14:00:00.000Z",
+    "home": "Magnitogorsk",
+    "away": "SKA St. Petersburg",
+    "homeLogo": "https://highlightly.net/hockey/images/teams/1266221.png",
+    "awayLogo": "https://highlightly.net/hockey/images/teams/325866.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
     "id": "fotmob-6028640",
     "sport": "soccer",
     "country": "Iraq",
@@ -1158295,6 +1158360,32 @@
     "awayScore": null
   },
   {
+    "id": "daum-nba-80109902",
+    "sport": "basketball",
+    "country": "USA",
+    "league": "NBA",
+    "date": "2026-12-04T00:30:00.000Z",
+    "home": "Miami Heat",
+    "away": "Washington Wizards",
+    "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/12/14_300300.png",
+    "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/12/27_300300.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "daum-nba-80109903",
+    "sport": "basketball",
+    "country": "USA",
+    "league": "NBA",
+    "date": "2026-12-04T01:00:00.000Z",
+    "home": "Chicago Bulls",
+    "away": "Cleveland Cavaliers",
+    "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/12/4_300300.png",
+    "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/12/5_300300.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
     "id": "highlightly-hockey-378741738",
     "sport": "hockey",
     "country": "USA",
@@ -1158304,6 +1158395,84 @@
     "away": "Dallas Stars",
     "homeLogo": "https://highlightly.net/hockey/images/teams/1222820.png",
     "awayLogo": "https://highlightly.net/hockey/images/teams/580315.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "daum-nba-80109905",
+    "sport": "basketball",
+    "country": "USA",
+    "league": "NBA",
+    "date": "2026-12-04T03:00:00.000Z",
+    "home": "Portland Trail Blazers",
+    "away": "Utah Jazz",
+    "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/12/22_300300.png",
+    "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/12/26_300300.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "daum-kbl-80109260",
+    "sport": "basketball",
+    "country": "South Korea",
+    "league": "KBL",
+    "date": "2026-12-04T10:00:00.000Z",
+    "home": "KCC Egis",
+    "away": "Samsung Thunders",
+    "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/10/60_300300.png",
+    "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/10/35_300300.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "daum-kbl-80109261",
+    "sport": "basketball",
+    "country": "South Korea",
+    "league": "KBL",
+    "date": "2026-12-04T10:00:00.000Z",
+    "home": "Suwon KT",
+    "away": "Ulsan Hyundai Mobis",
+    "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/10/06_300300.png",
+    "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/10/10_300300.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "daum-wkbl-80110905",
+    "sport": "basketball",
+    "country": "South Korea",
+    "league": "WKBL W",
+    "date": "2026-12-04T10:00:00.000Z",
+    "home": "Samsung Blue Minx",
+    "away": "Woori Bank WON",
+    "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/9999/519_300300.png",
+    "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/9999/525_300300.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "daum-vl-80108267",
+    "sport": "volleyball",
+    "country": "South Korea",
+    "league": "KOVO",
+    "date": "2026-12-04T10:00:00.000Z",
+    "home": "Samsung Fire Bluefangs",
+    "away": "KB Insurance Stars",
+    "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/13/1002_300300.png",
+    "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/13/1004_300300.png",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "id": "daum-wvl-80108404",
+    "sport": "volleyball",
+    "country": "South Korea",
+    "league": "WKOVO W",
+    "date": "2026-12-04T10:00:00.000Z",
+    "home": "SOOP Supers",
+    "away": "Heungkuk Life Pink Spiders",
+    "homeLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/13/2008_300300.png",
+    "awayLogo": "https://t1.daumcdn.net/media/img-section/sports13/logo/team/13/2004_300300.png",
     "homeScore": null,
     "awayScore": null
   }
