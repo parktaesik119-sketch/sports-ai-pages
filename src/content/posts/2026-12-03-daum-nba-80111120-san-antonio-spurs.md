@@ -19,7 +19,7 @@ summary: "샌안토니오 스퍼스는 최근 10경기에서 7승 3패로 승률
 homeRecent: "[{\"date\":\"26.12.01\",\"home\":\"밀워키 벅스\",\"away\":\"샌안토니오 스퍼스\",\"score\":\"132-125\",\"result\":\"🔴패\"},{\"date\":\"26.11.30\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"보스턴 셀틱스\",\"score\":\"126-105\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"LA 레이커스\",\"score\":\"99-96\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"포틀랜드 트레일블레이저스\",\"away\":\"샌안토니오 스퍼스\",\"score\":\"116-111\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"새크라멘토 킹스\",\"away\":\"샌안토니오 스퍼스\",\"score\":\"107-123\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.30\",\"home\":\"토론토 랩터스\",\"away\":\"덴버 너기츠\",\"score\":\"118-105\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"토론토 랩터스\",\"away\":\"브루클린 네츠\",\"score\":\"124-100\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"토론토 랩터스\",\"away\":\"밀워키 벅스\",\"score\":\"111-116\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"디트로이트 피스톤스\",\"away\":\"토론토 랩터스\",\"score\":\"102-105\",\"result\":\"🟢승\"},{\"date\":\"26.11.19\",\"home\":\"토론토 랩터스\",\"away\":\"워싱턴 위저즈\",\"score\":\"99-103\",\"result\":\"🔴패\"}]"
 injuryHome: "Stephon Castle[주요](Out) | Julian Champagnie[경미](Day-To-Day) | Tobias Harris[주요](Out - Strain) | Jayden Quaintance[주요](Out - Surgery)"
-injuryAway: "Scottie Barnes[경미](Day-To-Day) | Kawhi Leonard[주요](Out - Inflammation) | RJ Barrett[주요](Out - Strain)"
+injuryAway: "Kawhi Leonard[주요](Out - Inflammation) | RJ Barrett[주요](Out - Strain)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
