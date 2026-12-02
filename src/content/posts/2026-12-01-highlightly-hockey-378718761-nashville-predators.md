@@ -19,7 +19,7 @@ summary: "내슈빌 프레데터스와 오타와 세너터스의 전력 비교�
 homeRecent: "[{\"date\":\"26.11.28\",\"home\":\"내슈빌 프레데터스\",\"away\":\"유타 매머드\",\"score\":\"5-6\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"댈러스 스타스\",\"away\":\"내슈빌 프레데터스\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"내슈빌 프레데터스\",\"away\":\"피츠버그 펭귄스\",\"score\":\"4-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.18\",\"home\":\"미네소타 와일드\",\"away\":\"내슈빌 프레데터스\",\"score\":\"7-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.16\",\"home\":\"산호세 샤크스\",\"away\":\"내슈빌 프레데터스\",\"score\":\"4-2\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"탬파베이 라이트닝\",\"away\":\"오타와 세너터스\",\"score\":\"2-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"플로리다 팬더스\",\"away\":\"오타와 세너터스\",\"score\":\"5-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"오타와 세너터스\",\"away\":\"캘거리 플레임스\",\"score\":\"2-1\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"오타와 세너터스\",\"away\":\"LA 킹스\",\"score\":\"4-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.20\",\"home\":\"오타와 세너터스\",\"away\":\"필라델피아 플라이어스\",\"score\":\"5-6\",\"result\":\"🔴패\"}]"
 injuryHome: "없음"
-injuryAway: "William Eklund[주요](Injured Reserve) | Warren Foegele[주요](Injured Reserve)"
+injuryAway: "William Eklund[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 J. Saros|https://a.espncdn.com/i/headshots/mlb/players/full/3042109.png\"]"
 awayLineup: "[\"선발투수 L. Ullmark|https://a.espncdn.com/i/headshots/mlb/players/full/3069285.png\"]"
 homeFormation: ""
