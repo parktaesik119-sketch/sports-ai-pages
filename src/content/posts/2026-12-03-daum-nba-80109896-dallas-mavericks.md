@@ -1,6 +1,6 @@
 ---
 title: "댈러스 매버릭스 vs 올랜도 매직 농구분석·승부예측 (12월 3일) - 픽천국"
-date: "2026-12-03T01:00:00.000Z"
+date: 2026-12-03T01:00:00.000Z
 description: "댈러스 매버릭스 vs 올랜도 매직 농구분석: 3+ sentences, polite style, don't use the word \"season\", don't mention… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-daum-nba-80109896-2026-12-03-dallas-mavericks"
 category: "basketball"
