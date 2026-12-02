@@ -19,7 +19,7 @@ summary: "필라델피아 76ers가 최근 10경기 8승 2패로 흐름이 살아
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"휴스턴 로키츠\",\"away\":\"필라델피아 76ers\",\"score\":\"131-93\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"인디애나 페이서스\",\"away\":\"필라델피아 76ers\",\"score\":\"87-111\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"필라델피아 76ers\",\"away\":\"마이애미 히트\",\"score\":\"111-104\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"필라델피아 76ers\",\"away\":\"포틀랜드 트레일블레이저스\",\"score\":\"111-128\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"필라델피아 76ers\",\"away\":\"밀워키 벅스\",\"score\":\"132-129\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.01\",\"home\":\"디트로이트 피스톤스\",\"away\":\"덴버 너기츠\",\"score\":\"112-99\",\"result\":\"🔴패\"},{\"date\":\"26.11.30\",\"home\":\"토론토 랩터스\",\"away\":\"덴버 너기츠\",\"score\":\"118-105\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"유타 재즈\",\"away\":\"덴버 너기츠\",\"score\":\"107-120\",\"result\":\"🟢승\"},{\"date\":\"26.11.25\",\"home\":\"덴버 너기츠\",\"away\":\"댈러스 매버릭스\",\"score\":\"101-120\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"시카고 불스\",\"away\":\"덴버 너기츠\",\"score\":\"145-151\",\"result\":\"🟢승\"}]"
 injuryHome: "LeBron James[주요](Out) | Dominick Barlow[주요](Out) | Dean Wade[주요](Out) | Jaylen Brown[주요](Out) | Joel Embiid[주요](Out)"
-injuryAway: "Christian Braun[경미](Day-To-Day) | Spencer Jones[주요](Out - Sprain)"
+injuryAway: "Spencer Jones[주요](Out - Sprain)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
