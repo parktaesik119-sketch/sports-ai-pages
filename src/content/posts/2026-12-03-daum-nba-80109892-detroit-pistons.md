@@ -19,7 +19,7 @@ summary: "멤피스 그리즐리스는 리그순위 5위와 67%의 승률, +175.
 homeRecent: "[{\"date\":\"26.12.01\",\"home\":\"디트로이트 피스톤스\",\"away\":\"덴버 너기츠\",\"score\":\"112-99\",\"result\":\"🟢승\"},{\"date\":\"26.11.30\",\"home\":\"디트로이트 피스톤스\",\"away\":\"올랜도 매직\",\"score\":\"101-108\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"디트로이트 피스톤스\",\"away\":\"밀워키 벅스\",\"score\":\"113-98\",\"result\":\"🟢승\"},{\"date\":\"26.11.25\",\"home\":\"올랜도 매직\",\"away\":\"디트로이트 피스톤스\",\"score\":\"86-104\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"애틀랜타 호크스\",\"away\":\"디트로이트 피스톤스\",\"score\":\"107-97\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.30\",\"home\":\"멤피스 그리즐리\",\"away\":\"LA 레이커스\",\"score\":\"95-103\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"미네소타 팀버울브스\",\"away\":\"멤피스 그리즐리\",\"score\":\"109-114\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"멤피스 그리즐리\",\"away\":\"LA 클리퍼스\",\"score\":\"115-97\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"샬럿 호네츠\",\"away\":\"멤피스 그리즐리\",\"score\":\"111-117\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"미네소타 팀버울브스\",\"away\":\"멤피스 그리즐리\",\"score\":\"104-95\",\"result\":\"🔴패\"}]"
 injuryHome: "Jalen Duren[주요](Out - Strain) | Cade Cunningham[주요](Out) | Paul Reed[경미](Day-To-Day - Sprain) | Kevin Huerter[경미](Day-To-Day - Bruise) | Ebuka Okorie[주요](Out - Strain)"
-injuryAway: "Zach Edey[주요](Out - Soreness) | Scotty Pippen Jr.[주요](Out - Soreness) | Cameron Boozer[주요](Out - Sprain) | Jerami Grant[주요](Out - Not Specified) | GG Jackson[주요](Out - Surgery)"
+injuryAway: "Zach Edey[경미](Day-To-Day - Soreness) | Scotty Pippen Jr.[주요](Out - Soreness) | Cameron Boozer[주요](Out - Sprain) | Jerami Grant[주요](Out - Not Specified) | GG Jackson[주요](Out - Surgery)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
