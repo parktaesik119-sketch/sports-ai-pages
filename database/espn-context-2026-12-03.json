@@ -28,11 +28,6 @@
           "name": "Jake O'Brien",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Jared McCann",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ],
       "away": [
@@ -48,11 +43,6 @@
         },
         {
           "name": "Lian Bichsel",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Matt Duchene",
           "status": "Injured Reserve",
           "detail": ""
         }
@@ -265,11 +255,6 @@
           "name": "Jake O'Brien",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Jared McCann",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ],
       "away": [
@@ -285,11 +270,6 @@
         },
         {
           "name": "Lian Bichsel",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Matt Duchene",
           "status": "Injured Reserve",
           "detail": ""
         }
@@ -370,11 +350,6 @@
           "name": "Tyson Kozak",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Matt Grzelcyk",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ]
     },
@@ -443,11 +418,6 @@
           "name": "Nathan MacKinnon",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Josh Manson",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ]
     },
@@ -494,16 +464,6 @@
           "name": "Brenden Dillon",
           "status": "Suspension",
           "detail": ""
-        },
-        {
-          "name": "Anthony Mantha",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Johnathan Kovacevic",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
         }
       ],
       "away": [
@@ -601,7 +561,7 @@
           "detail": ""
         },
         {
-          "name": "Brendan Gallagher",
+          "name": "Guillaume Brisebois",
           "status": "Injured Reserve",
           "detail": ""
         }
@@ -655,11 +615,6 @@
           "name": "Ryan Pulock",
           "status": "Out",
           "detail": ""
-        },
-        {
-          "name": "Alexander Romanov",
-          "status": "Injured Reserve",
-          "detail": "Surgery"
         }
       ],
       "away": [
@@ -667,11 +622,6 @@
           "name": "Garnet Hathaway",
           "status": "Out",
           "detail": ""
-        },
-        {
-          "name": "Jonah Gadjovich",
-          "status": "Injured Reserve",
-          "detail": "Surgery"
         }
       ]
     },
@@ -687,7 +637,7 @@
         "pointsAgainst": "79"
       },
       "away": {
-        "rank": "4",
+        "rank": "5",
         "wins": "16",
         "losses": "9",
         "ties": null,
@@ -797,19 +747,14 @@
     "injuries": {
       "home": [
         {
+          "name": "Daniil But",
+          "status": "Out",
+          "detail": "Not Specified"
+        },
+        {
           "name": "Nate Schmidt",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Logan Cooley",
-          "status": "Day-To-Day",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Daniil But",
-          "status": "Day-To-Day",
-          "detail": "Not Specified"
         },
         {
           "name": "Mikhail Sergachev",
@@ -820,41 +765,31 @@
           "name": "Michael Carcone",
           "status": "Injured Reserve",
           "detail": "Surgery"
+        },
+        {
+          "name": "John Marino",
+          "status": "Injured Reserve",
+          "detail": ""
         }
       ],
       "away": [
         {
-          "name": "Dylan DeMelo",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
           "name": "Isak Rosen",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Vladislav Namestnikov",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Nick Bjugstad",
-          "status": "Injured Reserve",
-          "detail": "Surgery"
         }
       ]
     },
     "standings": {
       "home": {
-        "rank": "7",
-        "wins": "15",
+        "rank": "6",
+        "wins": "16",
         "losses": "11",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "11",
-        "pointsFor": "97",
-        "pointsAgainst": "100"
+        "gamesBehind": "9",
+        "pointsFor": "103",
+        "pointsAgainst": "105"
       },
       "away": {
         "rank": "8",
@@ -862,14 +797,14 @@
         "losses": "11",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "12",
-        "pointsFor": "89",
-        "pointsAgainst": "92"
+        "gamesBehind": "11",
+        "pointsFor": "94",
+        "pointsAgainst": "98"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "WPG leads series 1-0",
+      "text": "Series tied 1-1",
       "totalGames": 1,
       "games": [
         {
@@ -892,33 +827,17 @@
     "espnSport": "hockey",
     "gameId": "401892841",
     "injuries": {
-      "home": [
+      "home": [],
+      "away": [
         {
-          "name": "Torey Krug",
-          "status": "Injured Reserve",
+          "name": "Connor Dewar",
+          "status": "Day-To-Day",
           "detail": ""
         },
-        {
-          "name": "Dillon Dube",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Tyler Tucker",
-          "status": "Injured Reserve",
-          "detail": "Surgery"
-        }
-      ],
-      "away": [
         {
           "name": "Egor Chinakhov",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Nick Robertson",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
         },
         {
           "name": "Elmer Soderblom",
@@ -936,27 +855,27 @@
       "home": {
         "rank": "9",
         "wins": "14",
-        "losses": "10",
+        "losses": "11",
         "ties": null,
         "winPercent": null,
         "gamesBehind": "13",
-        "pointsFor": "90",
-        "pointsAgainst": "87"
+        "pointsFor": "92",
+        "pointsAgainst": "90"
       },
       "away": {
-        "rank": "16",
-        "wins": "9",
+        "rank": "15",
+        "wins": "10",
         "losses": "16",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "25",
-        "pointsFor": "82",
-        "pointsAgainst": "97"
+        "gamesBehind": "23",
+        "pointsFor": "85",
+        "pointsAgainst": "99"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "STL leads series 1-0",
+      "text": "Series tied 1-1",
       "totalGames": 1,
       "games": [
         {
@@ -994,14 +913,14 @@
           "name": "Mike Matheson",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Chris Kreider",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ],
       "away": [
+        {
+          "name": "Sam O'Reilly",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
         {
           "name": "Anthony Cirelli",
           "status": "Out",
@@ -1021,11 +940,6 @@
           "name": "Nikita Kucherov",
           "status": "Out",
           "detail": ""
-        },
-        {
-          "name": "Brandon Hagel",
-          "status": "Out",
-          "detail": ""
         }
       ]
     },
@@ -1033,22 +947,22 @@
       "home": {
         "rank": "7",
         "wins": "14",
-        "losses": "9",
+        "losses": "10",
         "ties": null,
         "winPercent": null,
         "gamesBehind": "12",
-        "pointsFor": "80",
-        "pointsAgainst": "86"
+        "pointsFor": "81",
+        "pointsAgainst": "88"
       },
       "away": {
-        "rank": "5",
-        "wins": "16",
+        "rank": "4",
+        "wins": "17",
         "losses": "8",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "11",
-        "pointsFor": "89",
-        "pointsAgainst": "78"
+        "gamesBehind": "9",
+        "pointsFor": "91",
+        "pointsAgainst": "79"
       }
     },
     "h2h": null
@@ -1076,19 +990,14 @@
       ],
       "away": [
         {
+          "name": "Daniil But",
+          "status": "Out",
+          "detail": "Not Specified"
+        },
+        {
           "name": "Nate Schmidt",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Logan Cooley",
-          "status": "Day-To-Day",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Daniil But",
-          "status": "Day-To-Day",
-          "detail": "Not Specified"
         },
         {
           "name": "Mikhail Sergachev",
@@ -1099,6 +1008,11 @@
           "name": "Michael Carcone",
           "status": "Injured Reserve",
           "detail": "Surgery"
+        },
+        {
+          "name": "John Marino",
+          "status": "Injured Reserve",
+          "detail": ""
         }
       ]
     },
@@ -1114,14 +1028,14 @@
         "pointsAgainst": "88"
       },
       "away": {
-        "rank": "7",
-        "wins": "15",
+        "rank": "6",
+        "wins": "16",
         "losses": "11",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "11",
-        "pointsFor": "97",
-        "pointsAgainst": "100"
+        "gamesBehind": "9",
+        "pointsFor": "103",
+        "pointsAgainst": "105"
       }
     },
     "h2h": {
@@ -1238,7 +1152,7 @@
     },
     "standings": {
       "home": {
-        "rank": "6",
+        "rank": "7",
         "wins": "14",
         "losses": "7",
         "ties": null,
@@ -1379,11 +1293,6 @@
           "name": "Tyson Kozak",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Matt Grzelcyk",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ]
     },
@@ -1447,7 +1356,7 @@
         "pointsAgainst": "58"
       },
       "away": {
-        "rank": "15",
+        "rank": "16",
         "wins": "10",
         "losses": "14",
         "ties": null,
@@ -1519,11 +1428,6 @@
           "name": "Nathan MacKinnon",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Josh Manson",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ]
     },
@@ -1581,24 +1485,19 @@
           "detail": ""
         },
         {
-          "name": "Oliver Bjorkstrand",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
-        },
-        {
           "name": "Alberts Smits",
           "status": "Injured Reserve",
           "detail": ""
         },
         {
-          "name": "Joe Veleno",
+          "name": "Aidan Thompson",
           "status": "Injured Reserve",
-          "detail": ""
+          "detail": "Not Specified"
         },
         {
-          "name": "Igor Shesterkin",
+          "name": "Adam Sykora",
           "status": "Injured Reserve",
-          "detail": "Surgery"
+          "detail": ""
         }
       ],
       "away": [
@@ -1669,11 +1568,6 @@
           "detail": ""
         },
         {
-          "name": "Miles Wood",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
           "name": "Marshall Rifai",
           "status": "Injured Reserve",
           "detail": ""
@@ -1682,6 +1576,11 @@
           "name": "Max Domi",
           "status": "Injured Reserve",
           "detail": "Surgery"
+        },
+        {
+          "name": "Cade Webber",
+          "status": "Injured Reserve",
+          "detail": ""
         }
       ],
       "away": [
@@ -1689,11 +1588,6 @@
           "name": "Garnet Hathaway",
           "status": "Out",
           "detail": ""
-        },
-        {
-          "name": "Jonah Gadjovich",
-          "status": "Injured Reserve",
-          "detail": "Surgery"
         }
       ]
     },
@@ -1709,7 +1603,7 @@
         "pointsAgainst": "98"
       },
       "away": {
-        "rank": "4",
+        "rank": "5",
         "wins": "16",
         "losses": "9",
         "ties": null,
@@ -1735,11 +1629,6 @@
           "name": "William Eklund",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Warren Foegele",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ],
       "away": [
@@ -1752,16 +1641,6 @@
           "name": "Brenden Dillon",
           "status": "Suspension",
           "detail": ""
-        },
-        {
-          "name": "Anthony Mantha",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Johnathan Kovacevic",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
         }
       ]
     },
@@ -1836,12 +1715,17 @@
       ],
       "away": [
         {
-          "name": "Tyrese Haliburton",
-          "status": "Out",
+          "name": "T.J. McConnell",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
-          "name": "T.J. McConnell",
+          "name": "Quenton Jackson",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
+        },
+        {
+          "name": "Tyrese Haliburton",
           "status": "Out",
           "detail": ""
         },
@@ -1864,19 +1748,19 @@
         "losses": "12",
         "ties": null,
         "winPercent": ".429",
-        "gamesBehind": "7.5",
+        "gamesBehind": "8",
         "pointsFor": "2456",
         "pointsAgainst": "2471"
       },
       "away": {
         "rank": "11",
-        "wins": "7",
+        "wins": "8",
         "losses": "14",
         "ties": null,
-        "winPercent": ".333",
+        "winPercent": ".364",
         "gamesBehind": "9.5",
-        "pointsFor": "2341",
-        "pointsAgainst": "2409"
+        "pointsFor": "2468",
+        "pointsAgainst": "2528"
       }
     },
     "h2h": {
@@ -1906,13 +1790,18 @@
     "injuries": {
       "home": [
         {
-          "name": "LeBron James",
-          "status": "Out",
+          "name": "Joel Embiid",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
           "name": "Dominick Barlow",
-          "status": "Out",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "LeBron James",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -1922,11 +1811,6 @@
         },
         {
           "name": "Jaylen Brown",
-          "status": "Out",
-          "detail": ""
-        },
-        {
-          "name": "Joel Embiid",
           "status": "Out",
           "detail": ""
         }
@@ -1962,23 +1846,23 @@
     "standings": {
       "home": {
         "rank": "1",
-        "wins": "17",
+        "wins": "18",
         "losses": "5",
         "ties": null,
-        "winPercent": ".773",
+        "winPercent": ".783",
         "gamesBehind": "-",
-        "pointsFor": "2493",
-        "pointsAgainst": "2461"
+        "pointsFor": "2612",
+        "pointsAgainst": "2564"
       },
       "away": {
-        "rank": "5",
+        "rank": "6",
         "wins": "15",
-        "losses": "7",
+        "losses": "8",
         "ties": null,
-        "winPercent": ".682",
-        "gamesBehind": "2",
-        "pointsFor": "2587",
-        "pointsAgainst": "2418"
+        "winPercent": ".652",
+        "gamesBehind": "3",
+        "pointsFor": "2676",
+        "pointsAgainst": "2515"
       }
     },
     "h2h": null
@@ -2018,24 +1902,24 @@
     },
     "standings": {
       "home": {
-        "rank": "2",
+        "rank": "3",
         "wins": "13",
         "losses": "7",
         "ties": null,
         "winPercent": ".650",
-        "gamesBehind": "3",
+        "gamesBehind": "3.5",
         "pointsFor": "2372",
         "pointsAgainst": "2346"
       },
       "away": {
-        "rank": "4",
+        "rank": "5",
         "wins": "13",
-        "losses": "7",
+        "losses": "8",
         "ties": null,
-        "winPercent": ".650",
-        "gamesBehind": "3",
-        "pointsFor": "2303",
-        "pointsAgainst": "2230"
+        "winPercent": ".619",
+        "gamesBehind": "4",
+        "pointsFor": "2422",
+        "pointsAgainst": "2357"
       }
     },
     "h2h": {
@@ -2083,12 +1967,12 @@
       "away": [
         {
           "name": "Karl-Anthony Towns",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Soreness"
         },
         {
           "name": "Jordan Clarkson",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -2100,24 +1984,24 @@
     },
     "standings": {
       "home": {
-        "rank": "10",
+        "rank": "9",
         "wins": "8",
         "losses": "12",
         "ties": null,
         "winPercent": ".400",
-        "gamesBehind": "8",
+        "gamesBehind": "8.5",
         "pointsFor": "2326",
         "pointsAgainst": "2430"
       },
       "away": {
         "rank": "6",
         "wins": "12",
-        "losses": "9",
+        "losses": "10",
         "ties": null,
-        "winPercent": ".571",
-        "gamesBehind": "4.5",
-        "pointsFor": "2303",
-        "pointsAgainst": "2220"
+        "winPercent": ".545",
+        "gamesBehind": "5.5",
+        "pointsFor": "2406",
+        "pointsAgainst": "2334"
       }
     },
     "h2h": {
@@ -2167,52 +2051,52 @@
       ],
       "away": [
         {
-          "name": "Scottie Barnes",
-          "status": "Out",
-          "detail": "Soreness"
-        },
-        {
           "name": "Collin Murray-Boyles",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
+          "name": "Trayce Jackson-Davis",
+          "status": "Day-To-Day",
+          "detail": "Sprain"
+        },
+        {
+          "name": "Scottie Barnes",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
+        },
+        {
           "name": "Immanuel Quickley",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
           "name": "Kawhi Leonard",
           "status": "Out",
           "detail": "Inflammation"
-        },
-        {
-          "name": "RJ Barrett",
-          "status": "Out",
-          "detail": "Strain"
         }
       ]
     },
     "standings": {
       "home": {
-        "rank": "1",
+        "rank": "2",
         "wins": "17",
         "losses": "5",
         "ties": null,
         "winPercent": ".773",
-        "gamesBehind": "-",
+        "gamesBehind": "0.5",
         "pointsFor": "2602",
         "pointsAgainst": "2400"
       },
       "away": {
-        "rank": "9",
+        "rank": "10",
         "wins": "8",
-        "losses": "12",
+        "losses": "13",
         "ties": null,
-        "winPercent": ".400",
-        "gamesBehind": "8",
-        "pointsFor": "2252",
-        "pointsAgainst": "2222"
+        "winPercent": ".381",
+        "gamesBehind": "9",
+        "pointsFor": "2361",
+        "pointsAgainst": "2342"
       }
     },
     "h2h": null
@@ -2228,7 +2112,7 @@
     "injuries": {
       "home": [
         {
-          "name": "Jalen Green",
+          "name": "Dejounte Murray",
           "status": "Out",
           "detail": ""
         },
@@ -2240,9 +2124,9 @@
       ],
       "away": [
         {
-          "name": "Yanic Konan Niederhauser",
-          "status": "Out",
-          "detail": "Soreness"
+          "name": "Brandon Ingram",
+          "status": "Day-To-Day",
+          "detail": ""
         },
         {
           "name": "Rui Hachimura",
@@ -2250,42 +2134,42 @@
           "detail": ""
         },
         {
-          "name": "Brandon Ingram",
+          "name": "Darius Garland",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
+        },
+        {
+          "name": "Yanic Konan Niederhauser",
           "status": "Out",
-          "detail": ""
+          "detail": "Soreness"
         },
         {
           "name": "Bradley Beal",
           "status": "Out",
           "detail": "Inflammation"
-        },
-        {
-          "name": "Jordan Miller",
-          "status": "Out",
-          "detail": "Surgery"
         }
       ]
     },
     "standings": {
       "home": {
         "rank": "11",
-        "wins": "9",
+        "wins": "10",
         "losses": "11",
         "ties": null,
-        "winPercent": ".450",
+        "winPercent": ".476",
         "gamesBehind": "7",
-        "pointsFor": "2243",
-        "pointsAgainst": "2285"
+        "pointsFor": "2359",
+        "pointsAgainst": "2386"
       },
       "away": {
         "rank": "13",
         "wins": "5",
-        "losses": "15",
+        "losses": "16",
         "ties": null,
-        "winPercent": ".250",
-        "gamesBehind": "11",
-        "pointsFor": "2179",
-        "pointsAgainst": "2299"
+        "winPercent": ".238",
+        "gamesBehind": "12",
+        "pointsFor": "2301",
+        "pointsAgainst": "2423"
       }
     },
     "h2h": {
@@ -2360,12 +2244,12 @@
     },
     "standings": {
       "home": {
-        "rank": "10",
+        "rank": "9",
         "wins": "11",
         "losses": "10",
         "ties": null,
         "winPercent": ".524",
-        "gamesBehind": "5.5",
+        "gamesBehind": "6",
         "pointsFor": "2329",
         "pointsAgainst": "2348"
       },
@@ -2375,7 +2259,7 @@
         "losses": "17",
         "ties": null,
         "winPercent": ".227",
-        "gamesBehind": "12",
+        "gamesBehind": "12.5",
         "pointsFor": "2382",
         "pointsAgainst": "2527"
       }
@@ -2448,24 +2332,24 @@
     },
     "standings": {
       "home": {
-        "rank": "6",
+        "rank": "5",
         "wins": "14",
         "losses": "7",
         "ties": null,
         "winPercent": ".667",
-        "gamesBehind": "2.5",
+        "gamesBehind": "3",
         "pointsFor": "2434",
         "pointsAgainst": "2303"
       },
       "away": {
         "rank": "4",
-        "wins": "16",
+        "wins": "17",
         "losses": "6",
         "ties": null,
-        "winPercent": ".727",
+        "winPercent": ".739",
         "gamesBehind": "1",
-        "pointsFor": "2546",
-        "pointsAgainst": "2326"
+        "pointsFor": "2670",
+        "pointsAgainst": "2448"
       }
     },
     "h2h": {
@@ -2553,24 +2437,24 @@
     },
     "standings": {
       "home": {
-        "rank": "3",
-        "wins": "13",
+        "rank": "2",
+        "wins": "14",
         "losses": "7",
         "ties": null,
-        "winPercent": ".650",
+        "winPercent": ".667",
         "gamesBehind": "3",
-        "pointsFor": "2244",
-        "pointsAgainst": "2128"
+        "pointsFor": "2341",
+        "pointsAgainst": "2217"
       },
       "away": {
-        "rank": "5",
+        "rank": "6",
         "wins": "15",
-        "losses": "7",
+        "losses": "8",
         "ties": null,
-        "winPercent": ".682",
-        "gamesBehind": "2",
-        "pointsFor": "2587",
-        "pointsAgainst": "2418"
+        "winPercent": ".652",
+        "gamesBehind": "3",
+        "pointsFor": "2676",
+        "pointsAgainst": "2515"
       }
     },
     "h2h": null
@@ -2586,13 +2470,18 @@
     "injuries": {
       "home": [
         {
-          "name": "LeBron James",
-          "status": "Out",
+          "name": "Joel Embiid",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
           "name": "Dominick Barlow",
-          "status": "Out",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "LeBron James",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -2602,11 +2491,6 @@
         },
         {
           "name": "Jaylen Brown",
-          "status": "Out",
-          "detail": ""
-        },
-        {
-          "name": "Joel Embiid",
           "status": "Out",
           "detail": ""
         }
@@ -2622,23 +2506,23 @@
     "standings": {
       "home": {
         "rank": "1",
-        "wins": "17",
+        "wins": "18",
         "losses": "5",
         "ties": null,
-        "winPercent": ".773",
+        "winPercent": ".783",
         "gamesBehind": "-",
-        "pointsFor": "2493",
-        "pointsAgainst": "2461"
+        "pointsFor": "2612",
+        "pointsAgainst": "2564"
       },
       "away": {
         "rank": "8",
         "wins": "11",
-        "losses": "8",
+        "losses": "9",
         "ties": null,
-        "winPercent": ".579",
-        "gamesBehind": "4.5",
-        "pointsFor": "2180",
-        "pointsAgainst": "2185"
+        "winPercent": ".550",
+        "gamesBehind": "5.5",
+        "pointsFor": "2283",
+        "pointsAgainst": "2304"
       }
     },
     "h2h": null
@@ -2668,29 +2552,29 @@
     },
     "standings": {
       "home": {
-        "rank": "5",
-        "wins": "13",
+        "rank": "4",
+        "wins": "14",
         "losses": "8",
         "ties": null,
-        "winPercent": ".619",
+        "winPercent": ".636",
         "gamesBehind": "3.5",
-        "pointsFor": "2338",
-        "pointsAgainst": "2166"
+        "pointsFor": "2443",
+        "pointsAgainst": "2265"
       },
       "away": {
-        "rank": "13",
+        "rank": "14",
         "wins": "5",
-        "losses": "14",
+        "losses": "15",
         "ties": null,
-        "winPercent": ".263",
-        "gamesBehind": "10.5",
-        "pointsFor": "1946",
-        "pointsAgainst": "2102"
+        "winPercent": ".250",
+        "gamesBehind": "11.5",
+        "pointsFor": "2045",
+        "pointsAgainst": "2207"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "BOS leads series 1-0",
+      "text": "BOS leads series 2-0",
       "totalGames": 1,
       "games": [
         {
@@ -2715,14 +2599,19 @@
     "injuries": {
       "home": [
         {
+          "name": "Herbert Jones",
+          "status": "Day-To-Day",
+          "detail": "Tendinitis"
+        },
+        {
           "name": "Bennedict Mathurin",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
-          "name": "Herbert Jones",
-          "status": "Out",
-          "detail": "Tendinitis"
+          "name": "Jalen Green",
+          "status": "Day-To-Day",
+          "detail": ""
         },
         {
           "name": "Malik Dia",
@@ -2733,35 +2622,36 @@
           "name": "Julian Reese",
           "status": "Day-To-Day",
           "detail": ""
-        },
-        {
-          "name": "Dejounte Murray",
-          "status": "Out",
-          "detail": ""
         }
       ],
-      "away": []
+      "away": [
+        {
+          "name": "Matisse Thybulle",
+          "status": "Day-To-Day",
+          "detail": ""
+        }
+      ]
     },
     "standings": {
       "home": {
         "rank": "12",
         "wins": "7",
-        "losses": "15",
+        "losses": "16",
         "ties": null,
-        "winPercent": ".318",
-        "gamesBehind": "10",
-        "pointsFor": "2503",
-        "pointsAgainst": "2649"
+        "winPercent": ".304",
+        "gamesBehind": "11",
+        "pointsFor": "2626",
+        "pointsAgainst": "2778"
       },
       "away": {
         "rank": "3",
-        "wins": "16",
+        "wins": "17",
         "losses": "5",
         "ties": null,
-        "winPercent": ".762",
+        "winPercent": ".773",
         "gamesBehind": "0.5",
-        "pointsFor": "2453",
-        "pointsAgainst": "2333"
+        "pointsFor": "2582",
+        "pointsAgainst": "2456"
       }
     },
     "h2h": null
@@ -2777,19 +2667,19 @@
     "injuries": {
       "home": [
         {
+          "name": "Marcus Sasser",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
           "name": "Caleb Martin",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Sprain"
         },
         {
           "name": "Tobi Lawal",
           "status": "Out",
           "detail": "Strain"
-        },
-        {
-          "name": "Marcus Sasser",
-          "status": "Out",
-          "detail": ""
         },
         {
           "name": "Tarik Biberovic",
@@ -2829,22 +2719,22 @@
       "home": {
         "rank": "7",
         "wins": "12",
-        "losses": "8",
+        "losses": "9",
         "ties": null,
-        "winPercent": ".600",
-        "gamesBehind": "4",
-        "pointsFor": "2245",
-        "pointsAgainst": "2247"
+        "winPercent": ".571",
+        "gamesBehind": "5",
+        "pointsFor": "2341",
+        "pointsAgainst": "2351"
       },
       "away": {
         "rank": "7",
-        "wins": "9",
+        "wins": "10",
         "losses": "10",
         "ties": null,
-        "winPercent": ".474",
+        "winPercent": ".500",
         "gamesBehind": "6.5",
-        "pointsFor": "2050",
-        "pointsAgainst": "2102"
+        "pointsFor": "2154",
+        "pointsAgainst": "2198"
       }
     },
     "h2h": null
@@ -2878,12 +2768,12 @@
       "away": [
         {
           "name": "Karl-Anthony Towns",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Soreness"
         },
         {
           "name": "Jordan Clarkson",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -2896,28 +2786,28 @@
     "standings": {
       "home": {
         "rank": "15",
-        "wins": "4",
+        "wins": "5",
         "losses": "18",
         "ties": null,
-        "winPercent": ".182",
+        "winPercent": ".217",
         "gamesBehind": "13",
-        "pointsFor": "2421",
-        "pointsAgainst": "2633"
+        "pointsFor": "2535",
+        "pointsAgainst": "2736"
       },
       "away": {
         "rank": "6",
         "wins": "12",
-        "losses": "9",
+        "losses": "10",
         "ties": null,
-        "winPercent": ".571",
-        "gamesBehind": "4.5",
-        "pointsFor": "2303",
-        "pointsAgainst": "2220"
+        "winPercent": ".545",
+        "gamesBehind": "5.5",
+        "pointsFor": "2406",
+        "pointsAgainst": "2334"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "NY leads series 1-0",
+      "text": "Series tied 1-1",
       "totalGames": 1,
       "games": [
         {
@@ -2942,6 +2832,11 @@
     "injuries": {
       "home": [
         {
+          "name": "Ajay Mitchell",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
           "name": "Jaylin Williams",
           "status": "Out",
           "detail": "Spasms"
@@ -2960,11 +2855,6 @@
           "name": "Cason Wallace",
           "status": "Out",
           "detail": "Surgery"
-        },
-        {
-          "name": "Chet Holmgren",
-          "status": "Out",
-          "detail": ""
         }
       ],
       "away": [
@@ -2982,29 +2872,29 @@
     },
     "standings": {
       "home": {
-        "rank": "9",
+        "rank": "10",
         "wins": "11",
-        "losses": "10",
+        "losses": "11",
         "ties": null,
-        "winPercent": ".524",
-        "gamesBehind": "5.5",
-        "pointsFor": "2367",
-        "pointsAgainst": "2317"
+        "winPercent": ".500",
+        "gamesBehind": "6.5",
+        "pointsFor": "2478",
+        "pointsAgainst": "2436"
       },
       "away": {
-        "rank": "14",
-        "wins": "5",
+        "rank": "13",
+        "wins": "6",
         "losses": "15",
         "ties": null,
-        "winPercent": ".250",
+        "winPercent": ".286",
         "gamesBehind": "11",
-        "pointsFor": "2202",
-        "pointsAgainst": "2370"
+        "pointsFor": "2321",
+        "pointsAgainst": "2481"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "OKC leads series 1-0",
+      "text": "Series tied 1-1",
       "totalGames": 1,
       "games": [
         {
@@ -3051,12 +2941,17 @@
       ],
       "away": [
         {
-          "name": "Tyrese Haliburton",
-          "status": "Out",
+          "name": "T.J. McConnell",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
-          "name": "T.J. McConnell",
+          "name": "Quenton Jackson",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
+        },
+        {
+          "name": "Tyrese Haliburton",
           "status": "Out",
           "detail": ""
         },
@@ -3074,29 +2969,29 @@
     },
     "standings": {
       "home": {
-        "rank": "4",
+        "rank": "5",
         "wins": "13",
-        "losses": "7",
+        "losses": "8",
         "ties": null,
-        "winPercent": ".650",
-        "gamesBehind": "3",
-        "pointsFor": "2303",
-        "pointsAgainst": "2230"
+        "winPercent": ".619",
+        "gamesBehind": "4",
+        "pointsFor": "2422",
+        "pointsAgainst": "2357"
       },
       "away": {
         "rank": "11",
-        "wins": "7",
+        "wins": "8",
         "losses": "14",
         "ties": null,
-        "winPercent": ".333",
+        "winPercent": ".364",
         "gamesBehind": "9.5",
-        "pointsFor": "2341",
-        "pointsAgainst": "2409"
+        "pointsFor": "2468",
+        "pointsAgainst": "2528"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "ATL leads series 1-0",
+      "text": "Series tied 1-1",
       "totalGames": 1,
       "games": [
         {
@@ -3122,7 +3017,7 @@
       "home": [
         {
           "name": "Stephon Castle",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -3138,52 +3033,52 @@
       ],
       "away": [
         {
-          "name": "Scottie Barnes",
-          "status": "Out",
-          "detail": "Soreness"
-        },
-        {
           "name": "Collin Murray-Boyles",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
+          "name": "Trayce Jackson-Davis",
+          "status": "Day-To-Day",
+          "detail": "Sprain"
+        },
+        {
+          "name": "Scottie Barnes",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
+        },
+        {
           "name": "Immanuel Quickley",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
           "name": "Kawhi Leonard",
           "status": "Out",
           "detail": "Inflammation"
-        },
-        {
-          "name": "RJ Barrett",
-          "status": "Out",
-          "detail": "Strain"
         }
       ]
     },
     "standings": {
       "home": {
-        "rank": "2",
-        "wins": "17",
+        "rank": "1",
+        "wins": "18",
         "losses": "5",
         "ties": null,
-        "winPercent": ".773",
+        "winPercent": ".783",
         "gamesBehind": "-",
-        "pointsFor": "2578",
-        "pointsAgainst": "2347"
+        "pointsFor": "2698",
+        "pointsAgainst": "2456"
       },
       "away": {
-        "rank": "9",
+        "rank": "10",
         "wins": "8",
-        "losses": "12",
+        "losses": "13",
         "ties": null,
-        "winPercent": ".400",
-        "gamesBehind": "8",
-        "pointsFor": "2252",
-        "pointsAgainst": "2222"
+        "winPercent": ".381",
+        "gamesBehind": "9",
+        "pointsFor": "2361",
+        "pointsAgainst": "2342"
       }
     },
     "h2h": null
@@ -3199,7 +3094,7 @@
     "injuries": {
       "home": [
         {
-          "name": "Jalen Green",
+          "name": "Dejounte Murray",
           "status": "Out",
           "detail": ""
         },
@@ -3225,28 +3120,28 @@
     "standings": {
       "home": {
         "rank": "11",
-        "wins": "9",
+        "wins": "10",
         "losses": "11",
         "ties": null,
-        "winPercent": ".450",
+        "winPercent": ".476",
         "gamesBehind": "7",
-        "pointsFor": "2243",
-        "pointsAgainst": "2285"
+        "pointsFor": "2359",
+        "pointsAgainst": "2386"
       },
       "away": {
         "rank": "15",
         "wins": "2",
-        "losses": "18",
+        "losses": "19",
         "ties": null,
-        "winPercent": ".100",
-        "gamesBehind": "14",
-        "pointsFor": "2129",
-        "pointsAgainst": "2387"
+        "winPercent": ".095",
+        "gamesBehind": "15",
+        "pointsFor": "2230",
+        "pointsAgainst": "2503"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "PHX leads series 1-0",
+      "text": "PHX leads series 2-0",
       "totalGames": 1,
       "games": [
         {
@@ -3271,9 +3166,9 @@
     "injuries": {
       "home": [
         {
-          "name": "Yanic Konan Niederhauser",
-          "status": "Out",
-          "detail": "Soreness"
+          "name": "Brandon Ingram",
+          "status": "Day-To-Day",
+          "detail": ""
         },
         {
           "name": "Rui Hachimura",
@@ -3281,19 +3176,19 @@
           "detail": ""
         },
         {
-          "name": "Brandon Ingram",
+          "name": "Darius Garland",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
+        },
+        {
+          "name": "Yanic Konan Niederhauser",
           "status": "Out",
-          "detail": ""
+          "detail": "Soreness"
         },
         {
           "name": "Bradley Beal",
           "status": "Out",
           "detail": "Inflammation"
-        },
-        {
-          "name": "Jordan Miller",
-          "status": "Out",
-          "detail": "Surgery"
         }
       ],
       "away": [
@@ -3328,27 +3223,27 @@
       "home": {
         "rank": "13",
         "wins": "5",
-        "losses": "15",
+        "losses": "16",
         "ties": null,
-        "winPercent": ".250",
-        "gamesBehind": "11",
-        "pointsFor": "2179",
-        "pointsAgainst": "2299"
+        "winPercent": ".238",
+        "gamesBehind": "12",
+        "pointsFor": "2301",
+        "pointsAgainst": "2423"
       },
       "away": {
         "rank": "4",
-        "wins": "16",
+        "wins": "17",
         "losses": "6",
         "ties": null,
-        "winPercent": ".727",
+        "winPercent": ".739",
         "gamesBehind": "1",
-        "pointsFor": "2546",
-        "pointsAgainst": "2326"
+        "pointsFor": "2670",
+        "pointsAgainst": "2448"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "MIN leads series 1-0",
+      "text": "MIN leads series 2-0",
       "totalGames": 1,
       "games": [
         {
@@ -3397,12 +3292,12 @@
     },
     "standings": {
       "home": {
-        "rank": "2",
+        "rank": "3",
         "wins": "13",
         "losses": "7",
         "ties": null,
         "winPercent": ".650",
-        "gamesBehind": "3",
+        "gamesBehind": "3.5",
         "pointsFor": "2372",
         "pointsAgainst": "2346"
       },
@@ -3412,7 +3307,7 @@
         "losses": "14",
         "ties": null,
         "winPercent": ".333",
-        "gamesBehind": "9.5",
+        "gamesBehind": "10",
         "pointsFor": "2296",
         "pointsAgainst": "2439"
       }
@@ -3470,12 +3365,12 @@
     },
     "standings": {
       "home": {
-        "rank": "10",
+        "rank": "9",
         "wins": "8",
         "losses": "12",
         "ties": null,
         "winPercent": ".400",
-        "gamesBehind": "8",
+        "gamesBehind": "8.5",
         "pointsFor": "2326",
         "pointsAgainst": "2430"
       },
@@ -3485,7 +3380,7 @@
         "losses": "12",
         "ties": null,
         "winPercent": ".429",
-        "gamesBehind": "7.5",
+        "gamesBehind": "8",
         "pointsFor": "2456",
         "pointsAgainst": "2471"
       }
@@ -3575,12 +3470,12 @@
     },
     "standings": {
       "home": {
-        "rank": "6",
+        "rank": "5",
         "wins": "14",
         "losses": "7",
         "ties": null,
         "winPercent": ".667",
-        "gamesBehind": "2.5",
+        "gamesBehind": "3",
         "pointsFor": "2434",
         "pointsAgainst": "2303"
       },
@@ -3590,7 +3485,7 @@
         "losses": "17",
         "ties": null,
         "winPercent": ".227",
-        "gamesBehind": "12",
+        "gamesBehind": "12.5",
         "pointsFor": "2382",
         "pointsAgainst": "2527"
       }
@@ -3644,13 +3539,18 @@
       ],
       "away": [
         {
-          "name": "LeBron James",
-          "status": "Out",
+          "name": "Joel Embiid",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
           "name": "Dominick Barlow",
-          "status": "Out",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "LeBron James",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -3662,34 +3562,29 @@
           "name": "Jaylen Brown",
           "status": "Out",
           "detail": ""
-        },
-        {
-          "name": "Joel Embiid",
-          "status": "Out",
-          "detail": ""
         }
       ]
     },
     "standings": {
       "home": {
-        "rank": "4",
+        "rank": "5",
         "wins": "13",
-        "losses": "7",
+        "losses": "8",
         "ties": null,
-        "winPercent": ".650",
-        "gamesBehind": "3",
-        "pointsFor": "2303",
-        "pointsAgainst": "2230"
+        "winPercent": ".619",
+        "gamesBehind": "4",
+        "pointsFor": "2422",
+        "pointsAgainst": "2357"
       },
       "away": {
         "rank": "1",
-        "wins": "17",
+        "wins": "18",
         "losses": "5",
         "ties": null,
-        "winPercent": ".773",
+        "winPercent": ".783",
         "gamesBehind": "-",
-        "pointsFor": "2493",
-        "pointsAgainst": "2461"
+        "pointsFor": "2612",
+        "pointsAgainst": "2564"
       }
     },
     "h2h": null
@@ -3705,19 +3600,19 @@
     "injuries": {
       "home": [
         {
+          "name": "Marcus Sasser",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
           "name": "Caleb Martin",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Sprain"
         },
         {
           "name": "Tobi Lawal",
           "status": "Out",
           "detail": "Strain"
-        },
-        {
-          "name": "Marcus Sasser",
-          "status": "Out",
-          "detail": ""
         },
         {
           "name": "Tarik Biberovic",
@@ -3733,7 +3628,7 @@
       "away": [
         {
           "name": "Stephon Castle",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -3752,22 +3647,22 @@
       "home": {
         "rank": "7",
         "wins": "12",
-        "losses": "8",
+        "losses": "9",
         "ties": null,
-        "winPercent": ".600",
-        "gamesBehind": "4",
-        "pointsFor": "2245",
-        "pointsAgainst": "2247"
+        "winPercent": ".571",
+        "gamesBehind": "5",
+        "pointsFor": "2341",
+        "pointsAgainst": "2351"
       },
       "away": {
-        "rank": "2",
-        "wins": "17",
+        "rank": "1",
+        "wins": "18",
         "losses": "5",
         "ties": null,
-        "winPercent": ".773",
+        "winPercent": ".783",
         "gamesBehind": "-",
-        "pointsFor": "2578",
-        "pointsAgainst": "2347"
+        "pointsFor": "2698",
+        "pointsAgainst": "2456"
       }
     },
     "h2h": {

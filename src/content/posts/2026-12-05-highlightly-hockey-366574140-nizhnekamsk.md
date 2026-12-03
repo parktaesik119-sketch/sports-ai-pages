@@ -1,6 +1,6 @@
 ---
 title: "니즈네캄스크 vs CSFA 모스크바 하키분석·승부예측 (12월 5일) - 픽천국"
-date: "2026-12-04T16:00:00.000Z"
+date: 2026-12-04T16:00:00.000Z
 description: "니즈네캄스크 vs CSFA 모스크바 하키분석: 이번 경기는 홈팀 니즈네캄스크와 원정팀 CSFA 모스크바의 전력에서 비교적 명확한 차이가 보이는 매치업입니다. 최근 67경기에… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-highlightly-hockey-366574140-2026-12-05-nizhnekamsk"
 category: "hockey"

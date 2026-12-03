@@ -1,6 +1,6 @@
 ---
 title: "LA 킹스 vs 미네소타 와일드 하키분석·승부예측 (12월 4일) - 픽천국"
-date: "2026-12-04T03:00:00.000Z"
+date: 2026-12-04T03:00:00.000Z
 description: "LA 킹스 vs 미네소타 와일드 하키분석: 이번 경기는 전력에서 한층 앞서는 미네소타 와일드가 우위를 점할 가능성이 높아 보입니다. 홈팀 LA 킹스는 최근 상승 곡선에 … 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-highlightly-hockey-378742589-2026-12-04-los-angeles-kings"
 category: "hockey"
