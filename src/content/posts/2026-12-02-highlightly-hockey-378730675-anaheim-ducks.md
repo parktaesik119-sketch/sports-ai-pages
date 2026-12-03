@@ -19,7 +19,7 @@ summary: "전력 비교를 보면 미네소타 와일드가 최근 10경기 6승
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"LA 킹스\",\"away\":\"애너하임 덕스\",\"score\":\"5-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"애너하임 덕스\",\"away\":\"LA 킹스\",\"score\":\"3-5\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"애너하임 덕스\",\"away\":\"산호세 샤크스\",\"score\":\"7-0\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"시애틀 크라켄\",\"away\":\"애너하임 덕스\",\"score\":\"3-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"유타 매머드\",\"away\":\"애너하임 덕스\",\"score\":\"3-2\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.30\",\"home\":\"시카고 블랙호크스\",\"away\":\"미네소타 와일드\",\"score\":\"3-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"미네소타 와일드\",\"away\":\"콜로라도 애벌랜치\",\"score\":\"3-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"미네소타 와일드\",\"away\":\"유타 매머드\",\"score\":\"3-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"산호세 샤크스\",\"away\":\"미네소타 와일드\",\"score\":\"2-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"밴쿠버 카넉스\",\"away\":\"미네소타 와일드\",\"score\":\"4-3\",\"result\":\"🔴패\"}]"
 injuryHome: "Roger McQueen[경미](Day-To-Day) | Leo Carlsson[주요](Injured Reserve) | A.J. Greer[주요](Injured Reserve)"
-injuryAway: "Danila Yurov[주요](Injured Reserve) | Quinn Hughes[주요](Injured Reserve) | Olli Maatta[주요](Injured Reserve)"
+injuryAway: "Danila Yurov[주요](Injured Reserve) | Olli Maatta[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 L. Dostal|https://a.espncdn.com/i/headshots/mlb/players/full/4588165.png\"]"
 awayLineup: "[\"선발투수 J. Wallstedt|https://a.espncdn.com/i/headshots/mlb/players/full/4874737.png\"]"
 homeFormation: ""
