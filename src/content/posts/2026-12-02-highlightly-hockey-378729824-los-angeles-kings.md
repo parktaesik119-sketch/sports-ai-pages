@@ -19,7 +19,7 @@ summary: "3+ sentences, honorific style, no \"season\", no source-exposure phras
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"LA 킹스\",\"away\":\"애너하임 덕스\",\"score\":\"5-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"애너하임 덕스\",\"away\":\"LA 킹스\",\"score\":\"3-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"몬트리올 캐네이디언스\",\"away\":\"LA 킹스\",\"score\":\"1-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"오타와 세너터스\",\"away\":\"LA 킹스\",\"score\":\"4-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.20\",\"home\":\"토론토 메이플 리프스\",\"away\":\"LA 킹스\",\"score\":\"3-4\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.11.29\",\"home\":\"베가스 골든나이츠\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"6-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"산호세 샤크스\",\"away\":\"베가스 골든나이츠\",\"score\":\"4-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.25\",\"home\":\"에드먼턴 오일러스\",\"away\":\"베가스 골든나이츠\",\"score\":\"3-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"위니펙 제츠\",\"away\":\"베가스 골든나이츠\",\"score\":\"4-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.18\",\"home\":\"베가스 골든나이츠\",\"away\":\"댈러스 스타스\",\"score\":\"3-4\",\"result\":\"🔴패\"}]"
 injuryHome: "Erik Gustafsson[주요](Injured Reserve - Fracture) | Jakub Dvorak[주요](Injured Reserve)"
-injuryAway: "Mark Stone[경미](Day-To-Day - Not Specified) | Trevor Connelly[경미](Day-To-Day)"
+injuryAway: "없음"
 homeLineup: "[\"선발투수 D. Kuemper|https://a.espncdn.com/i/headshots/mlb/players/full/2610321.png\"]"
 awayLineup: "[\"선발투수 C. Hart|https://a.espncdn.com/i/headshots/mlb/players/full/4064582.png\"]"
 homeFormation: ""
