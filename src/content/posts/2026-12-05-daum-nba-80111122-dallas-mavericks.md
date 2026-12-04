@@ -19,7 +19,7 @@ summary: "샌안토니오 스퍼스는 리그순위 1위라는 높은 위치와 
 homeRecent: "[{\"date\":\"26.12.03\",\"home\":\"댈러스 매버릭스\",\"away\":\"올랜도 매직\",\"score\":\"96-104\",\"result\":\"🔴패\"},{\"date\":\"26.12.01\",\"home\":\"댈러스 매버릭스\",\"away\":\"보스턴 셀틱스\",\"score\":\"101-125\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"피닉스 선즈\",\"away\":\"댈러스 매버릭스\",\"score\":\"109-113\",\"result\":\"🟢승\"},{\"date\":\"26.11.25\",\"home\":\"덴버 너기츠\",\"away\":\"댈러스 매버릭스\",\"score\":\"101-120\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"유타 재즈\",\"away\":\"댈러스 매버릭스\",\"score\":\"114-116\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.03\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"토론토 랩터스\",\"score\":\"120-109\",\"result\":\"🟢승\"},{\"date\":\"26.12.01\",\"home\":\"밀워키 벅스\",\"away\":\"샌안토니오 스퍼스\",\"score\":\"132-125\",\"result\":\"🔴패\"},{\"date\":\"26.11.30\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"보스턴 셀틱스\",\"score\":\"126-105\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"샌안토니오 스퍼스\",\"away\":\"LA 레이커스\",\"score\":\"99-96\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"포틀랜드 트레일블레이저스\",\"away\":\"샌안토니오 스퍼스\",\"score\":\"116-111\",\"result\":\"🔴패\"}]"
 injuryHome: "Marcus Sasser[경미](Day-To-Day) | Caleb Martin[경미](Day-To-Day - Sprain) | Tobi Lawal[주요](Out - Strain) | Tarik Biberovic[주요](Out - Inflammation) | Dereck Lively II[주요](Out - Surgery)"
-injuryAway: "Jayden Quaintance[주요](Out - Surgery) | Tobias Harris[주요](Out - Strain)"
+injuryAway: "Tobias Harris[주요](Out - Strain) | Jayden Quaintance[주요](Out - Surgery)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
