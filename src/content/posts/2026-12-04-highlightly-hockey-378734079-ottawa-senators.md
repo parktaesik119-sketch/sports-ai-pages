@@ -19,7 +19,7 @@ summary: "뉴저지 데블스는 최근 32경기에서 23승 9패로 승률 72%�
 homeRecent: "[{\"date\":\"26.12.01\",\"home\":\"내슈빌 프레데터스\",\"away\":\"오타와 세너터스\",\"score\":\"2-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.29\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"오타와 세너터스\",\"score\":\"3-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"탬파베이 라이트닝\",\"away\":\"오타와 세너터스\",\"score\":\"2-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"플로리다 팬더스\",\"away\":\"오타와 세너터스\",\"score\":\"5-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"오타와 세너터스\",\"away\":\"캘거리 플레임스\",\"score\":\"2-1\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.02\",\"home\":\"뉴저지 데블스\",\"away\":\"산호세 샤크스\",\"score\":\"5-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.29\",\"home\":\"뉴저지 데블스\",\"away\":\"위니펙 제츠\",\"score\":\"2-1\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"뉴저지 데블스\",\"away\":\"캘거리 플레임스\",\"score\":\"5-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"콜럼버스 블루재킷츠\",\"away\":\"뉴저지 데블스\",\"score\":\"2-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"뉴저지 데블스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"3-2\",\"result\":\"🟢승\"}]"
 injuryHome: "William Eklund[주요](Injured Reserve)"
-injuryAway: "Amadeus Lombardi[주요](Out) | Jesper Bratt[주요](Out) | Brenden Dillon[주요](Suspension) | Anthony Mantha[주요](Injured Reserve) | Johnathan Kovacevic[주요](Injured Reserve - Not Specified)"
+injuryAway: "Amadeus Lombardi[주요](Out) | Jesper Bratt[주요](Out) | Brenden Dillon[주요](Suspension)"
 homeLineup: "[\"선발투수 L. Ullmark|https://a.espncdn.com/i/headshots/mlb/players/full/3069285.png\"]"
 awayLineup: "[\"선발투수 C. Hellebuyck|https://a.espncdn.com/i/headshots/mlb/players/full/3020225.png\"]"
 homeFormation: ""
