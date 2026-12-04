@@ -19,7 +19,7 @@ summary: "두 팀은 승률 45%와 41%로 승률 차이가 크지 않지만, 뉴
 homeRecent: "[{\"date\":\"26.12.02\",\"home\":\"뉴욕 아일런더스\",\"away\":\"플로리다 팬더스\",\"score\":\"3-6\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"필라델피아 플라이어스\",\"away\":\"뉴욕 아일런더스\",\"score\":\"1-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"뉴욕 아일런더스\",\"away\":\"위니펙 제츠\",\"score\":\"1-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"뉴욕 아일런더스\",\"away\":\"세인트루이스 블루스\",\"score\":\"3-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"뉴욕 아일런더스\",\"away\":\"토론토 메이플 리프스\",\"score\":\"2-4\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.12.02\",\"home\":\"뉴저지 데블스\",\"away\":\"산호세 샤크스\",\"score\":\"5-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"콜로라도 애벌랜치\",\"away\":\"산호세 샤크스\",\"score\":\"6-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"산호세 샤크스\",\"away\":\"베가스 골든나이츠\",\"score\":\"4-1\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"애너하임 덕스\",\"away\":\"산호세 샤크스\",\"score\":\"7-0\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"산호세 샤크스\",\"away\":\"미네소타 와일드\",\"score\":\"2-5\",\"result\":\"🔴패\"}]"
 injuryHome: "Ryan Pulock[주요](Out) | Anthony Duclair[주요](Injured Reserve) | Kyle Palmieri[주요](Injured Reserve)"
-injuryAway: "Kiefer Sherwood[주요](Injured Reserve - Not Specified) | Igor Chernyshov[주요](Injured Reserve) | Quentin Musty[주요](Injured Reserve) | Kyle Keyser[주요](Injured Reserve)"
+injuryAway: "Igor Chernyshov[주요](Injured Reserve) | Quentin Musty[주요](Injured Reserve) | Kyle Keyser[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 S. Varlamov|https://a.espncdn.com/i/headshots/mlb/players/full/3759.png\"]"
 awayLineup: "[\"선발투수 Y. Askarov|https://a.espncdn.com/i/headshots/mlb/players/full/4697394.png\"]"
 homeFormation: ""
