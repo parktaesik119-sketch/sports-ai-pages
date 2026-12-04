@@ -19,7 +19,7 @@ summary: "이번 경기를 두 팀의 전력으로 살펴보면 디트로이트 
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"디트로이트 레드윙스\",\"away\":\"내슈빌 프레데터스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"콜럼버스 블루재킷츠\",\"away\":\"디트로이트 레드윙스\",\"score\":\"0-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"디트로이트 레드윙스\",\"away\":\"밴쿠버 카넉스\",\"score\":\"5-1\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"디트로이트 레드윙스\",\"away\":\"뉴욕 아일런더스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.19\",\"home\":\"디트로이트 레드윙스\",\"away\":\"보스턴 브루인스\",\"score\":\"1-4\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.29\",\"home\":\"뉴욕 레인저스\",\"away\":\"캘거리 플레임스\",\"score\":\"1-0\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"뉴저지 데블스\",\"away\":\"캘거리 플레임스\",\"score\":\"5-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"피츠버그 펭귄스\",\"away\":\"캘거리 플레임스\",\"score\":\"3-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"오타와 세너터스\",\"away\":\"캘거리 플레임스\",\"score\":\"2-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"캘거리 플레임스\",\"away\":\"시카고 블랙호크스\",\"score\":\"3-4\",\"result\":\"🔴패\"}]"
 injuryHome: "William Wallinder[주요](Out - Not Specified) | Mason Appleton[주요](Out) | Simon Edvinsson[주요](Injured Reserve) | Sam Montembeault[주요](Injured Reserve)"
-injuryAway: "Brennan Othmann[경미](Day-To-Day) | Jonathan Huberdeau[주요](Injured Reserve - Surgery) | Kevin Bahl[주요](Injured Reserve - Surgery)"
+injuryAway: "Brennan Othmann[주요](Out) | Jonathan Huberdeau[주요](Injured Reserve - Surgery) | Kevin Bahl[주요](Injured Reserve - Surgery)"
 homeLineup: "[\"선발투수 D. Tarasov|https://a.espncdn.com/i/headshots/mlb/players/full/4587994.png\"]"
 awayLineup: "[\"선발투수 D. Wolf|https://a.espncdn.com/i/headshots/mlb/players/full/4587952.png\"]"
 homeFormation: ""
