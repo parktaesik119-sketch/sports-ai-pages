@@ -19,7 +19,7 @@ summary: "시애틀 크라켄이 최근 상대전적에서 3대2로 한 번 이�
 homeRecent: "[{\"date\":\"26.12.02\",\"home\":\"애너하임 덕스\",\"away\":\"미네소타 와일드\",\"score\":\"4-5\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"LA 킹스\",\"away\":\"애너하임 덕스\",\"score\":\"5-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"애너하임 덕스\",\"away\":\"LA 킹스\",\"score\":\"3-5\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"애너하임 덕스\",\"away\":\"산호세 샤크스\",\"score\":\"7-0\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"시애틀 크라켄\",\"away\":\"애너하임 덕스\",\"score\":\"3-2\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.12.02\",\"home\":\"시애틀 크라켄\",\"away\":\"댈러스 스타스\",\"score\":\"2-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"시애틀 크라켄\",\"away\":\"에드먼턴 오일러스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"에드먼턴 오일러스\",\"away\":\"시애틀 크라켄\",\"score\":\"2-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"시애틀 크라켄\",\"away\":\"시카고 블랙호크스\",\"score\":\"1-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"시애틀 크라켄\",\"away\":\"애너하임 덕스\",\"score\":\"3-2\",\"result\":\"🟢승\"}]"
 injuryHome: "Roger McQueen[경미](Day-To-Day) | Leo Carlsson[주요](Injured Reserve) | A.J. Greer[주요](Injured Reserve)"
-injuryAway: "Berkly Catton[주요](Injured Reserve - Surgery) | Bobby McMann[주요](Injured Reserve) | Philipp Grubauer[주요](Injured Reserve) | Jake O'Brien[주요](Injured Reserve)"
+injuryAway: "Berkly Catton[주요](Injured Reserve - Surgery) | Bobby McMann[주요](Injured Reserve) | Philipp Grubauer[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 L. Dostal|https://a.espncdn.com/i/headshots/mlb/players/full/4588165.png\"]"
 awayLineup: "[\"선발투수 J. Daccord|https://a.espncdn.com/i/headshots/mlb/players/full/3942073.png\"]"
 homeFormation: ""
