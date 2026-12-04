@@ -19,7 +19,7 @@ summary: "승률 59%의 베가스 골든나이츠가 홈에서 최근 10경기 �
 homeRecent: "[{\"date\":\"26.12.02\",\"home\":\"LA 킹스\",\"away\":\"베가스 골든나이츠\",\"score\":\"4-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"베가스 골든나이츠\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"6-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"산호세 샤크스\",\"away\":\"베가스 골든나이츠\",\"score\":\"4-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.25\",\"home\":\"에드먼턴 오일러스\",\"away\":\"베가스 골든나이츠\",\"score\":\"3-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"위니펙 제츠\",\"away\":\"베가스 골든나이츠\",\"score\":\"4-5\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.01\",\"home\":\"유타 매머드\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"1-0\",\"result\":\"🟢승\"},{\"date\":\"26.11.29\",\"home\":\"댈러스 스타스\",\"away\":\"유타 매머드\",\"score\":\"7-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"내슈빌 프레데터스\",\"away\":\"유타 매머드\",\"score\":\"5-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"미네소타 와일드\",\"away\":\"유타 매머드\",\"score\":\"3-4\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"위니펙 제츠\",\"away\":\"유타 매머드\",\"score\":\"4-2\",\"result\":\"🔴패\"}]"
 injuryHome: "없음"
-injuryAway: "Daniil But[경미](Day-To-Day) | Nate Schmidt[주요](Injured Reserve) | Mikhail Sergachev[주요](Injured Reserve) | Michael Carcone[주요](Injured Reserve - Surgery) | John Marino[주요](Injured Reserve)"
+injuryAway: "Kailer Yamamoto[주요](Out) | Nate Schmidt[주요](Injured Reserve) | Mikhail Sergachev[주요](Injured Reserve) | Michael Carcone[주요](Injured Reserve - Surgery) | John Marino[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 C. Hart|https://a.espncdn.com/i/headshots/mlb/players/full/4064582.png\"]"
 awayLineup: "[\"선발투수 S. Cossa|https://a.espncdn.com/i/headshots/mlb/players/full/4874732.png\"]"
 homeFormation: ""
