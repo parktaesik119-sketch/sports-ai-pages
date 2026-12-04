@@ -19,7 +19,7 @@ summary: "시카고 불스는 최근 10경기에서 7승 3패로 70%의 높은 �
 homeRecent: "[{\"date\":\"26.12.02\",\"home\":\"시카고 불스\",\"away\":\"뉴욕 닉스\",\"score\":\"123-117\",\"result\":\"🟢승\"},{\"date\":\"26.11.29\",\"home\":\"시카고 불스\",\"away\":\"인디애나 페이서스\",\"score\":\"108-107\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"샬럿 호네츠\",\"away\":\"시카고 불스\",\"score\":\"105-107\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"시카고 불스\",\"away\":\"클리블랜드 캐벌리어스\",\"score\":\"122-108\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"시카고 불스\",\"away\":\"덴버 너기츠\",\"score\":\"145-151\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.12.02\",\"home\":\"클리블랜드 캐벌리어스\",\"away\":\"인디애나 페이서스\",\"score\":\"107-124\",\"result\":\"🔴패\"},{\"date\":\"26.11.30\",\"home\":\"클리블랜드 캐벌리어스\",\"away\":\"마이애미 히트\",\"score\":\"119-124\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"뉴욕 닉스\",\"away\":\"클리블랜드 캐벌리어스\",\"score\":\"121-102\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"시카고 불스\",\"away\":\"클리블랜드 캐벌리어스\",\"score\":\"122-108\",\"result\":\"🔴패\"},{\"date\":\"26.11.21\",\"home\":\"클리블랜드 캐벌리어스\",\"away\":\"인디애나 페이서스\",\"score\":\"128-119\",\"result\":\"🟢승\"}]"
 injuryHome: "Norman Powell[주요](Out - Strain) | Caleb Wilson[주요](Out)"
-injuryAway: "James Harden[경미](Day-To-Day) | Norchad Omier[주요](Out - Surgery) | Nae'Qwan Tomlin[주요](Out) | Evan Mobley[주요](Out - Sprain)"
+injuryAway: "Norchad Omier[주요](Out - Surgery) | Nae'Qwan Tomlin[주요](Out) | Evan Mobley[주요](Out - Sprain)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
