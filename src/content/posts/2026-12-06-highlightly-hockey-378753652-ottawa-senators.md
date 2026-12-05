@@ -19,7 +19,7 @@ summary: "오타와 세너터스는 앞선 35경기에서 19승 16패를 거두�
 homeRecent: "[{\"date\":\"26.12.04\",\"home\":\"오타와 세너터스\",\"away\":\"뉴저지 데블스\",\"score\":\"1-5\",\"result\":\"🔴패\"},{\"date\":\"26.12.01\",\"home\":\"내슈빌 프레데터스\",\"away\":\"오타와 세너터스\",\"score\":\"2-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.29\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"오타와 세너터스\",\"score\":\"3-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"탬파베이 라이트닝\",\"away\":\"오타와 세너터스\",\"score\":\"2-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"플로리다 팬더스\",\"away\":\"오타와 세너터스\",\"score\":\"5-3\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.12.03\",\"home\":\"몬트리올 캐네이디언스\",\"away\":\"탬파베이 라이트닝\",\"score\":\"1-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.29\",\"home\":\"플로리다 팬더스\",\"away\":\"탬파베이 라이트닝\",\"score\":\"1-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"탬파베이 라이트닝\",\"away\":\"오타와 세너터스\",\"score\":\"2-6\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"탬파베이 라이트닝\",\"away\":\"캐롤라이나 허리케인스\",\"score\":\"1-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"탬파베이 라이트닝\",\"away\":\"버펄로 세이버스\",\"score\":\"2-6\",\"result\":\"🔴패\"}]"
 injuryHome: "William Eklund[주요](Injured Reserve)"
-injuryAway: "Nikita Kucherov[경미](Day-To-Day) | Anthony Cirelli[경미](Day-To-Day) | Brandon Hagel[경미](Day-To-Day) | Sam O'Reilly[경미](Day-To-Day) | Erik Cernak[주요](Injured Reserve)"
+injuryAway: "Brandon Hagel[주요](Injured Reserve) | Nikita Kucherov[경미](Day-To-Day) | Anthony Cirelli[경미](Day-To-Day) | Sam O'Reilly[경미](Day-To-Day) | Erik Cernak[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 L. Ullmark|https://a.espncdn.com/i/headshots/mlb/players/full/3069285.png\"]"
 awayLineup: "[\"선발투수 A. Vasilevskiy|https://a.espncdn.com/i/headshots/mlb/players/full/2976847.png\"]"
 homeFormation: ""
