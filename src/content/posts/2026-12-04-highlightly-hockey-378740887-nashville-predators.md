@@ -19,7 +19,7 @@ summary: "내슈빌 프레데터스와 시카고 블랙호크스는 모두 최�
 homeRecent: "[{\"date\":\"26.12.01\",\"home\":\"내슈빌 프레데터스\",\"away\":\"오타와 세너터스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"디트로이트 레드윙스\",\"away\":\"내슈빌 프레데터스\",\"score\":\"2-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"내슈빌 프레데터스\",\"away\":\"유타 매머드\",\"score\":\"5-6\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"댈러스 스타스\",\"away\":\"내슈빌 프레데터스\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"내슈빌 프레데터스\",\"away\":\"피츠버그 펭귄스\",\"score\":\"4-3\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.01\",\"home\":\"위니펙 제츠\",\"away\":\"시카고 블랙호크스\",\"score\":\"2-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.30\",\"home\":\"시카고 블랙호크스\",\"away\":\"미네소타 와일드\",\"score\":\"3-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"시카고 블랙호크스\",\"away\":\"뉴욕 레인저스\",\"score\":\"2-1\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"시애틀 크라켄\",\"away\":\"시카고 블랙호크스\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"밴쿠버 카넉스\",\"away\":\"시카고 블랙호크스\",\"score\":\"3-6\",\"result\":\"🟢승\"}]"
 injuryHome: "없음"
-injuryAway: "Patrick Kane[주요](Injured Reserve) | Connor Bedard[주요](Injured Reserve) | Bowen Byram[주요](Injured Reserve)"
+injuryAway: "Kevin Korchinski[경미](Day-To-Day) | Patrick Kane[주요](Injured Reserve) | Connor Bedard[주요](Injured Reserve) | Bowen Byram[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 J. Saros|https://a.espncdn.com/i/headshots/mlb/players/full/3042109.png\"]"
 awayLineup: "[\"선발투수 S. Knight|https://a.espncdn.com/i/headshots/mlb/players/full/4565234.png\"]"
 homeFormation: ""
