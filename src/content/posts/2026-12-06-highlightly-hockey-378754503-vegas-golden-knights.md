@@ -19,7 +19,7 @@ summary: "베가스 골든나이츠은 승률 60%와 +17 득실에서 보여지�
 homeRecent: "[{\"date\":\"26.12.04\",\"home\":\"베가스 골든나이츠\",\"away\":\"유타 매머드\",\"score\":\"6-1\",\"result\":\"🟢승\"},{\"date\":\"26.12.02\",\"home\":\"LA 킹스\",\"away\":\"베가스 골든나이츠\",\"score\":\"4-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"베가스 골든나이츠\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"6-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"산호세 샤크스\",\"away\":\"베가스 골든나이츠\",\"score\":\"4-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.25\",\"home\":\"에드먼턴 오일러스\",\"away\":\"베가스 골든나이츠\",\"score\":\"3-5\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.03\",\"home\":\"유타 매머드\",\"away\":\"위니펙 제츠\",\"score\":\"6-5\",\"result\":\"🔴패\"},{\"date\":\"26.12.01\",\"home\":\"위니펙 제츠\",\"away\":\"시카고 블랙호크스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"뉴저지 데블스\",\"away\":\"위니펙 제츠\",\"score\":\"2-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"뉴욕 아일런더스\",\"away\":\"위니펙 제츠\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"보스턴 브루인스\",\"away\":\"위니펙 제츠\",\"score\":\"2-4\",\"result\":\"🟢승\"}]"
 injuryHome: "Mark Stone[주요](Out - Not Specified)"
-injuryAway: "없음"
+injuryAway: "Dylan DeMelo[주요](Injured Reserve) | Vladislav Namestnikov[주요](Injured Reserve - Not Specified) | Nick Bjugstad[주요](Injured Reserve - Surgery)"
 homeLineup: "[\"선발투수 C. Hart|https://a.espncdn.com/i/headshots/mlb/players/full/4064582.png\"]"
 awayLineup: "[\"선발투수 S. Skinner|https://a.espncdn.com/i/headshots/mlb/players/full/4268767.png\"]"
 homeFormation: ""
