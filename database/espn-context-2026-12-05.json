@@ -1,277 +1,5 @@
 [
   {
-    "home": "Utah Mammoth",
-    "away": "Winnipeg Jets",
-    "date": "2026-12-03T02:30:00.000Z",
-    "league": "NHL",
-    "sport": "hockey",
-    "espnSport": "hockey",
-    "gameId": "401892842",
-    "injuries": {
-      "home": [
-        {
-          "name": "Kailer Yamamoto",
-          "status": "Out",
-          "detail": ""
-        },
-        {
-          "name": "Nate Schmidt",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Mikhail Sergachev",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Michael Carcone",
-          "status": "Injured Reserve",
-          "detail": "Surgery"
-        },
-        {
-          "name": "John Marino",
-          "status": "Injured Reserve",
-          "detail": ""
-        }
-      ],
-      "away": [
-        {
-          "name": "Dylan DeMelo",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Isak Rosen",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Vladislav Namestnikov",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Nick Bjugstad",
-          "status": "Injured Reserve",
-          "detail": "Surgery"
-        }
-      ]
-    },
-    "standings": {
-      "home": {
-        "rank": "7",
-        "wins": "16",
-        "losses": "12",
-        "ties": null,
-        "winPercent": null,
-        "gamesBehind": "11",
-        "pointsFor": "104",
-        "pointsAgainst": "111"
-      },
-      "away": {
-        "rank": "8",
-        "wins": "14",
-        "losses": "11",
-        "ties": null,
-        "winPercent": null,
-        "gamesBehind": "13",
-        "pointsFor": "94",
-        "pointsAgainst": "98"
-      }
-    },
-    "h2h": {
-      "source": "seasonseries",
-      "text": "Series tied 1-1",
-      "totalGames": 1,
-      "games": [
-        {
-          "date": "2026-11-24T00:30:00Z",
-          "home": "Winnipeg Jets",
-          "away": "Utah Mammoth",
-          "homeScore": 4,
-          "awayScore": 2,
-          "isCompleted": true
-        }
-      ]
-    }
-  },
-  {
-    "home": "St. Louis Blues",
-    "away": "Pittsburgh Penguins",
-    "date": "2026-12-03T01:00:00.000Z",
-    "league": "NHL",
-    "sport": "hockey",
-    "espnSport": "hockey",
-    "gameId": "401892841",
-    "injuries": {
-      "home": [
-        {
-          "name": "Torey Krug",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Dillon Dube",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Tyler Tucker",
-          "status": "Injured Reserve",
-          "detail": "Surgery"
-        }
-      ],
-      "away": [
-        {
-          "name": "Connor Dewar",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Egor Chinakhov",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Nick Robertson",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Elmer Soderblom",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Ryan Graves",
-          "status": "Injured Reserve",
-          "detail": ""
-        }
-      ]
-    },
-    "standings": {
-      "home": {
-        "rank": "9",
-        "wins": "14",
-        "losses": "11",
-        "ties": null,
-        "winPercent": null,
-        "gamesBehind": "15",
-        "pointsFor": "92",
-        "pointsAgainst": "90"
-      },
-      "away": {
-        "rank": "16",
-        "wins": "10",
-        "losses": "16",
-        "ties": null,
-        "winPercent": null,
-        "gamesBehind": "23",
-        "pointsFor": "85",
-        "pointsAgainst": "99"
-      }
-    },
-    "h2h": {
-      "source": "seasonseries",
-      "text": "Series tied 1-1",
-      "totalGames": 1,
-      "games": [
-        {
-          "date": "2026-11-20T00:00:00Z",
-          "home": "Pittsburgh Penguins",
-          "away": "St. Louis Blues",
-          "homeScore": 2,
-          "awayScore": 5,
-          "isCompleted": true
-        }
-      ]
-    }
-  },
-  {
-    "home": "Montreal Canadiens",
-    "away": "Tampa Bay Lightning",
-    "date": "2026-12-03T00:30:00.000Z",
-    "league": "NHL",
-    "sport": "hockey",
-    "espnSport": "hockey",
-    "gameId": "401892840",
-    "injuries": {
-      "home": [
-        {
-          "name": "Kaiden Guhle",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Zack Bolduc",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Mike Matheson",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Chris Kreider",
-          "status": "Injured Reserve",
-          "detail": ""
-        }
-      ],
-      "away": [
-        {
-          "name": "Nikita Kucherov",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Anthony Cirelli",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Brandon Hagel",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Sam O'Reilly",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Erik Cernak",
-          "status": "Injured Reserve",
-          "detail": ""
-        }
-      ]
-    },
-    "standings": {
-      "home": {
-        "rank": "8",
-        "wins": "14",
-        "losses": "10",
-        "ties": null,
-        "winPercent": null,
-        "gamesBehind": "12",
-        "pointsFor": "81",
-        "pointsAgainst": "88"
-      },
-      "away": {
-        "rank": "5",
-        "wins": "17",
-        "losses": "8",
-        "ties": null,
-        "winPercent": null,
-        "gamesBehind": "9",
-        "pointsFor": "91",
-        "pointsAgainst": "79"
-      }
-    },
-    "h2h": null
-  },
-  {
     "home": "Vegas Golden Knights",
     "away": "Utah Mammoth",
     "date": "2026-12-04T03:00:00.000Z",
@@ -280,11 +8,17 @@
     "espnSport": "hockey",
     "gameId": "401892853",
     "injuries": {
-      "home": [],
+      "home": [
+        {
+          "name": "Mark Stone",
+          "status": "Out",
+          "detail": "Not Specified"
+        }
+      ],
       "away": [
         {
           "name": "Kailer Yamamoto",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -547,7 +281,7 @@
       "home": [
         {
           "name": "Brennan Othmann",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -562,6 +296,11 @@
         }
       ],
       "away": [
+        {
+          "name": "Mattias Samuelsson",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
         {
           "name": "Noah Ostlund",
           "status": "Injured Reserve",
@@ -614,20 +353,20 @@
     "injuries": {
       "home": [
         {
-          "name": "Andrei Svechnikov",
-          "status": "Out",
+          "name": "Nikolaj Ehlers",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
-          "name": "Nikolaj Ehlers",
-          "status": "Out",
+          "name": "Andrei Svechnikov",
+          "status": "Day-To-Day",
           "detail": ""
         }
       ],
       "away": [
         {
           "name": "Denton Mateychuk",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Concussion"
         }
       ]
@@ -682,22 +421,22 @@
       "home": [
         {
           "name": "Michael Rasmussen",
+          "status": "Out",
+          "detail": ""
+        },
+        {
+          "name": "William Wallinder",
+          "status": "Day-To-Day",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Mason Appleton",
           "status": "Day-To-Day",
           "detail": ""
         },
         {
           "name": "Simon Edvinsson",
           "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "William Wallinder",
-          "status": "Out",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Mason Appleton",
-          "status": "Out",
           "detail": ""
         },
         {
@@ -709,7 +448,7 @@
       "away": [
         {
           "name": "Fedor Svechkov",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -783,8 +522,13 @@
     "injuries": {
       "home": [
         {
+          "name": "Adam Fox",
+          "status": "Day-To-Day",
+          "detail": "Not Specified"
+        },
+        {
           "name": "Pavel Dorofeyev",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -801,19 +545,9 @@
           "name": "Alberts Smits",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Joe Veleno",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ],
       "away": [
-        {
-          "name": "Kiefer Sherwood",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
-        },
         {
           "name": "Igor Chernyshov",
           "status": "Injured Reserve",
@@ -946,29 +680,24 @@
       ],
       "away": [
         {
+          "name": "Jesper Bratt",
+          "status": "Injured Reserve",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Johnathan Kovacevic",
+          "status": "Injured Reserve",
+          "detail": "Not Specified"
+        },
+        {
           "name": "Amadeus Lombardi",
           "status": "Out",
-          "detail": ""
-        },
-        {
-          "name": "Jesper Bratt",
-          "status": "Out",
-          "detail": ""
-        },
-        {
-          "name": "Brenden Dillon",
-          "status": "Suspension",
           "detail": ""
         },
         {
           "name": "Anthony Mantha",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Johnathan Kovacevic",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
         }
       ]
     },
@@ -1022,7 +751,7 @@
       "home": [
         {
           "name": "Brennan Othmann",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
@@ -1089,8 +818,8 @@
     "injuries": {
       "home": [
         {
-          "name": "Connor Dewar",
-          "status": "Day-To-Day",
+          "name": "Elmer Soderblom",
+          "status": "Injured Reserve",
           "detail": ""
         },
         {
@@ -1104,11 +833,6 @@
           "detail": "Not Specified"
         },
         {
-          "name": "Elmer Soderblom",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
           "name": "Ryan Graves",
           "status": "Injured Reserve",
           "detail": ""
@@ -1116,29 +840,24 @@
       ],
       "away": [
         {
+          "name": "Jesper Bratt",
+          "status": "Injured Reserve",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Johnathan Kovacevic",
+          "status": "Injured Reserve",
+          "detail": "Not Specified"
+        },
+        {
           "name": "Amadeus Lombardi",
           "status": "Out",
-          "detail": ""
-        },
-        {
-          "name": "Jesper Bratt",
-          "status": "Out",
-          "detail": ""
-        },
-        {
-          "name": "Brenden Dillon",
-          "status": "Suspension",
           "detail": ""
         },
         {
           "name": "Anthony Mantha",
           "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Johnathan Kovacevic",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
         }
       ]
     },
@@ -1179,7 +898,7 @@
       "away": [
         {
           "name": "Denton Mateychuk",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Concussion"
         }
       ]
@@ -1220,7 +939,7 @@
       "home": [
         {
           "name": "Kaiden Guhle",
-          "status": "Day-To-Day",
+          "status": "Out",
           "detail": ""
         },
         {
@@ -1289,38 +1008,38 @@
         {
           "name": "Casey Mittelstadt",
           "status": "Day-To-Day",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "David Pastrnak",
+          "status": "Injured Reserve",
           "detail": ""
         },
         {
           "name": "Elias Lindholm",
           "status": "Injured Reserve",
           "detail": "Surgery"
-        },
-        {
-          "name": "David Pastrnak",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ],
       "away": [
         {
           "name": "Michael Rasmussen",
+          "status": "Out",
+          "detail": ""
+        },
+        {
+          "name": "William Wallinder",
+          "status": "Day-To-Day",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Mason Appleton",
           "status": "Day-To-Day",
           "detail": ""
         },
         {
           "name": "Simon Edvinsson",
           "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "William Wallinder",
-          "status": "Out",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Mason Appleton",
-          "status": "Out",
           "detail": ""
         },
         {
@@ -1384,11 +1103,6 @@
           "detail": ""
         },
         {
-          "name": "Leo Carlsson",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
           "name": "A.J. Greer",
           "status": "Injured Reserve",
           "detail": ""
@@ -1407,11 +1121,6 @@
         },
         {
           "name": "Philipp Grubauer",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Jake O'Brien",
           "status": "Injured Reserve",
           "detail": ""
         },
@@ -1498,6 +1207,11 @@
       ],
       "away": [
         {
+          "name": "Mattias Samuelsson",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
           "name": "Noah Ostlund",
           "status": "Injured Reserve",
           "detail": ""
@@ -1548,6 +1262,11 @@
     "gameId": "401892856",
     "injuries": {
       "home": [
+        {
+          "name": "Pavel Buchnevich",
+          "status": "Out",
+          "detail": ""
+        },
         {
           "name": "Torey Krug",
           "status": "Injured Reserve",
@@ -1631,6 +1350,11 @@
     "injuries": {
       "home": [
         {
+          "name": "Ryan Pulock",
+          "status": "Out",
+          "detail": ""
+        },
+        {
           "name": "Anthony Duclair",
           "status": "Injured Reserve",
           "detail": ""
@@ -1641,22 +1365,12 @@
           "detail": ""
         },
         {
-          "name": "Ryan Pulock",
-          "status": "Out",
-          "detail": ""
-        },
-        {
           "name": "Alexander Romanov",
           "status": "Injured Reserve",
           "detail": "Surgery"
         }
       ],
       "away": [
-        {
-          "name": "Kiefer Sherwood",
-          "status": "Injured Reserve",
-          "detail": "Not Specified"
-        },
         {
           "name": "Igor Chernyshov",
           "status": "Injured Reserve",
@@ -1713,865 +1427,713 @@
     }
   },
   {
-    "home": "Detroit Pistons",
-    "away": "Memphis Grizzlies",
-    "date": "2026-12-03T00:00:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910076",
+    "home": "St. Louis Blues",
+    "away": "Nashville Predators",
+    "date": "2026-12-06T22:00:00.000Z",
+    "league": "NHL",
+    "sport": "hockey",
+    "espnSport": "hockey",
+    "gameId": "401892872",
     "injuries": {
       "home": [
         {
-          "name": "Jalen Duren",
-          "status": "Out",
-          "detail": "Sprain"
-        },
-        {
-          "name": "Cade Cunningham",
+          "name": "Pavel Buchnevich",
           "status": "Out",
           "detail": ""
         },
         {
-          "name": "Ebuka Okorie",
-          "status": "Out",
-          "detail": "Strain"
+          "name": "Torey Krug",
+          "status": "Injured Reserve",
+          "detail": ""
         },
         {
-          "name": "Taurean Prince",
-          "status": "Out",
-          "detail": "Surgery"
-        }
-      ],
-      "away": [
-        {
-          "name": "Scotty Pippen Jr.",
-          "status": "Out",
-          "detail": "Soreness"
-        },
-        {
-          "name": "Cameron Boozer",
-          "status": "Out",
-          "detail": "Sprain"
-        },
-        {
-          "name": "Jerami Grant",
-          "status": "Out",
+          "name": "Dillon Dube",
+          "status": "Injured Reserve",
           "detail": "Not Specified"
         },
         {
-          "name": "GG Jackson",
-          "status": "Out",
-          "detail": "Surgery"
-        },
-        {
-          "name": "Richie Saunders",
-          "status": "Out",
+          "name": "Tyler Tucker",
+          "status": "Injured Reserve",
           "detail": "Surgery"
         }
-      ]
+      ],
+      "away": []
     },
     "standings": {
       "home": {
-        "rank": "3",
+        "rank": "9",
         "wins": "14",
-        "losses": "7",
+        "losses": "11",
         "ties": null,
-        "winPercent": ".667",
-        "gamesBehind": "3",
-        "pointsFor": "2341",
-        "pointsAgainst": "2217"
+        "winPercent": null,
+        "gamesBehind": "15",
+        "pointsFor": "92",
+        "pointsAgainst": "90"
       },
       "away": {
-        "rank": "6",
+        "rank": "5",
         "wins": "15",
-        "losses": "8",
+        "losses": "7",
         "ties": null,
-        "winPercent": ".652",
-        "gamesBehind": "3",
-        "pointsFor": "2676",
-        "pointsAgainst": "2515"
+        "winPercent": null,
+        "gamesBehind": "10",
+        "pointsFor": "90",
+        "pointsAgainst": "81"
       }
     },
-    "h2h": null
+    "h2h": {
+      "source": "seasonseries",
+      "text": "NSH leads series 2-0",
+      "totalGames": 2,
+      "games": [
+        {
+          "date": "2026-10-18T00:00:00Z",
+          "home": "Nashville Predators",
+          "away": "St. Louis Blues",
+          "homeScore": 5,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2026-11-07T18:00:00Z",
+          "home": "Nashville Predators",
+          "away": "St. Louis Blues",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        }
+      ]
+    }
   },
   {
-    "home": "Philadelphia 76ers",
-    "away": "Denver Nuggets",
-    "date": "2026-12-03T00:00:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910077",
+    "home": "Pittsburgh Penguins",
+    "away": "San Jose Sharks",
+    "date": "2026-12-06T20:00:00.000Z",
+    "league": "NHL",
+    "sport": "hockey",
+    "espnSport": "hockey",
+    "gameId": "401892871",
     "injuries": {
       "home": [
         {
-          "name": "Dean Wade",
-          "status": "Out",
+          "name": "Elmer Soderblom",
+          "status": "Injured Reserve",
           "detail": ""
         },
         {
-          "name": "Jaylen Brown",
-          "status": "Out",
+          "name": "Egor Chinakhov",
+          "status": "Injured Reserve",
           "detail": ""
         },
         {
-          "name": "Ariel Hukporti",
-          "status": "Out",
-          "detail": "Surgery"
+          "name": "Nick Robertson",
+          "status": "Injured Reserve",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Ryan Graves",
+          "status": "Injured Reserve",
+          "detail": ""
         }
       ],
       "away": [
         {
-          "name": "Spencer Jones",
-          "status": "Out",
-          "detail": "Sprain"
-        }
-      ]
-    },
-    "standings": {
-      "home": {
-        "rank": "1",
-        "wins": "18",
-        "losses": "5",
-        "ties": null,
-        "winPercent": ".783",
-        "gamesBehind": "-",
-        "pointsFor": "2612",
-        "pointsAgainst": "2564"
-      },
-      "away": {
-        "rank": "8",
-        "wins": "11",
-        "losses": "9",
-        "ties": null,
-        "winPercent": ".550",
-        "gamesBehind": "5.5",
-        "pointsFor": "2283",
-        "pointsAgainst": "2304"
-      }
-    },
-    "h2h": null
-  },
-  {
-    "home": "Boston Celtics",
-    "away": "Charlotte Hornets",
-    "date": "2026-12-03T00:30:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910078",
-    "injuries": {
-      "home": [],
-      "away": [
-        {
-          "name": "Dennis Schroder",
-          "status": "Out",
-          "detail": "Strain"
+          "name": "Igor Chernyshov",
+          "status": "Injured Reserve",
+          "detail": ""
         },
         {
-          "name": "Kon Knueppel",
-          "status": "Out",
-          "detail": "Strain"
+          "name": "Quentin Musty",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Kyle Keyser",
+          "status": "Injured Reserve",
+          "detail": ""
         }
       ]
     },
     "standings": {
       "home": {
-        "rank": "4",
-        "wins": "14",
-        "losses": "8",
+        "rank": "16",
+        "wins": "10",
+        "losses": "16",
         "ties": null,
-        "winPercent": ".636",
-        "gamesBehind": "3.5",
-        "pointsFor": "2443",
-        "pointsAgainst": "2265"
+        "winPercent": null,
+        "gamesBehind": "23",
+        "pointsFor": "85",
+        "pointsAgainst": "99"
       },
       "away": {
         "rank": "14",
-        "wins": "5",
-        "losses": "15",
+        "wins": "12",
+        "losses": "17",
         "ties": null,
-        "winPercent": ".250",
-        "gamesBehind": "11.5",
-        "pointsFor": "2045",
-        "pointsAgainst": "2207"
+        "winPercent": null,
+        "gamesBehind": "20",
+        "pointsFor": "83",
+        "pointsAgainst": "123"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "BOS leads series 2-0",
+      "text": "PIT leads series 1-0",
       "totalGames": 1,
       "games": [
         {
-          "date": "2026-11-07T00:00:00Z",
-          "home": "Charlotte Hornets",
-          "away": "Boston Celtics",
-          "homeScore": 80,
-          "awayScore": 119,
+          "date": "2026-11-12T03:00:00Z",
+          "home": "San Jose Sharks",
+          "away": "Pittsburgh Penguins",
+          "homeScore": 2,
+          "awayScore": 3,
           "isCompleted": true
         }
       ]
     }
   },
   {
-    "home": "New Orleans Pelicans",
-    "away": "Los Angeles Lakers",
-    "date": "2026-12-03T01:00:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910081",
+    "home": "Vancouver Canucks",
+    "away": "Dallas Stars",
+    "date": "2026-12-06T03:00:00.000Z",
+    "league": "NHL",
+    "sport": "hockey",
+    "espnSport": "hockey",
+    "gameId": "401892870",
     "injuries": {
       "home": [
         {
-          "name": "Herbert Jones",
-          "status": "Day-To-Day",
-          "detail": "Tendinitis"
+          "name": "Zeev Buium",
+          "status": "Out",
+          "detail": ""
         },
         {
-          "name": "Bennedict Mathurin",
+          "name": "Filip Chytil",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Elias Pettersson",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Elias N. Pettersson",
           "status": "Day-To-Day",
           "detail": ""
         },
         {
-          "name": "Jalen Green",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Julian Reese",
-          "status": "Day-To-Day",
+          "name": "Brendan Gallagher",
+          "status": "Injured Reserve",
           "detail": ""
         }
       ],
       "away": [
         {
-          "name": "Matisse Thybulle",
-          "status": "Day-To-Day",
+          "name": "Radek Faksa",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Kyle Capobianco",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Lian Bichsel",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Matt Duchene",
+          "status": "Injured Reserve",
           "detail": ""
         }
       ]
     },
     "standings": {
       "home": {
-        "rank": "12",
-        "wins": "7",
-        "losses": "16",
+        "rank": "16",
+        "wins": "6",
+        "losses": "22",
         "ties": null,
-        "winPercent": ".304",
-        "gamesBehind": "11",
-        "pointsFor": "2626",
-        "pointsAgainst": "2778"
+        "winPercent": null,
+        "gamesBehind": "32",
+        "pointsFor": "80",
+        "pointsAgainst": "131"
       },
       "away": {
-        "rank": "3",
+        "rank": "6",
         "wins": "17",
-        "losses": "5",
-        "ties": null,
-        "winPercent": ".773",
-        "gamesBehind": "0.5",
-        "pointsFor": "2582",
-        "pointsAgainst": "2456"
-      }
-    },
-    "h2h": null
-  },
-  {
-    "home": "Dallas Mavericks",
-    "away": "Orlando Magic",
-    "date": "2026-12-03T01:00:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910079",
-    "injuries": {
-      "home": [
-        {
-          "name": "Marcus Sasser",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Caleb Martin",
-          "status": "Day-To-Day",
-          "detail": "Sprain"
-        },
-        {
-          "name": "Tobi Lawal",
-          "status": "Out",
-          "detail": "Strain"
-        },
-        {
-          "name": "Tarik Biberovic",
-          "status": "Out",
-          "detail": "Inflammation"
-        },
-        {
-          "name": "Dereck Lively II",
-          "status": "Out",
-          "detail": "Surgery"
-        }
-      ],
-      "away": [
-        {
-          "name": "Paolo Banchero",
-          "status": "Out",
-          "detail": "Sprain"
-        },
-        {
-          "name": "Izaiyah Nelson",
-          "status": "Out",
-          "detail": "Surgery"
-        },
-        {
-          "name": "Jonathan Isaac",
-          "status": "Out",
-          "detail": "Not Specified"
-        },
-        {
-          "name": "Noah Penda",
-          "status": "Out",
-          "detail": "Strain"
-        }
-      ]
-    },
-    "standings": {
-      "home": {
-        "rank": "7",
-        "wins": "12",
         "losses": "9",
         "ties": null,
-        "winPercent": ".571",
-        "gamesBehind": "5",
-        "pointsFor": "2341",
-        "pointsAgainst": "2351"
-      },
-      "away": {
-        "rank": "7",
-        "wins": "10",
-        "losses": "10",
-        "ties": null,
-        "winPercent": ".500",
-        "gamesBehind": "6.5",
-        "pointsFor": "2154",
-        "pointsAgainst": "2198"
+        "winPercent": null,
+        "gamesBehind": "10",
+        "pointsFor": "83",
+        "pointsAgainst": "74"
       }
     },
     "h2h": null
   },
   {
-    "home": "Milwaukee Bucks",
-    "away": "New York Knicks",
-    "date": "2026-12-03T01:00:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910080",
+    "home": "Los Angeles Kings",
+    "away": "Utah Mammoth",
+    "date": "2026-12-06T03:00:00.000Z",
+    "league": "NHL",
+    "sport": "hockey",
+    "espnSport": "hockey",
+    "gameId": "401892869",
     "injuries": {
       "home": [
         {
-          "name": "Kasparas Jakucionis",
-          "status": "Out",
+          "name": "Erik Gustafsson",
+          "status": "Injured Reserve",
+          "detail": "Fracture"
+        },
+        {
+          "name": "Jakub Dvorak",
+          "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Cormac Ryan",
-          "status": "Day-To-Day",
-          "detail": "Soreness"
-        },
-        {
-          "name": "Myles Turner",
-          "status": "Out",
-          "detail": "Sprain"
         }
       ],
       "away": [
         {
-          "name": "Karl-Anthony Towns",
-          "status": "Day-To-Day",
-          "detail": "Soreness"
-        },
-        {
-          "name": "Jordan Clarkson",
+          "name": "Kailer Yamamoto",
           "status": "Day-To-Day",
           "detail": ""
         },
         {
-          "name": "Andre Drummond",
-          "status": "Out",
-          "detail": "Not Specified"
+          "name": "Nate Schmidt",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Mikhail Sergachev",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Michael Carcone",
+          "status": "Injured Reserve",
+          "detail": "Surgery"
+        },
+        {
+          "name": "John Marino",
+          "status": "Injured Reserve",
+          "detail": ""
         }
       ]
     },
     "standings": {
       "home": {
         "rank": "15",
-        "wins": "5",
-        "losses": "18",
-        "ties": null,
-        "winPercent": ".217",
-        "gamesBehind": "13",
-        "pointsFor": "2535",
-        "pointsAgainst": "2736"
-      },
-      "away": {
-        "rank": "6",
-        "wins": "12",
-        "losses": "10",
-        "ties": null,
-        "winPercent": ".545",
-        "gamesBehind": "5.5",
-        "pointsFor": "2406",
-        "pointsAgainst": "2334"
-      }
-    },
-    "h2h": {
-      "source": "seasonseries",
-      "text": "Series tied 1-1",
-      "totalGames": 1,
-      "games": [
-        {
-          "date": "2026-11-11T00:30:00Z",
-          "home": "New York Knicks",
-          "away": "Milwaukee Bucks",
-          "homeScore": 117,
-          "awayScore": 85,
-          "isCompleted": true
-        }
-      ]
-    }
-  },
-  {
-    "home": "Oklahoma City Thunder",
-    "away": "Brooklyn Nets",
-    "date": "2026-12-03T01:00:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910082",
-    "injuries": {
-      "home": [
-        {
-          "name": "Ajay Mitchell",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Jaylin Williams",
-          "status": "Out",
-          "detail": "Spasms"
-        },
-        {
-          "name": "Jalen Williams",
-          "status": "Out",
-          "detail": "Fracture"
-        },
-        {
-          "name": "Thomas Sorber",
-          "status": "Out",
-          "detail": ""
-        },
-        {
-          "name": "Cason Wallace",
-          "status": "Out",
-          "detail": "Surgery"
-        }
-      ],
-      "away": [
-        {
-          "name": "Moritz Wagner",
-          "status": "Out",
-          "detail": "Soreness"
-        },
-        {
-          "name": "Nolan Traore",
-          "status": "Out",
-          "detail": "Strain"
-        }
-      ]
-    },
-    "standings": {
-      "home": {
-        "rank": "10",
         "wins": "11",
-        "losses": "11",
+        "losses": "13",
         "ties": null,
-        "winPercent": ".500",
-        "gamesBehind": "6.5",
-        "pointsFor": "2478",
-        "pointsAgainst": "2436"
+        "winPercent": null,
+        "gamesBehind": "22",
+        "pointsFor": "77",
+        "pointsAgainst": "86"
       },
       "away": {
-        "rank": "13",
-        "wins": "6",
-        "losses": "15",
+        "rank": "7",
+        "wins": "16",
+        "losses": "12",
         "ties": null,
-        "winPercent": ".286",
+        "winPercent": null,
         "gamesBehind": "11",
-        "pointsFor": "2321",
-        "pointsAgainst": "2481"
+        "pointsFor": "104",
+        "pointsAgainst": "111"
       }
     },
-    "h2h": {
-      "source": "seasonseries",
-      "text": "Series tied 1-1",
-      "totalGames": 1,
-      "games": [
-        {
-          "date": "2026-12-01T00:30:00Z",
-          "home": "Brooklyn Nets",
-          "away": "Oklahoma City Thunder",
-          "homeScore": 101,
-          "awayScore": 109,
-          "isCompleted": true
-        }
-      ]
-    }
+    "h2h": null
   },
   {
-    "home": "Atlanta Hawks",
-    "away": "Indiana Pacers",
-    "date": "2026-12-03T01:00:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910085",
+    "home": "Minnesota Wild",
+    "away": "Philadelphia Flyers",
+    "date": "2026-12-06T01:00:00.000Z",
+    "league": "NHL",
+    "sport": "hockey",
+    "espnSport": "hockey",
+    "gameId": "401892868",
     "injuries": {
       "home": [
         {
-          "name": "Asa Newell",
-          "status": "Out",
+          "name": "Danila Yurov",
+          "status": "Injured Reserve",
           "detail": ""
         },
         {
-          "name": "CJ McCollum",
-          "status": "Out",
-          "detail": "Strain"
-        },
-        {
-          "name": "Mouhamed Gueye",
-          "status": "Out",
-          "detail": "Fracture"
-        },
-        {
-          "name": "Henri Veesaar",
-          "status": "Out",
+          "name": "Olli Maatta",
+          "status": "Injured Reserve",
           "detail": ""
         }
       ],
       "away": [
         {
-          "name": "Quenton Jackson",
-          "status": "Day-To-Day",
-          "detail": "Soreness"
-        },
-        {
-          "name": "T.J. McConnell",
-          "status": "Day-To-Day",
+          "name": "Nikita Grebenkin",
+          "status": "Injured Reserve",
           "detail": ""
-        },
-        {
-          "name": "Tyrese Haliburton",
-          "status": "Out",
-          "detail": ""
-        },
-        {
-          "name": "Johnny Furphy",
-          "status": "Out",
-          "detail": "Surgery"
-        },
-        {
-          "name": "Ben Sheppard",
-          "status": "Out",
-          "detail": ""
-        }
-      ]
-    },
-    "standings": {
-      "home": {
-        "rank": "5",
-        "wins": "13",
-        "losses": "8",
-        "ties": null,
-        "winPercent": ".619",
-        "gamesBehind": "4",
-        "pointsFor": "2422",
-        "pointsAgainst": "2357"
-      },
-      "away": {
-        "rank": "11",
-        "wins": "8",
-        "losses": "14",
-        "ties": null,
-        "winPercent": ".364",
-        "gamesBehind": "9.5",
-        "pointsFor": "2468",
-        "pointsAgainst": "2528"
-      }
-    },
-    "h2h": {
-      "source": "seasonseries",
-      "text": "Series tied 1-1",
-      "totalGames": 1,
-      "games": [
-        {
-          "date": "2026-11-03T00:30:00Z",
-          "home": "Indiana Pacers",
-          "away": "Atlanta Hawks",
-          "homeScore": 104,
-          "awayScore": 108,
-          "isCompleted": true
-        }
-      ]
-    }
-  },
-  {
-    "home": "San Antonio Spurs",
-    "away": "Toronto Raptors",
-    "date": "2026-12-03T01:00:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910088",
-    "injuries": {
-      "home": [
-        {
-          "name": "Jayden Quaintance",
-          "status": "Out",
-          "detail": "Surgery"
-        },
-        {
-          "name": "Tobias Harris",
-          "status": "Out",
-          "detail": "Strain"
-        }
-      ],
-      "away": [
-        {
-          "name": "Collin Murray-Boyles",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Trayce Jackson-Davis",
-          "status": "Day-To-Day",
-          "detail": "Sprain"
-        },
-        {
-          "name": "Scottie Barnes",
-          "status": "Day-To-Day",
-          "detail": "Soreness"
-        },
-        {
-          "name": "Immanuel Quickley",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Kawhi Leonard",
-          "status": "Out",
-          "detail": "Inflammation"
         }
       ]
     },
     "standings": {
       "home": {
         "rank": "1",
-        "wins": "18",
+        "wins": "20",
         "losses": "5",
         "ties": null,
-        "winPercent": ".783",
+        "winPercent": null,
         "gamesBehind": "-",
-        "pointsFor": "2698",
-        "pointsAgainst": "2456"
+        "pointsFor": "113",
+        "pointsAgainst": "76"
       },
       "away": {
-        "rank": "9",
-        "wins": "8",
-        "losses": "13",
+        "rank": "13",
+        "wins": "10",
+        "losses": "15",
         "ties": null,
-        "winPercent": ".381",
+        "winPercent": null,
+        "gamesBehind": "19",
+        "pointsFor": "80",
+        "pointsAgainst": "105"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "MIN leads series 1-0",
+      "totalGames": 1,
+      "games": [
+        {
+          "date": "2026-11-04T00:00:00Z",
+          "home": "Philadelphia Flyers",
+          "away": "Minnesota Wild",
+          "homeScore": 2,
+          "awayScore": 4,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Vegas Golden Knights",
+    "away": "Winnipeg Jets",
+    "date": "2026-12-06T00:00:00.000Z",
+    "league": "NHL",
+    "sport": "hockey",
+    "espnSport": "hockey",
+    "gameId": "401892867",
+    "injuries": {
+      "home": [
+        {
+          "name": "Mark Stone",
+          "status": "Out",
+          "detail": "Not Specified"
+        }
+      ],
+      "away": [
+        {
+          "name": "Isak Rosen",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Dylan DeMelo",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Vladislav Namestnikov",
+          "status": "Injured Reserve",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Nick Bjugstad",
+          "status": "Injured Reserve",
+          "detail": "Surgery"
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "3",
+        "wins": "17",
+        "losses": "7",
+        "ties": null,
+        "winPercent": null,
+        "gamesBehind": "6",
+        "pointsFor": "106",
+        "pointsAgainst": "89"
+      },
+      "away": {
+        "rank": "8",
+        "wins": "14",
+        "losses": "11",
+        "ties": null,
+        "winPercent": null,
+        "gamesBehind": "13",
+        "pointsFor": "94",
+        "pointsAgainst": "98"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "VGK leads series 1-0",
+      "totalGames": 1,
+      "games": [
+        {
+          "date": "2026-11-22T00:00:00Z",
+          "home": "Winnipeg Jets",
+          "away": "Vegas Golden Knights",
+          "homeScore": 4,
+          "awayScore": 5,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Ottawa Senators",
+    "away": "Tampa Bay Lightning",
+    "date": "2026-12-06T00:00:00.000Z",
+    "league": "NHL",
+    "sport": "hockey",
+    "espnSport": "hockey",
+    "gameId": "401892864",
+    "injuries": {
+      "home": [
+        {
+          "name": "William Eklund",
+          "status": "Injured Reserve",
+          "detail": ""
+        }
+      ],
+      "away": [
+        {
+          "name": "Nikita Kucherov",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Anthony Cirelli",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Brandon Hagel",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Sam O'Reilly",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Erik Cernak",
+          "status": "Injured Reserve",
+          "detail": ""
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "3",
+        "wins": "18",
+        "losses": "9",
+        "ties": null,
+        "winPercent": null,
+        "gamesBehind": "6",
+        "pointsFor": "96",
+        "pointsAgainst": "88"
+      },
+      "away": {
+        "rank": "5",
+        "wins": "17",
+        "losses": "8",
+        "ties": null,
+        "winPercent": null,
         "gamesBehind": "9",
-        "pointsFor": "2361",
-        "pointsAgainst": "2342"
+        "pointsFor": "91",
+        "pointsAgainst": "79"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "OTT leads series 1-0",
+      "totalGames": 1,
+      "games": [
+        {
+          "date": "2026-11-27T20:00:00Z",
+          "home": "Tampa Bay Lightning",
+          "away": "Ottawa Senators",
+          "homeScore": 2,
+          "awayScore": 6,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "New York Rangers",
+    "away": "Colorado Avalanche",
+    "date": "2026-12-06T00:00:00.000Z",
+    "league": "NHL",
+    "sport": "hockey",
+    "espnSport": "hockey",
+    "gameId": "401892865",
+    "injuries": {
+      "home": [
+        {
+          "name": "Adam Fox",
+          "status": "Day-To-Day",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Pavel Dorofeyev",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Gabe Perreault",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Oliver Bjorkstrand",
+          "status": "Injured Reserve",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Alberts Smits",
+          "status": "Injured Reserve",
+          "detail": ""
+        }
+      ],
+      "away": [
+        {
+          "name": "Fedor Svechkov",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Zachary L'Heureux",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Martin Necas",
+          "status": "Out",
+          "detail": ""
+        },
+        {
+          "name": "Nathan MacKinnon",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Josh Manson",
+          "status": "Injured Reserve",
+          "detail": ""
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "9",
+        "wins": "15",
+        "losses": "12",
+        "ties": null,
+        "winPercent": null,
+        "gamesBehind": "14",
+        "pointsFor": "82",
+        "pointsAgainst": "78"
+      },
+      "away": {
+        "rank": "4",
+        "wins": "18",
+        "losses": "7",
+        "ties": null,
+        "winPercent": null,
+        "gamesBehind": "7",
+        "pointsFor": "116",
+        "pointsAgainst": "77"
       }
     },
     "h2h": null
   },
   {
-    "home": "Phoenix Suns",
-    "away": "Sacramento Kings",
-    "date": "2026-12-03T02:00:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910083",
+    "home": "Carolina Hurricanes",
+    "away": "Toronto Maple Leafs",
+    "date": "2026-12-06T00:00:00.000Z",
+    "league": "NHL",
+    "sport": "hockey",
+    "espnSport": "hockey",
+    "gameId": "401892866",
     "injuries": {
       "home": [
         {
-          "name": "Dejounte Murray",
-          "status": "Out",
+          "name": "Nikolaj Ehlers",
+          "status": "Day-To-Day",
           "detail": ""
         },
         {
-          "name": "Mark Williams",
-          "status": "Out",
-          "detail": "Surgery"
+          "name": "Andrei Svechnikov",
+          "status": "Day-To-Day",
+          "detail": ""
         }
       ],
       "away": [
         {
-          "name": "Zach LaVine",
-          "status": "Out",
-          "detail": "Soreness"
+          "name": "Chris Tanev",
+          "status": "Injured Reserve",
+          "detail": ""
         },
         {
-          "name": "Ben Simmons",
-          "status": "Out",
+          "name": "Cole McWard",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Miles Wood",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Marshall Rifai",
+          "status": "Injured Reserve",
+          "detail": ""
+        },
+        {
+          "name": "Max Domi",
+          "status": "Injured Reserve",
           "detail": "Surgery"
         }
       ]
     },
     "standings": {
       "home": {
-        "rank": "11",
-        "wins": "10",
-        "losses": "11",
+        "rank": "1",
+        "wins": "21",
+        "losses": "4",
         "ties": null,
-        "winPercent": ".476",
-        "gamesBehind": "7",
-        "pointsFor": "2359",
-        "pointsAgainst": "2386"
+        "winPercent": null,
+        "gamesBehind": "-",
+        "pointsFor": "113",
+        "pointsAgainst": "61"
       },
       "away": {
-        "rank": "15",
-        "wins": "2",
-        "losses": "19",
+        "rank": "12",
+        "wins": "11",
+        "losses": "15",
         "ties": null,
-        "winPercent": ".095",
-        "gamesBehind": "15",
-        "pointsFor": "2230",
-        "pointsAgainst": "2503"
+        "winPercent": null,
+        "gamesBehind": "19",
+        "pointsFor": "91",
+        "pointsAgainst": "100"
       }
     },
-    "h2h": {
-      "source": "seasonseries",
-      "text": "PHX leads series 2-0",
-      "totalGames": 1,
-      "games": [
-        {
-          "date": "2026-11-19T03:00:00Z",
-          "home": "Sacramento Kings",
-          "away": "Phoenix Suns",
-          "homeScore": 107,
-          "awayScore": 128,
-          "isCompleted": true
-        }
-      ]
-    }
-  },
-  {
-    "home": "LA Clippers",
-    "away": "Minnesota Timberwolves",
-    "date": "2026-12-03T03:30:00.000Z",
-    "league": "NBA",
-    "sport": "basketball",
-    "espnSport": "basketball",
-    "gameId": "401910084",
-    "injuries": {
-      "home": [
-        {
-          "name": "Darius Garland",
-          "status": "Day-To-Day",
-          "detail": "Soreness"
-        },
-        {
-          "name": "Brandon Ingram",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Rui Hachimura",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Yanic Konan Niederhauser",
-          "status": "Out",
-          "detail": "Soreness"
-        },
-        {
-          "name": "Bradley Beal",
-          "status": "Out",
-          "detail": "Inflammation"
-        }
-      ],
-      "away": [
-        {
-          "name": "Rudy Gobert",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "LaMelo Ball",
-          "status": "Out",
-          "detail": "Sprain"
-        },
-        {
-          "name": "Jaylen Clark",
-          "status": "Out",
-          "detail": "Strain"
-        },
-        {
-          "name": "Donte DiVincenzo",
-          "status": "Out",
-          "detail": "Surgery"
-        },
-        {
-          "name": "Anthony Edwards",
-          "status": "Out",
-          "detail": "Surgery"
-        }
-      ]
-    },
-    "standings": {
-      "home": {
-        "rank": "13",
-        "wins": "5",
-        "losses": "16",
-        "ties": null,
-        "winPercent": ".238",
-        "gamesBehind": "12",
-        "pointsFor": "2301",
-        "pointsAgainst": "2423"
-      },
-      "away": {
-        "rank": "4",
-        "wins": "17",
-        "losses": "6",
-        "ties": null,
-        "winPercent": ".739",
-        "gamesBehind": "1",
-        "pointsFor": "2670",
-        "pointsAgainst": "2448"
-      }
-    },
-    "h2h": {
-      "source": "seasonseries",
-      "text": "MIN leads series 2-0",
-      "totalGames": 1,
-      "games": [
-        {
-          "date": "2026-10-31T00:00:00Z",
-          "home": "Minnesota Timberwolves",
-          "away": "LA Clippers",
-          "homeScore": 127,
-          "awayScore": 101,
-          "isCompleted": true
-        }
-      ]
-    }
+    "h2h": null
   },
   {
     "home": "Miami Heat",
@@ -2732,14 +2294,19 @@
     "injuries": {
       "home": [
         {
+          "name": "Yang Hansen",
+          "status": "Out",
+          "detail": "Sprain"
+        },
+        {
           "name": "Robert Williams III",
           "status": "Out",
           "detail": ""
         },
         {
-          "name": "Yang Hansen",
-          "status": "Out",
-          "detail": "Sprain"
+          "name": "Jrue Holiday",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
         },
         {
           "name": "Damian Lillard",
@@ -2750,11 +2317,6 @@
           "name": "Vit Krejci",
           "status": "Out",
           "detail": ""
-        },
-        {
-          "name": "Shaedon Sharpe",
-          "status": "Out",
-          "detail": "Surgery"
         }
       ],
       "away": [
@@ -2828,6 +2390,11 @@
     "gameId": "401909450",
     "injuries": {
       "home": [
+        {
+          "name": "Luguentz Dort",
+          "status": "Day-To-Day",
+          "detail": "Bruise"
+        },
         {
           "name": "Asa Newell",
           "status": "Out",
@@ -2929,14 +2496,14 @@
       ],
       "away": [
         {
-          "name": "Jayden Quaintance",
-          "status": "Out",
-          "detail": "Surgery"
-        },
-        {
           "name": "Tobias Harris",
           "status": "Out",
           "detail": "Strain"
+        },
+        {
+          "name": "Jayden Quaintance",
+          "status": "Out",
+          "detail": "Surgery"
         }
       ]
     },
@@ -2997,9 +2564,9 @@
     "injuries": {
       "home": [
         {
-          "name": "Jalen Duren",
+          "name": "Ebuka Okorie",
           "status": "Out",
-          "detail": "Sprain"
+          "detail": "Strain"
         },
         {
           "name": "Cade Cunningham",
@@ -3007,9 +2574,9 @@
           "detail": ""
         },
         {
-          "name": "Ebuka Okorie",
+          "name": "Jalen Duren",
           "status": "Out",
-          "detail": "Strain"
+          "detail": "Sprain"
         },
         {
           "name": "Taurean Prince",
@@ -3068,14 +2635,19 @@
     "injuries": {
       "home": [
         {
+          "name": "Yang Hansen",
+          "status": "Out",
+          "detail": "Sprain"
+        },
+        {
           "name": "Robert Williams III",
           "status": "Out",
           "detail": ""
         },
         {
-          "name": "Yang Hansen",
-          "status": "Out",
-          "detail": "Sprain"
+          "name": "Jrue Holiday",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
         },
         {
           "name": "Damian Lillard",
@@ -3086,11 +2658,6 @@
           "name": "Vit Krejci",
           "status": "Out",
           "detail": ""
-        },
-        {
-          "name": "Shaedon Sharpe",
-          "status": "Out",
-          "detail": "Surgery"
         }
       ],
       "away": [
@@ -3158,5 +2725,524 @@
         }
       ]
     }
+  },
+  {
+    "home": "Houston Rockets",
+    "away": "Phoenix Suns",
+    "date": "2026-12-06T20:30:00.000Z",
+    "league": "NBA",
+    "sport": "basketball",
+    "espnSport": "basketball",
+    "gameId": "401937096",
+    "injuries": {
+      "home": [],
+      "away": [
+        {
+          "name": "Dejounte Murray",
+          "status": "Out",
+          "detail": ""
+        },
+        {
+          "name": "Mark Williams",
+          "status": "Out",
+          "detail": "Surgery"
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "2",
+        "wins": "17",
+        "losses": "5",
+        "ties": null,
+        "winPercent": ".773",
+        "gamesBehind": "0.5",
+        "pointsFor": "2602",
+        "pointsAgainst": "2400"
+      },
+      "away": {
+        "rank": "11",
+        "wins": "10",
+        "losses": "11",
+        "ties": null,
+        "winPercent": ".476",
+        "gamesBehind": "7",
+        "pointsFor": "2359",
+        "pointsAgainst": "2386"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 1-1",
+      "totalGames": 2,
+      "games": [
+        {
+          "date": "2026-11-08T02:00:00Z",
+          "home": "Phoenix Suns",
+          "away": "Houston Rockets",
+          "homeScore": 102,
+          "awayScore": 99,
+          "isCompleted": true
+        },
+        {
+          "date": "2026-11-26T01:30:00Z",
+          "home": "Houston Rockets",
+          "away": "Phoenix Suns",
+          "homeScore": 116,
+          "awayScore": 104,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Utah Jazz",
+    "away": "Milwaukee Bucks",
+    "date": "2026-12-06T22:00:00.000Z",
+    "league": "NBA",
+    "sport": "basketball",
+    "espnSport": "basketball",
+    "gameId": "401937097",
+    "injuries": {
+      "home": [
+        {
+          "name": "Josh Green",
+          "status": "Day-To-Day",
+          "detail": "Sprain"
+        },
+        {
+          "name": "Svi Mykhailiuk",
+          "status": "Out",
+          "detail": "Strain"
+        },
+        {
+          "name": "Lauri Markkanen",
+          "status": "Out",
+          "detail": "Fracture"
+        },
+        {
+          "name": "Jaren Jackson Jr.",
+          "status": "Out",
+          "detail": "Not Specified"
+        }
+      ],
+      "away": [
+        {
+          "name": "Kasparas Jakucionis",
+          "status": "Out",
+          "detail": ""
+        },
+        {
+          "name": "Cormac Ryan",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
+        },
+        {
+          "name": "Myles Turner",
+          "status": "Out",
+          "detail": "Sprain"
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "14",
+        "wins": "5",
+        "losses": "18",
+        "ties": null,
+        "winPercent": ".217",
+        "gamesBehind": "13",
+        "pointsFor": "2491",
+        "pointsAgainst": "2645"
+      },
+      "away": {
+        "rank": "15",
+        "wins": "5",
+        "losses": "18",
+        "ties": null,
+        "winPercent": ".217",
+        "gamesBehind": "13",
+        "pointsFor": "2535",
+        "pointsAgainst": "2736"
+      }
+    },
+    "h2h": null
+  },
+  {
+    "home": "Cleveland Cavaliers",
+    "away": "Orlando Magic",
+    "date": "2026-12-06T23:00:00.000Z",
+    "league": "NBA",
+    "sport": "basketball",
+    "espnSport": "basketball",
+    "gameId": "401937098",
+    "injuries": {
+      "home": [
+        {
+          "name": "Norchad Omier",
+          "status": "Out",
+          "detail": "Surgery"
+        },
+        {
+          "name": "Nae'Qwan Tomlin",
+          "status": "Out",
+          "detail": ""
+        },
+        {
+          "name": "Evan Mobley",
+          "status": "Out",
+          "detail": "Sprain"
+        }
+      ],
+      "away": [
+        {
+          "name": "Paolo Banchero",
+          "status": "Out",
+          "detail": "Sprain"
+        },
+        {
+          "name": "Izaiyah Nelson",
+          "status": "Out",
+          "detail": "Surgery"
+        },
+        {
+          "name": "Jonathan Isaac",
+          "status": "Out",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Noah Penda",
+          "status": "Out",
+          "detail": "Strain"
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "8",
+        "wins": "10",
+        "losses": "12",
+        "ties": null,
+        "winPercent": ".455",
+        "gamesBehind": "7.5",
+        "pointsFor": "2572",
+        "pointsAgainst": "2575"
+      },
+      "away": {
+        "rank": "7",
+        "wins": "10",
+        "losses": "10",
+        "ties": null,
+        "winPercent": ".500",
+        "gamesBehind": "6.5",
+        "pointsFor": "2154",
+        "pointsAgainst": "2198"
+      }
+    },
+    "h2h": null
+  },
+  {
+    "home": "New York Knicks",
+    "away": "Washington Wizards",
+    "date": "2026-12-06T23:00:00.000Z",
+    "league": "NBA",
+    "sport": "basketball",
+    "espnSport": "basketball",
+    "gameId": "401937099",
+    "injuries": {
+      "home": [
+        {
+          "name": "Andre Drummond",
+          "status": "Out",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Karl-Anthony Towns",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
+        },
+        {
+          "name": "Jordan Clarkson",
+          "status": "Day-To-Day",
+          "detail": ""
+        }
+      ],
+      "away": [
+        {
+          "name": "Tristan Vukcevic",
+          "status": "Out",
+          "detail": "Pinched Nerve"
+        },
+        {
+          "name": "Felix Okpara",
+          "status": "Suspension",
+          "detail": ""
+        },
+        {
+          "name": "Justin Champagnie",
+          "status": "Out",
+          "detail": "Not Specified"
+        },
+        {
+          "name": "Jamir Watkins",
+          "status": "Out",
+          "detail": "Surgery"
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "6",
+        "wins": "12",
+        "losses": "10",
+        "ties": null,
+        "winPercent": ".545",
+        "gamesBehind": "5.5",
+        "pointsFor": "2406",
+        "pointsAgainst": "2334"
+      },
+      "away": {
+        "rank": "12",
+        "wins": "7",
+        "losses": "15",
+        "ties": null,
+        "winPercent": ".318",
+        "gamesBehind": "10.5",
+        "pointsFor": "2417",
+        "pointsAgainst": "2564"
+      }
+    },
+    "h2h": null
+  },
+  {
+    "home": "Minnesota Timberwolves",
+    "away": "LA Clippers",
+    "date": "2026-12-07T00:00:00.000Z",
+    "league": "NBA",
+    "sport": "basketball",
+    "espnSport": "basketball",
+    "gameId": "401937100",
+    "injuries": {
+      "home": [
+        {
+          "name": "Rudy Gobert",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "LaMelo Ball",
+          "status": "Out",
+          "detail": "Sprain"
+        },
+        {
+          "name": "Jaylen Clark",
+          "status": "Out",
+          "detail": "Strain"
+        },
+        {
+          "name": "Donte DiVincenzo",
+          "status": "Out",
+          "detail": "Surgery"
+        },
+        {
+          "name": "Anthony Edwards",
+          "status": "Out",
+          "detail": "Surgery"
+        }
+      ],
+      "away": [
+        {
+          "name": "Yanic Konan Niederhauser",
+          "status": "Out",
+          "detail": "Soreness"
+        },
+        {
+          "name": "Darius Garland",
+          "status": "Day-To-Day",
+          "detail": "Soreness"
+        },
+        {
+          "name": "Brandon Ingram",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Rui Hachimura",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Bradley Beal",
+          "status": "Out",
+          "detail": "Inflammation"
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "4",
+        "wins": "17",
+        "losses": "6",
+        "ties": null,
+        "winPercent": ".739",
+        "gamesBehind": "1",
+        "pointsFor": "2670",
+        "pointsAgainst": "2448"
+      },
+      "away": {
+        "rank": "13",
+        "wins": "5",
+        "losses": "16",
+        "ties": null,
+        "winPercent": ".238",
+        "gamesBehind": "12",
+        "pointsFor": "2301",
+        "pointsAgainst": "2423"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "MIN leads series 2-0",
+      "totalGames": 2,
+      "games": [
+        {
+          "date": "2026-10-31T00:00:00Z",
+          "home": "Minnesota Timberwolves",
+          "away": "LA Clippers",
+          "homeScore": 127,
+          "awayScore": 101,
+          "isCompleted": true
+        },
+        {
+          "date": "2026-12-03T03:30:00Z",
+          "home": "LA Clippers",
+          "away": "Minnesota Timberwolves",
+          "homeScore": 122,
+          "awayScore": 124,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Oklahoma City Thunder",
+    "away": "Los Angeles Lakers",
+    "date": "2026-12-07T00:00:00.000Z",
+    "league": "NBA",
+    "sport": "basketball",
+    "espnSport": "basketball",
+    "gameId": "401937101",
+    "injuries": {
+      "home": [
+        {
+          "name": "Ajay Mitchell",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Jaylin Williams",
+          "status": "Out",
+          "detail": "Spasms"
+        },
+        {
+          "name": "Jalen Williams",
+          "status": "Out",
+          "detail": "Fracture"
+        },
+        {
+          "name": "Thomas Sorber",
+          "status": "Out",
+          "detail": ""
+        },
+        {
+          "name": "Cason Wallace",
+          "status": "Out",
+          "detail": "Surgery"
+        }
+      ],
+      "away": [
+        {
+          "name": "Matisse Thybulle",
+          "status": "Day-To-Day",
+          "detail": ""
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "10",
+        "wins": "11",
+        "losses": "11",
+        "ties": null,
+        "winPercent": ".500",
+        "gamesBehind": "6.5",
+        "pointsFor": "2478",
+        "pointsAgainst": "2436"
+      },
+      "away": {
+        "rank": "3",
+        "wins": "17",
+        "losses": "5",
+        "ties": null,
+        "winPercent": ".773",
+        "gamesBehind": "0.5",
+        "pointsFor": "2582",
+        "pointsAgainst": "2456"
+      }
+    },
+    "h2h": null
+  },
+  {
+    "home": "Denver Nuggets",
+    "away": "Sacramento Kings",
+    "date": "2026-12-07T02:00:00.000Z",
+    "league": "NBA",
+    "sport": "basketball",
+    "espnSport": "basketball",
+    "gameId": "401937102",
+    "injuries": {
+      "home": [
+        {
+          "name": "Spencer Jones",
+          "status": "Out",
+          "detail": "Sprain"
+        }
+      ],
+      "away": [
+        {
+          "name": "Zach LaVine",
+          "status": "Out",
+          "detail": "Soreness"
+        },
+        {
+          "name": "Ben Simmons",
+          "status": "Out",
+          "detail": "Surgery"
+        }
+      ]
+    },
+    "standings": {
+      "home": {
+        "rank": "8",
+        "wins": "11",
+        "losses": "9",
+        "ties": null,
+        "winPercent": ".550",
+        "gamesBehind": "5.5",
+        "pointsFor": "2283",
+        "pointsAgainst": "2304"
+      },
+      "away": {
+        "rank": "15",
+        "wins": "2",
+        "losses": "19",
+        "ties": null,
+        "winPercent": ".095",
+        "gamesBehind": "15",
+        "pointsFor": "2230",
+        "pointsAgainst": "2503"
+      }
+    },
+    "h2h": null
   }
 ]
