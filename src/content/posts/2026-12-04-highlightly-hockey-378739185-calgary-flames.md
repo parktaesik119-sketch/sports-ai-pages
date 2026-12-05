@@ -19,7 +19,7 @@ summary: "캘거리 플레임스는 최근 10경기에서 3승 7패로 기복 �
 homeRecent: "[{\"date\":\"26.11.29\",\"home\":\"뉴욕 레인저스\",\"away\":\"캘거리 플레임스\",\"score\":\"1-0\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"뉴저지 데블스\",\"away\":\"캘거리 플레임스\",\"score\":\"5-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"피츠버그 펭귄스\",\"away\":\"캘거리 플레임스\",\"score\":\"3-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.24\",\"home\":\"오타와 세너터스\",\"away\":\"캘거리 플레임스\",\"score\":\"2-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"캘거리 플레임스\",\"away\":\"시카고 블랙호크스\",\"score\":\"3-4\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.11.28\",\"home\":\"버펄로 세이버스\",\"away\":\"피츠버그 펭귄스\",\"score\":\"3-6\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"버펄로 세이버스\",\"away\":\"뉴욕 레인저스\",\"score\":\"5-1\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"탬파베이 라이트닝\",\"away\":\"버펄로 세이버스\",\"score\":\"2-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"플로리다 팬더스\",\"away\":\"버펄로 세이버스\",\"score\":\"4-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.20\",\"home\":\"워싱턴 캐피털스\",\"away\":\"버펄로 세이버스\",\"score\":\"3-6\",\"result\":\"🟢승\"}]"
 injuryHome: "Brennan Othmann[경미](Day-To-Day) | Jonathan Huberdeau[주요](Injured Reserve - Surgery) | Kevin Bahl[주요](Injured Reserve - Surgery)"
-injuryAway: "Mattias Samuelsson[경미](Day-To-Day) | Noah Ostlund[주요](Injured Reserve) | Tyson Kozak[주요](Injured Reserve) | Matt Grzelcyk[주요](Injured Reserve)"
+injuryAway: "Mattias Samuelsson[경미](Day-To-Day) | Noah Ostlund[주요](Injured Reserve) | Tyson Kozak[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 D. Wolf|https://a.espncdn.com/i/headshots/mlb/players/full/4587952.png\"]"
 awayLineup: "[\"선발투수 U. Luukkonen|https://a.espncdn.com/i/headshots/mlb/players/full/4233889.png\"]"
 homeFormation: ""
