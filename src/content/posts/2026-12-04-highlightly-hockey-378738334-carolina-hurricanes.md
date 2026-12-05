@@ -19,7 +19,7 @@ summary: "캐롤라이나 허리케인스는 최근 46경기 37승 9패로 승�
 homeRecent: "[{\"date\":\"26.12.01\",\"home\":\"뉴욕 레인저스\",\"away\":\"캐롤라이나 허리케인스\",\"score\":\"0-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.29\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"오타와 세너터스\",\"score\":\"3-2\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"탬파베이 라이트닝\",\"away\":\"캐롤라이나 허리케인스\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.23\",\"home\":\"뉴욕 레인저스\",\"away\":\"캐롤라이나 허리케인스\",\"score\":\"2-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.22\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"에드먼턴 오일러스\",\"score\":\"7-4\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.01\",\"home\":\"피츠버그 펭귄스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"3-5\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"콜럼버스 블루재킷츠\",\"away\":\"디트로이트 레드윙스\",\"score\":\"0-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"콜럼버스 블루재킷츠\",\"away\":\"뉴저지 데블스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.24\",\"home\":\"뉴저지 데블스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"3-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.22\",\"home\":\"토론토 메이플 리프스\",\"away\":\"콜럼버스 블루재킷츠\",\"score\":\"3-4\",\"result\":\"🟢승\"}]"
 injuryHome: "Andrei Svechnikov[주요](Out) | Nikolaj Ehlers[주요](Out)"
-injuryAway: "Denton Mateychuk[경미](Day-To-Day - Concussion)"
+injuryAway: "없음"
 homeLineup: "[\"선발투수 P. Kochetkov|https://a.espncdn.com/i/headshots/mlb/players/full/4565259.png\"]"
 awayLineup: "[\"선발투수 C. Talbot|https://a.espncdn.com/i/headshots/mlb/players/full/5734.png\"]"
 homeFormation: ""
