@@ -1,6 +1,6 @@
 ---
 title: "캐롤라이나 허리케인스 vs 토론토 메이플 리프스 하키분석·승부예측 (12월 6일) - 픽천국"
-date: "2026-12-06T00:00:00.000Z"
+date: 2026-12-06T00:00:00.000Z
 description: "캐롤라이나 허리케인스 vs 토론토 메이플 리프스 하키분석: 3+ sentences, polite, no \"시즌\", use only DB numbers, no mentioning expe… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-highlightly-hockey-378751950-2026-12-06-carolina-hurricanes"
 category: "hockey"

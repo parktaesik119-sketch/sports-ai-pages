@@ -1,6 +1,6 @@
 ---
 title: "LA 킹스 vs 유타 매머드 하키분석·승부예측 (12월 6일) - 픽천국"
-date: "2026-12-06T03:00:00.000Z"
+date: 2026-12-06T03:00:00.000Z
 description: "LA 킹스 vs 유타 매머드 하키분석: 이번 대결에서 양 팀의 전력 격차는 유타 매머드 쪽이 더 두드러집니다. 유타 매머드는 승률 50%에 평균 득점 3.4골로 LA… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-highlightly-hockey-378756205-2026-12-06-los-angeles-kings"
 category: "hockey"
