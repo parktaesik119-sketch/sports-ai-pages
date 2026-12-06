@@ -29,6 +29,8 @@ jobs:
       - name: 의존성 설치
         run: npm install
 
+      - name: FotMob 일정 수집용 Chromium 설치
+        run: npx playwright install --with-deps chromium
 
       - name: 데이터 수집 및 AI 분석 실행
         run: node scripts/main-auto.js

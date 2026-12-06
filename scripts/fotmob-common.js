@@ -2,14 +2,12 @@
 // fotmob.com(비공식 공개 API) 관련 공용 함수. fotmob-lineup-update.js와
 // fetch-fotmob-context.js가 이 파일을 같이 써서, "팀 매칭"과 "경기 찾기" 로직이
 // 두 곳에서 따로 존재하며 서서히 어긋나는 걸 막는다 (match-filter.js와 같은 이유).
-//
-// 프록시/쿠키가 전혀 필요 없다 — fotmob은 Cloudflare 챌린지가 없는 완전 공개 API라
-// GitHub Actions IP에서 바로 직접 호출된다(실사용 테스트로 확인, 2026-07).
 
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { matchTeam } from './espn-common.js';
+import { fetchFotmobMatchPage, fetchFotmobSchedule } from './fotmob-source.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname  = path.dirname(__filename);
@@ -91,14 +89,10 @@ export function resolveHomeFirst(fotmobHomeName, fotmobAwayName, dbHomeName, dbA
 
 // 날짜별 전체 경기 목록 (matchId, 팀명, 킥오프 시각 포함) — 검색 불필요, 목록 대조만 하면 됨
 export async function fetchFotmobMatchesByDate(dateStr /* YYYY-MM-DD */) {
-  const d = dateStr.replace(/-/g, '');
-  const url = `https://www.fotmob.com/api/data/matches?date=${d}&timezone=Asia%2FSeoul&ccode3=KOR&includeNextDayLateNight=true`;
   try {
-    const res = await fetch(url);
-    if (!res.ok) return [];
-    const data = await res.json();
+    const leagues = await fetchFotmobSchedule(dateStr);
     const flat = [];
-    for (const lg of (data.leagues || [])) {
+    for (const lg of leagues) {
       for (const m of (lg.matches || [])) {
         flat.push({
           id: m.id,
@@ -112,6 +106,7 @@ export async function fetchFotmobMatchesByDate(dateStr /* YYYY-MM-DD */) {
         });
       }
     }
+    matchesCache[dateStr] = flat;
     return flat;
   } catch (err) {
     console.error(`❌ fotmob matches 조회 실패 (${dateStr}):`, err.message);
@@ -121,10 +116,7 @@ export async function fetchFotmobMatchesByDate(dateStr /* YYYY-MM-DD */) {
 
 const matchesCache = {}; // KST 날짜문자열 -> 그날 경기 목록 (같은 프로세스 실행 안에서 재사용)
 export async function getMatchesForDate(dateStr) {
-  if (!(dateStr in matchesCache)) {
-    matchesCache[dateStr] = await fetchFotmobMatchesByDate(dateStr);
-  }
-  return matchesCache[dateStr];
+  return matchesCache[dateStr] ?? await fetchFotmobMatchesByDate(dateStr);
 }
 
 function toKstDateStr(dateLike) {
@@ -167,11 +159,8 @@ export async function findFotmobMatch(fmDateRaw, homeTeamEn, awayTeamEn) {
 }
 
 export async function fetchMatchDetails(matchId) {
-  const url = `https://www.fotmob.com/api/data/matchDetails?matchId=${matchId}`;
   try {
-    const res = await fetch(url);
-    if (!res.ok) return null;
-    return await res.json();
+    return await fetchFotmobMatchPage(matchId);
   } catch (err) {
     console.error(`❌ matchDetails 조회 실패 (${matchId}):`, err.message);
     return null;

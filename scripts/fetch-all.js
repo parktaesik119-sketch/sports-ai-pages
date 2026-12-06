@@ -1,6 +1,7 @@
 import fs from "fs/promises";
 import path from "path";
 import { fileURLToPath } from "url";
+import { fetchFotmobSchedule } from "./fotmob-source.js";
 
 // ==========================
 // 📁 경로 및 설정
@@ -18,9 +19,7 @@ const RAPID_KEY = process.env.RAPID_KEY;
 const HIGHLIGHTLY_KEY = process.env.HIGHLIGHTLY_KEY;
 
 // 호스트 설정
-// ⚠️ soccer는 2026-08부터 api-sports 대신 fotmob으로 완전히 이관함.
-//    (api-sports 무료 계정이 GitHub Actions IP를 반복적으로 정지시켜서 —
-//    fotmob은 키/인증이 아예 필요 없고 IP 차단 이력도 없어 훨씬 안정적)
+// 축구 일정은 2026-08부터 FotMob에서 수집한다.
 const API_SPORTS_BASE = {
   basketball: "https://v1.basketball.api-sports.io",
   baseball: "https://v1.baseball.api-sports.io",
@@ -158,18 +157,12 @@ async function fetchApiSports(sport, date) {
   } catch (err) { return []; }
 }
 
-// ⚽ 축구 전용 — fotmob 경기 목록 API (인증 불필요, IP 차단 이력 없음, 검증 완료 2026-08)
+// ⚽ 축구 전용 — FotMob 공개 일정 페이지에서 읽은 경기 목록
 // api-sports fixtures를 완전히 대체한다. 국가명(코드→풀네임)/팀 로고(팀ID로 URL 조립)만
 // 보정하면 기존 스키마와 100% 동일하게 맞출 수 있음(실사용 검증 완료).
 async function fetchFotmobSoccerFixtures(dateStr /* YYYY-MM-DD */) {
-  const d = dateStr.replace(/-/g, "");
-  const url = `https://www.fotmob.com/api/data/matches?date=${d}&timezone=Asia%2FSeoul&ccode3=KOR&includeNextDayLateNight=true`;
-
   try {
-    const res = await fetch(url);
-    if (!res.ok) return [];
-    const data = await res.json();
-    const leagues = data.leagues || [];
+    const leagues = await fetchFotmobSchedule(dateStr);
 
     const results = [];
     for (const lg of leagues) {

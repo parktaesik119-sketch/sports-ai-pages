@@ -19,9 +19,11 @@ jobs:
         with:
           node-version: '22'
 
-      # 사이트 빌드(npm run build)에는 패키지가 필요하지만, 라인업 스크립트 자체는 외부 패키지가 없어도 됨
       - name: Install dependencies
         run: npm install
+
+      - name: Install Chromium for FotMob schedules
+        run: npx playwright install --with-deps chromium
 
       # notify-lineup-telegram.js가 "이번 실행에서 뭐가 바뀌었는지" 비교할 기준점.
       # 반드시 아래 라인업 스크립트들(UEFA/ESPN/KBO/NPB/KBL)이 실행되기 "전"에 캡처해야 함.
