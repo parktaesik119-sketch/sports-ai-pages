@@ -1,6 +1,6 @@
 ---
 title: "LD Alajuelense vs C.S. Cartaginés 축구분석·승부예측 (12월 7일) - 픽천국"
-date: "2026-12-07T00:00:00.000Z"
+date: 2026-12-07T00:00:00.000Z
 description: "LD Alajuelense vs C.S. Cartaginés 축구분석: 두 팀의 전력을 비교해 보면 최근 흐름에서 원정팀 C.S. Cartaginés이 더 앞선 모습입니다. 홈팀 LD Alajuel… 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-fotmob-6538710-2026-12-07-ld-alajuelense"
 category: "soccer"
