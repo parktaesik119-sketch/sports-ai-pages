@@ -19,7 +19,7 @@ summary: "세인트루이스 블루스는 앞선 32경기에서 15승 17패로 �
 homeRecent: "[{\"date\":\"26.12.03\",\"home\":\"세인트루이스 블루스\",\"away\":\"피츠버그 펭귄스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"세인트루이스 블루스\",\"away\":\"워싱턴 캐피털스\",\"score\":\"1-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"세인트루이스 블루스\",\"away\":\"댈러스 스타스\",\"score\":\"5-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"뉴욕 아일런더스\",\"away\":\"세인트루이스 블루스\",\"score\":\"3-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"세인트루이스 블루스\",\"away\":\"에드먼턴 오일러스\",\"score\":\"5-4\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.04\",\"home\":\"내슈빌 프레데터스\",\"away\":\"시카고 블랙호크스\",\"score\":\"6-0\",\"result\":\"🟢승\"},{\"date\":\"26.12.01\",\"home\":\"내슈빌 프레데터스\",\"away\":\"오타와 세너터스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"디트로이트 레드윙스\",\"away\":\"내슈빌 프레데터스\",\"score\":\"2-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.28\",\"home\":\"내슈빌 프레데터스\",\"away\":\"유타 매머드\",\"score\":\"5-6\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"댈러스 스타스\",\"away\":\"내슈빌 프레데터스\",\"score\":\"1-3\",\"result\":\"🟢승\"}]"
 injuryHome: "Pavel Buchnevich[경미](Day-To-Day) | Torey Krug[주요](Injured Reserve) | Dillon Dube[주요](Injured Reserve - Not Specified) | Tyler Tucker[주요](Injured Reserve - Surgery)"
-injuryAway: "없음"
+injuryAway: "Nino Niederreiter[경미](Day-To-Day)"
 homeLineup: "[\"선발투수 J. Hofer|https://a.espncdn.com/i/headshots/mlb/players/full/4587909.png\"]"
 awayLineup: "[\"선발투수 J. Annunen|https://a.espncdn.com/i/headshots/mlb/players/full/4393408.png\"]"
 homeFormation: ""
