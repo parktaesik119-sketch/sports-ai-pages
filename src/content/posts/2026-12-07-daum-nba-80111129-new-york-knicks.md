@@ -19,7 +19,7 @@ summary: "홈팀 뉴욕 닉스는 리그순위 6위, 12승 10패, 승률 .545, �
 homeRecent: "[{\"date\":\"26.12.03\",\"home\":\"밀워키 벅스\",\"away\":\"뉴욕 닉스\",\"score\":\"114-103\",\"result\":\"🔴패\"},{\"date\":\"26.12.02\",\"home\":\"시카고 불스\",\"away\":\"뉴욕 닉스\",\"score\":\"123-117\",\"result\":\"🔴패\"},{\"date\":\"26.11.30\",\"home\":\"뉴욕 닉스\",\"away\":\"애틀랜타 호크스\",\"score\":\"108-132\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"뉴욕 닉스\",\"away\":\"마이애미 히트\",\"score\":\"105-108\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"뉴욕 닉스\",\"away\":\"클리블랜드 캐벌리어스\",\"score\":\"121-102\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.04\",\"home\":\"마이애미 히트\",\"away\":\"워싱턴 위저즈\",\"score\":\"125-121\",\"result\":\"🔴패\"},{\"date\":\"26.12.01\",\"home\":\"샬럿 호네츠\",\"away\":\"워싱턴 위저즈\",\"score\":\"115-103\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"워싱턴 위저즈\",\"away\":\"올랜도 매직\",\"score\":\"91-116\",\"result\":\"🔴패\"},{\"date\":\"26.11.25\",\"home\":\"워싱턴 위저즈\",\"away\":\"보스턴 셀틱스\",\"score\":\"116-131\",\"result\":\"🔴패\"},{\"date\":\"26.11.23\",\"home\":\"워싱턴 위저즈\",\"away\":\"올랜도 매직\",\"score\":\"116-96\",\"result\":\"🟢승\"}]"
 injuryHome: "Jordan Clarkson[주요](Out - Plantar Fasciitis) | OG Anunoby[경미](Day-To-Day - Soreness) | Jaden Akins[경미](Day-To-Day)"
-injuryAway: "Deandre Ayton[경미](Day-To-Day) | Tristan Vukcevic[주요](Out - Pinched Nerve) | Felix Okpara[주요](Suspension) | Justin Champagnie[주요](Out - Not Specified) | Jamir Watkins[주요](Out - Surgery)"
+injuryAway: "Deandre Ayton[주요](Out) | Tristan Vukcevic[주요](Out - Pinched Nerve) | Felix Okpara[주요](Suspension) | Justin Champagnie[주요](Out - Not Specified) | Jamir Watkins[주요](Out - Surgery)"
 homeLineup: ""
 awayLineup: ""
 homeFormation: ""
