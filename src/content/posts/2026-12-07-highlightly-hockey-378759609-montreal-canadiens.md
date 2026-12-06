@@ -19,7 +19,7 @@ summary: "전력 비교에서 오타와 세너터스는 최근 10경기 6승 4�
 homeRecent: "[{\"date\":\"26.12.06\",\"home\":\"몬트리올 캐네이디언스\",\"away\":\"플로리다 팬더스\",\"score\":\"4-2\",\"result\":\"🟢승\"},{\"date\":\"26.12.03\",\"home\":\"몬트리올 캐네이디언스\",\"away\":\"탬파베이 라이트닝\",\"score\":\"1-2\",\"result\":\"🔴패\"},{\"date\":\"26.12.01\",\"home\":\"유타 매머드\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"1-0\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"베가스 골든나이츠\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"6-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"콜로라도 애벌랜치\",\"away\":\"몬트리올 캐네이디언스\",\"score\":\"6-0\",\"result\":\"🔴패\"}]"
 awayRecent: "[{\"date\":\"26.12.04\",\"home\":\"오타와 세너터스\",\"away\":\"뉴저지 데블스\",\"score\":\"1-5\",\"result\":\"🔴패\"},{\"date\":\"26.12.01\",\"home\":\"내슈빌 프레데터스\",\"away\":\"오타와 세너터스\",\"score\":\"2-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.29\",\"home\":\"캐롤라이나 허리케인스\",\"away\":\"오타와 세너터스\",\"score\":\"3-2\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"탬파베이 라이트닝\",\"away\":\"오타와 세너터스\",\"score\":\"2-6\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"플로리다 팬더스\",\"away\":\"오타와 세너터스\",\"score\":\"5-3\",\"result\":\"🔴패\"}]"
 injuryHome: "Zack Bolduc[주요](Out) | Kaiden Guhle[주요](Out) | Mike Matheson[주요](Injured Reserve) | Chris Kreider[주요](Injured Reserve)"
-injuryAway: "Warren Foegele[경미](Day-To-Day) | William Eklund[주요](Injured Reserve)"
+injuryAway: "Warren Foegele[주요](Out) | William Eklund[주요](Injured Reserve)"
 homeLineup: "[\"선발투수 J. Dobes|https://a.espncdn.com/i/headshots/mlb/players/full/4697686.png\"]"
 awayLineup: "[\"선발투수 S. Ersson|https://a.espncdn.com/i/headshots/mlb/players/full/4587815.png\"]"
 homeFormation: ""
