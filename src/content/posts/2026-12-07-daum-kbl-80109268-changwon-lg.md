@@ -1,6 +1,6 @@
 ---
 title: "LG vs SK 농구분석·승부예측 (12월 7일) - 픽천국"
-date: "2026-12-07T10:00:00.000Z"
+date: 2026-12-07T10:00:00.000Z
 description: "LG vs SK 농구분석: 최근 흐름만 보면 SK가 5승 5패로 균형을 맞추고 있지만, LG는 직전 대구 한국가스공사전에서 58점에 그치며 흔들린 것이 … 승부예측과 추천 스포츠픽은 픽천국에서 확인하세요."
 slug: "analyze-daum-kbl-80109268-2026-12-07-changwon-lg"
 category: "basketball"

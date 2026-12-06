@@ -1,5 +1,3155 @@
 [
   {
+    "home": "Chelsea",
+    "away": "Liverpool",
+    "date": "2026-12-05T12:30:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401879213",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "7",
+        "wins": "7",
+        "losses": "6",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "27",
+        "pointsAgainst": "24"
+      },
+      "away": {
+        "rank": "3",
+        "wins": "7",
+        "losses": "3",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "21",
+        "pointsAgainst": "15"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 2-2-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-10-28T20:00:00Z",
+          "home": "Liverpool",
+          "away": "Chelsea",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2026-05-09T11:30:00Z",
+          "home": "Liverpool",
+          "away": "Chelsea",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-10-04T16:30:00Z",
+          "home": "Chelsea",
+          "away": "Liverpool",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-05-04T15:30:00Z",
+          "home": "Chelsea",
+          "away": "Liverpool",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-10-20T15:30:00Z",
+          "home": "Liverpool",
+          "away": "Chelsea",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Bologna",
+    "away": "Roma",
+    "date": "2026-12-04T19:45:00.000Z",
+    "league": "Serie A",
+    "sport": "soccer",
+    "espnSport": "soccer_seriea",
+    "gameId": "401874984",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "7",
+        "wins": "6",
+        "losses": "4",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "18",
+        "pointsAgainst": "15"
+      },
+      "away": {
+        "rank": "2",
+        "wins": "10",
+        "losses": "1",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "40",
+        "pointsAgainst": "12"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "ROMA leads series 2-1-2",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-04-25T16:00:00Z",
+          "home": "Bologna",
+          "away": "AS Roma",
+          "homeScore": 0,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2026-03-19T20:00:00Z",
+          "home": "AS Roma",
+          "away": "Bologna",
+          "homeScore": 3,
+          "awayScore": 4,
+          "isCompleted": true
+        },
+        {
+          "date": "2026-03-12T17:45:00Z",
+          "home": "Bologna",
+          "away": "AS Roma",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-08-23T18:45:00Z",
+          "home": "AS Roma",
+          "away": "Bologna",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-12T17:00:00Z",
+          "home": "Bologna",
+          "away": "AS Roma",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Monza",
+    "away": "Como",
+    "date": "2026-12-05T14:00:00.000Z",
+    "league": "Serie A",
+    "sport": "soccer",
+    "espnSport": "soccer_seriea",
+    "gameId": "401874975",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "14",
+        "wins": "4",
+        "losses": "9",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "22",
+        "pointsAgainst": "29"
+      },
+      "away": {
+        "rank": "5",
+        "wins": "9",
+        "losses": "3",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "23",
+        "pointsAgainst": "12"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "COMO leads series 2-1-1",
+      "totalGames": 4,
+      "games": [
+        {
+          "date": "2025-04-05T13:00:00Z",
+          "home": "Monza",
+          "away": "Como",
+          "homeScore": 1,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-11-30T14:00:00Z",
+          "home": "Como",
+          "away": "Monza",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2022-04-03T13:30:00Z",
+          "home": "Como",
+          "away": "Monza",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2021-11-21T15:15:00Z",
+          "home": "Monza",
+          "away": "Como",
+          "homeScore": 3,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Arminia Bielefeld",
+    "away": "Dynamo Dresden",
+    "date": "2026-12-04T17:30:00.000Z",
+    "league": "2. Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga2",
+    "gameId": "401885031",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "7",
+        "wins": "5",
+        "losses": "5",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "19",
+        "pointsAgainst": "18"
+      },
+      "away": {
+        "rank": "10",
+        "wins": "4",
+        "losses": "6",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "19",
+        "pointsAgainst": "23"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "DSC leads series 3-1-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-01T12:30:00Z",
+          "home": "Dynamo Dresden",
+          "away": "Arminia Bielefeld",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-08-24T11:30:00Z",
+          "home": "Arminia Bielefeld",
+          "away": "Dynamo Dresden",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2020-06-15T18:30:00Z",
+          "home": "Arminia Bielefeld",
+          "away": "Dynamo Dresden",
+          "homeScore": 4,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2019-10-26T11:00:00Z",
+          "home": "Dynamo Dresden",
+          "away": "Arminia Bielefeld",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2019-01-30T19:30:00Z",
+          "home": "Dynamo Dresden",
+          "away": "Arminia Bielefeld",
+          "homeScore": 3,
+          "awayScore": 4,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Energie Cottbus",
+    "away": "VfL Osnabrück",
+    "date": "2026-12-04T17:30:00.000Z",
+    "league": "2. Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga2",
+    "gameId": "401885030",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "14",
+        "wins": "3",
+        "losses": "6",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "21",
+        "pointsAgainst": "27"
+      },
+      "away": {
+        "rank": "16",
+        "wins": "3",
+        "losses": "8",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "15",
+        "pointsAgainst": "21"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 1-1",
+      "totalGames": 2,
+      "games": [
+        {
+          "date": "2011-03-13T12:30:00Z",
+          "home": "Energie Cottbus",
+          "away": "VfL Osnabruck",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2010-10-22T16:00:00Z",
+          "home": "VfL Osnabruck",
+          "away": "Energie Cottbus",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Kaiserslautern",
+    "away": "Greuther Fürth",
+    "date": "2026-12-05T12:00:00.000Z",
+    "league": "2. Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga2",
+    "gameId": "401885034",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "3",
+        "wins": "7",
+        "losses": "3",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "15",
+        "pointsAgainst": "14"
+      },
+      "away": {
+        "rank": "15",
+        "wins": "3",
+        "losses": "7",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "16",
+        "pointsAgainst": "24"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "FCK leads series 4-0-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-14T12:00:00Z",
+          "home": "Kaiserslautern",
+          "away": "SpVgg Greuther Fürth",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-10-29T17:00:00Z",
+          "home": "SpVgg Greuther Fürth",
+          "away": "Kaiserslautern",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-09-14T11:30:00Z",
+          "home": "SpVgg Greuther Fürth",
+          "away": "Kaiserslautern",
+          "homeScore": 0,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-24T17:30:00Z",
+          "home": "SpVgg Greuther Fürth",
+          "away": "Kaiserslautern",
+          "homeScore": 2,
+          "awayScore": 4,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-08-09T16:30:00Z",
+          "home": "Kaiserslautern",
+          "away": "SpVgg Greuther Fürth",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Karlsruher SC",
+    "away": "Holstein Kiel",
+    "date": "2026-12-05T12:00:00.000Z",
+    "league": "2. Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga2",
+    "gameId": "401885032",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "18",
+        "wins": "3",
+        "losses": "8",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "15",
+        "pointsAgainst": "29"
+      },
+      "away": {
+        "rank": "13",
+        "wins": "3",
+        "losses": "6",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "15",
+        "pointsAgainst": "17"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "KSV leads series 4-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-21T12:00:00Z",
+          "home": "Karlsruher SC",
+          "away": "Holstein Kiel",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-09-21T11:30:00Z",
+          "home": "Holstein Kiel",
+          "away": "Karlsruher SC",
+          "homeScore": 3,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2023-09-30T11:00:00Z",
+          "home": "Karlsruher SC",
+          "away": "Holstein Kiel",
+          "homeScore": 0,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2023-05-13T11:00:00Z",
+          "home": "Holstein Kiel",
+          "away": "Karlsruher SC",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2022-11-05T12:00:00Z",
+          "home": "Karlsruher SC",
+          "away": "Holstein Kiel",
+          "homeScore": 1,
+          "awayScore": 4,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "1. FC Nürnberg",
+    "away": "Bochum",
+    "date": "2026-12-05T12:00:00.000Z",
+    "league": "2. Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga2",
+    "gameId": "401885033",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "4",
+        "wins": "7",
+        "losses": "4",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "29",
+        "pointsAgainst": "21"
+      },
+      "away": {
+        "rank": "6",
+        "wins": "6",
+        "losses": "6",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "16",
+        "pointsAgainst": "16"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 1-1-3",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-20T17:30:00Z",
+          "home": "VfL Bochum",
+          "away": "1. FC Nürnberg",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-09-20T18:30:00Z",
+          "home": "1. FC Nürnberg",
+          "away": "VfL Bochum",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2021-05-16T13:30:00Z",
+          "home": "1. FC Nürnberg",
+          "away": "VfL Bochum",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2021-01-16T12:00:00Z",
+          "home": "VfL Bochum",
+          "away": "1. FC Nürnberg",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2020-05-30T11:00:00Z",
+          "home": "1. FC Nürnberg",
+          "away": "VfL Bochum",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Telstar",
+    "away": "FC Groningen",
+    "date": "2026-12-04T19:00:00.000Z",
+    "league": "Eredivisie",
+    "sport": "soccer",
+    "espnSport": "soccer_eredivisie",
+    "gameId": "401875522",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "16",
+        "wins": "2",
+        "losses": "8",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "20",
+        "pointsAgainst": "30"
+      },
+      "away": {
+        "rank": "11",
+        "wins": "4",
+        "losses": "6",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "32",
+        "pointsAgainst": "33"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "GRO leads series 3-0-1",
+      "totalGames": 4,
+      "games": [
+        {
+          "date": "2026-04-04T16:45:00Z",
+          "home": "Telstar",
+          "away": "FC Groningen",
+          "homeScore": 0,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-09-20T16:45:00Z",
+          "home": "FC Groningen",
+          "away": "Telstar",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-05-03T18:00:00Z",
+          "home": "Telstar",
+          "away": "FC Groningen",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2023-12-08T19:00:00Z",
+          "home": "FC Groningen",
+          "away": "Telstar",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Bayer Leverkusen",
+    "away": "Borussia Mönchengladbach",
+    "date": "2026-12-05T14:30:00.000Z",
+    "league": "Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga",
+    "gameId": "401884716",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "2",
+        "wins": "8",
+        "losses": "3",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "29",
+        "pointsAgainst": "19"
+      },
+      "away": {
+        "rank": "18",
+        "wins": "1",
+        "losses": "9",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "16",
+        "pointsAgainst": "32"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "B04 leads series 2-0-3",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-07T17:30:00Z",
+          "home": "Borussia Mönchengladbach",
+          "away": "Bayer Leverkusen",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-09-21T15:30:00Z",
+          "home": "Bayer Leverkusen",
+          "away": "Borussia Mönchengladbach",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-18T17:30:00Z",
+          "home": "Bayer Leverkusen",
+          "away": "Borussia Mönchengladbach",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-08-23T18:30:00Z",
+          "home": "Borussia Mönchengladbach",
+          "away": "Bayer Leverkusen",
+          "homeScore": 2,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-01-27T17:30:00Z",
+          "home": "Bayer Leverkusen",
+          "away": "Borussia Mönchengladbach",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "RB Leipzig",
+    "away": "Mainz 05",
+    "date": "2026-12-05T14:30:00.000Z",
+    "league": "Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga",
+    "gameId": "401884717",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "5",
+        "wins": "7",
+        "losses": "4",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "35",
+        "pointsAgainst": "19"
+      },
+      "away": {
+        "rank": "9",
+        "wins": "5",
+        "losses": "6",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "24",
+        "pointsAgainst": "24"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 2-2-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-01-31T14:30:00Z",
+          "home": "RB Leipzig",
+          "away": "Mainz",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-09-13T13:30:00Z",
+          "home": "Mainz",
+          "away": "RB Leipzig",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-03-01T14:30:00Z",
+          "home": "RB Leipzig",
+          "away": "Mainz",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-10-19T13:30:00Z",
+          "home": "Mainz",
+          "away": "RB Leipzig",
+          "homeScore": 0,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-03-30T14:30:00Z",
+          "home": "RB Leipzig",
+          "away": "Mainz",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Toulouse",
+    "away": "Paris Saint-Germain",
+    "date": "2026-12-04T19:45:00.000Z",
+    "league": "Ligue 1",
+    "sport": "soccer",
+    "espnSport": "soccer_ligue1",
+    "gameId": "401876378",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "11",
+        "wins": "4",
+        "losses": "4",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "19",
+        "pointsAgainst": "19"
+      },
+      "away": {
+        "rank": "1",
+        "wins": "10",
+        "losses": "1",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "29",
+        "pointsAgainst": "12"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "PSG leads series 4-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-04-03T18:45:00Z",
+          "home": "Paris Saint-Germain",
+          "away": "Toulouse",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-08-30T19:05:00Z",
+          "home": "Toulouse",
+          "away": "Paris Saint-Germain",
+          "homeScore": 3,
+          "awayScore": 6,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-02-15T20:05:00Z",
+          "home": "Toulouse",
+          "away": "Paris Saint-Germain",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-11-22T20:00:00Z",
+          "home": "Paris Saint-Germain",
+          "away": "Toulouse",
+          "homeScore": 3,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-05-12T19:00:00Z",
+          "home": "Paris Saint-Germain",
+          "away": "Toulouse",
+          "homeScore": 1,
+          "awayScore": 3,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "AFC Bournemouth",
+    "away": "Hull City",
+    "date": "2026-12-05T15:00:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401879216",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "8",
+        "wins": "6",
+        "losses": "4",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "20",
+        "pointsAgainst": "17"
+      },
+      "away": {
+        "rank": "9",
+        "wins": "5",
+        "losses": "3",
+        "ties": "6",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "19",
+        "pointsAgainst": "14"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "HUL leads series 3-1-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2022-01-22T15:00:00Z",
+          "home": "AFC Bournemouth",
+          "away": "Hull City",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2021-08-28T14:00:00Z",
+          "home": "Hull City",
+          "away": "AFC Bournemouth",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2017-01-14T15:00:00Z",
+          "home": "Hull City",
+          "away": "AFC Bournemouth",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2016-10-15T14:00:00Z",
+          "home": "AFC Bournemouth",
+          "away": "Hull City",
+          "homeScore": 6,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2005-03-19T15:00:00Z",
+          "home": "AFC Bournemouth",
+          "away": "Hull City",
+          "homeScore": 0,
+          "awayScore": 4,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Aston Villa",
+    "away": "Crystal Palace",
+    "date": "2026-12-05T15:00:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401879215",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "12",
+        "wins": "4",
+        "losses": "3",
+        "ties": "7",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "21",
+        "pointsAgainst": "23"
+      },
+      "away": {
+        "rank": "20",
+        "wins": "2",
+        "losses": "10",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "18",
+        "pointsAgainst": "35"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "CRY leads series 3-0-2",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-01-07T19:30:00Z",
+          "home": "Crystal Palace",
+          "away": "Aston Villa",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-08-31T18:00:00Z",
+          "home": "Aston Villa",
+          "away": "Crystal Palace",
+          "homeScore": 0,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-04-26T16:15:00Z",
+          "home": "Crystal Palace",
+          "away": "Aston Villa",
+          "homeScore": 3,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-02-25T19:30:00Z",
+          "home": "Crystal Palace",
+          "away": "Aston Villa",
+          "homeScore": 4,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-11-23T15:00:00Z",
+          "home": "Aston Villa",
+          "away": "Crystal Palace",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Leeds United",
+    "away": "Ipswich Town",
+    "date": "2026-12-05T15:00:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401879211",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "5",
+        "wins": "6",
+        "losses": "3",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "19",
+        "pointsAgainst": "12"
+      },
+      "away": {
+        "rank": "17",
+        "wins": "3",
+        "losses": "8",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "18",
+        "pointsAgainst": "28"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "LEE leads series 3-2",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2023-12-23T12:30:00Z",
+          "home": "Leeds United",
+          "away": "Ipswich Town",
+          "homeScore": 4,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2023-08-26T14:00:00Z",
+          "home": "Ipswich Town",
+          "away": "Leeds United",
+          "homeScore": 3,
+          "awayScore": 4,
+          "isCompleted": true
+        },
+        {
+          "date": "2019-05-05T11:30:00Z",
+          "home": "Ipswich Town",
+          "away": "Leeds United",
+          "homeScore": 3,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2018-10-24T18:45:00Z",
+          "home": "Leeds United",
+          "away": "Ipswich Town",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2018-01-13T15:00:00Z",
+          "home": "Ipswich Town",
+          "away": "Leeds United",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Manchester United",
+    "away": "Coventry City",
+    "date": "2026-12-05T16:35:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401879210",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "18",
+        "wins": "2",
+        "losses": "7",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "18",
+        "pointsAgainst": "30"
+      },
+      "away": {
+        "rank": "14",
+        "wins": "5",
+        "losses": "9",
+        "ties": "0",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "16",
+        "pointsAgainst": "27"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 1-1",
+      "totalGames": 2,
+      "games": [
+        {
+          "date": "2024-04-21T14:30:00Z",
+          "home": "Coventry City",
+          "away": "Manchester United",
+          "homeScore": 3,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2007-09-26T19:00:00Z",
+          "home": "Manchester United",
+          "away": "Coventry City",
+          "homeScore": 0,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Nottingham Forest",
+    "away": "Brighton & Hove Albion",
+    "date": "2026-12-05T17:30:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401878747",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "15",
+        "wins": "3",
+        "losses": "6",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "13",
+        "pointsAgainst": "18"
+      },
+      "away": {
+        "rank": "4",
+        "wins": "7",
+        "losses": "4",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "26",
+        "pointsAgainst": "10"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 2-2-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-03-01T14:00:00Z",
+          "home": "Brighton & Hove Albion",
+          "away": "Nottingham Forest",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-11-30T14:05:00Z",
+          "home": "Nottingham Forest",
+          "away": "Brighton & Hove Albion",
+          "homeScore": 0,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-03-29T17:15:00Z",
+          "home": "Brighton & Hove Albion",
+          "away": "Nottingham Forest",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-02-01T12:30:00Z",
+          "home": "Nottingham Forest",
+          "away": "Brighton & Hove Albion",
+          "homeScore": 7,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-09-22T13:00:00Z",
+          "home": "Brighton & Hove Albion",
+          "away": "Nottingham Forest",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Brentford",
+    "away": "Manchester City",
+    "date": "2026-12-05T20:00:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401879214",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "6",
+        "wins": "5",
+        "losses": "2",
+        "ties": "7",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "26",
+        "pointsAgainst": "13"
+      },
+      "away": {
+        "rank": "2",
+        "wins": "8",
+        "losses": "3",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "27",
+        "pointsAgainst": "17"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "MNC leads series 4-0-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-05-09T16:30:00Z",
+          "home": "Manchester City",
+          "away": "Brentford",
+          "homeScore": 3,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-12-17T19:30:00Z",
+          "home": "Manchester City",
+          "away": "Brentford",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-10-05T15:30:00Z",
+          "home": "Brentford",
+          "away": "Manchester City",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-14T19:30:00Z",
+          "home": "Brentford",
+          "away": "Manchester City",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-09-14T14:00:00Z",
+          "home": "Manchester City",
+          "away": "Brentford",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Everton",
+    "away": "Fulham",
+    "date": "2026-12-06T14:00:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401879212",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "13",
+        "wins": "4",
+        "losses": "4",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "14",
+        "pointsAgainst": "17"
+      },
+      "away": {
+        "rank": "16",
+        "wins": "2",
+        "losses": "5",
+        "ties": "6",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "13",
+        "pointsAgainst": "16"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "EVE leads series 3-0-2",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-07T15:00:00Z",
+          "home": "Fulham",
+          "away": "Everton",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-11-08T15:00:00Z",
+          "home": "Everton",
+          "away": "Fulham",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-05-10T14:00:00Z",
+          "home": "Fulham",
+          "away": "Everton",
+          "homeScore": 1,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-10-26T16:30:00Z",
+          "home": "Everton",
+          "away": "Fulham",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-01-30T19:45:00Z",
+          "home": "Fulham",
+          "away": "Everton",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Newcastle United",
+    "away": "Sunderland",
+    "date": "2026-12-06T14:00:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401878748",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "11",
+        "wins": "5",
+        "losses": "4",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "18",
+        "pointsAgainst": "19"
+      },
+      "away": {
+        "rank": "19",
+        "wins": "2",
+        "losses": "8",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "9",
+        "pointsAgainst": "21"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "SUN leads series 3-1-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-03-22T12:00:00Z",
+          "home": "Newcastle United",
+          "away": "Sunderland",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-12-14T14:00:00Z",
+          "home": "Sunderland",
+          "away": "Newcastle United",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-01-06T12:45:00Z",
+          "home": "Sunderland",
+          "away": "Newcastle United",
+          "homeScore": 0,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2016-03-20T13:30:00Z",
+          "home": "Newcastle United",
+          "away": "Sunderland",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2015-10-25T12:00:00Z",
+          "home": "Sunderland",
+          "away": "Newcastle United",
+          "homeScore": 3,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Napoli",
+    "away": "Lecce",
+    "date": "2026-12-05T19:45:00.000Z",
+    "league": "Serie A",
+    "sport": "soccer",
+    "espnSport": "soccer_seriea",
+    "gameId": "401874788",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "9",
+        "wins": "5",
+        "losses": "5",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "19",
+        "pointsAgainst": "15"
+      },
+      "away": {
+        "rank": "15",
+        "wins": "4",
+        "losses": "9",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "14",
+        "pointsAgainst": "27"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "NAP leads series 4-0-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-03-14T17:00:00Z",
+          "home": "Napoli",
+          "away": "Lecce",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-10-28T17:30:00Z",
+          "home": "Lecce",
+          "away": "Napoli",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-05-03T16:00:00Z",
+          "home": "Lecce",
+          "away": "Napoli",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-10-26T13:00:00Z",
+          "home": "Napoli",
+          "away": "Lecce",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-05-26T16:00:00Z",
+          "home": "Napoli",
+          "away": "Lecce",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Genoa",
+    "away": "Torino",
+    "date": "2026-12-06T11:30:00.000Z",
+    "league": "Serie A",
+    "sport": "soccer",
+    "espnSport": "soccer_seriea",
+    "gameId": "401875017",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "11",
+        "wins": "5",
+        "losses": "7",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "13",
+        "pointsAgainst": "20"
+      },
+      "away": {
+        "rank": "13",
+        "wins": "4",
+        "losses": "7",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "16",
+        "pointsAgainst": "20"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 1-1-3",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-22T11:30:00Z",
+          "home": "Genoa",
+          "away": "Torino",
+          "homeScore": 3,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-10-26T11:30:00Z",
+          "home": "Torino",
+          "away": "Genoa",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-02-08T19:45:00Z",
+          "home": "Torino",
+          "away": "Genoa",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-12-07T14:00:00Z",
+          "home": "Genoa",
+          "away": "Torino",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-01-13T14:00:00Z",
+          "home": "Genoa",
+          "away": "Torino",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Lazio",
+    "away": "Atalanta",
+    "date": "2026-12-06T14:00:00.000Z",
+    "league": "Serie A",
+    "sport": "soccer",
+    "espnSport": "soccer_seriea",
+    "gameId": "401875029",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "1",
+        "wins": "11",
+        "losses": "0",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "30",
+        "pointsAgainst": "10"
+      },
+      "away": {
+        "rank": "10",
+        "wins": "5",
+        "losses": "5",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "23",
+        "pointsAgainst": "25"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "LAZ leads series 2-1-2",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-04-22T19:00:00Z",
+          "home": "Atalanta",
+          "away": "Lazio",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2026-03-04T20:00:00Z",
+          "home": "Lazio",
+          "away": "Atalanta",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2026-02-14T17:00:00Z",
+          "home": "Lazio",
+          "away": "Atalanta",
+          "homeScore": 0,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-10-19T16:00:00Z",
+          "home": "Atalanta",
+          "away": "Lazio",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-04-06T16:00:00Z",
+          "home": "Atalanta",
+          "away": "Lazio",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Wolfsburg",
+    "away": "Magdeburg",
+    "date": "2026-12-06T12:30:00.000Z",
+    "league": "2. Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga2",
+    "gameId": "401885038",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "5",
+        "wins": "6",
+        "losses": "2",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "30",
+        "pointsAgainst": "17"
+      },
+      "away": {
+        "rank": "2",
+        "wins": "8",
+        "losses": "3",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "29",
+        "pointsAgainst": "16"
+      }
+    },
+    "h2h": null
+  },
+  {
+    "home": "Sparta Rotterdam",
+    "away": "NEC Nijmegen",
+    "date": "2026-12-05T17:45:00.000Z",
+    "league": "Eredivisie",
+    "sport": "soccer",
+    "espnSport": "soccer_eredivisie",
+    "gameId": "401875523",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "15",
+        "wins": "3",
+        "losses": "8",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "24",
+        "pointsAgainst": "39"
+      },
+      "away": {
+        "rank": "12",
+        "wins": "4",
+        "losses": "6",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "24",
+        "pointsAgainst": "26"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "NEC leads series 2-1-2",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-17T19:00:00Z",
+          "home": "Sparta Rotterdam",
+          "away": "NEC Nijmegen",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-11-29T20:00:00Z",
+          "home": "NEC Nijmegen",
+          "away": "Sparta Rotterdam",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-04-06T12:30:00Z",
+          "home": "Sparta Rotterdam",
+          "away": "NEC Nijmegen",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-12-15T13:30:00Z",
+          "home": "NEC Nijmegen",
+          "away": "Sparta Rotterdam",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-02-24T20:00:00Z",
+          "home": "NEC Nijmegen",
+          "away": "Sparta Rotterdam",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "AZ Alkmaar",
+    "away": "PSV Eindhoven",
+    "date": "2026-12-05T19:00:00.000Z",
+    "league": "Eredivisie",
+    "sport": "soccer",
+    "espnSport": "soccer_eredivisie",
+    "gameId": "401875527",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "5",
+        "wins": "8",
+        "losses": "4",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "31",
+        "pointsAgainst": "20"
+      },
+      "away": {
+        "rank": "1",
+        "wins": "11",
+        "losses": "2",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "50",
+        "pointsAgainst": "17"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "PSV leads series 3-1-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-08-02T16:00:00Z",
+          "home": "PSV Eindhoven",
+          "away": "AZ Alkmaar",
+          "homeScore": 0,
+          "awayScore": 4,
+          "isCompleted": true
+        },
+        {
+          "date": "2026-03-07T19:00:00Z",
+          "home": "PSV Eindhoven",
+          "away": "AZ Alkmaar",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-11-09T15:45:00Z",
+          "home": "AZ Alkmaar",
+          "away": "PSV Eindhoven",
+          "homeScore": 1,
+          "awayScore": 5,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-11T20:00:00Z",
+          "home": "PSV Eindhoven",
+          "away": "AZ Alkmaar",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-10-19T16:45:00Z",
+          "home": "AZ Alkmaar",
+          "away": "PSV Eindhoven",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Fortuna Sittard",
+    "away": "PEC Zwolle",
+    "date": "2026-12-05T20:00:00.000Z",
+    "league": "Eredivisie",
+    "sport": "soccer",
+    "espnSport": "soccer_eredivisie",
+    "gameId": "401875526",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "7",
+        "wins": "6",
+        "losses": "3",
+        "ties": "6",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "22",
+        "pointsAgainst": "22"
+      },
+      "away": {
+        "rank": "13",
+        "wins": "4",
+        "losses": "6",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "17",
+        "pointsAgainst": "26"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "PEC leads series 3-2",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-05-10T14:45:00Z",
+          "home": "Fortuna Sittard",
+          "away": "PEC Zwolle",
+          "homeScore": 3,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-12-13T20:00:00Z",
+          "home": "PEC Zwolle",
+          "away": "Fortuna Sittard",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-26T11:15:00Z",
+          "home": "Fortuna Sittard",
+          "away": "PEC Zwolle",
+          "homeScore": 1,
+          "awayScore": 4,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-11-09T17:45:00Z",
+          "home": "PEC Zwolle",
+          "away": "Fortuna Sittard",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-03-16T17:45:00Z",
+          "home": "Fortuna Sittard",
+          "away": "PEC Zwolle",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Go Ahead Eagles",
+    "away": "FC Twente",
+    "date": "2026-12-06T13:30:00.000Z",
+    "league": "Eredivisie",
+    "sport": "soccer",
+    "espnSport": "soccer_eredivisie",
+    "gameId": "401875525",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "9",
+        "wins": "4",
+        "losses": "5",
+        "ties": "5",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "24",
+        "pointsAgainst": "32"
+      },
+      "away": {
+        "rank": "2",
+        "wins": "9",
+        "losses": "2",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "33",
+        "pointsAgainst": "13"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "TWE leads series 3-1-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-03-08T13:30:00Z",
+          "home": "Go Ahead Eagles",
+          "away": "FC Twente",
+          "homeScore": 1,
+          "awayScore": 4,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-12-14T13:30:00Z",
+          "home": "FC Twente",
+          "away": "Go Ahead Eagles",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-02-02T13:30:00Z",
+          "home": "Go Ahead Eagles",
+          "away": "FC Twente",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-15T17:45:00Z",
+          "home": "Go Ahead Eagles",
+          "away": "FC Twente",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-12-01T13:30:00Z",
+          "home": "FC Twente",
+          "away": "Go Ahead Eagles",
+          "homeScore": 3,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Eintracht Frankfurt",
+    "away": "Werder Bremen",
+    "date": "2026-12-05T17:30:00.000Z",
+    "league": "Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga",
+    "gameId": "401884714",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "7",
+        "wins": "5",
+        "losses": "3",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "20",
+        "pointsAgainst": "23"
+      },
+      "away": {
+        "rank": "6",
+        "wins": "5",
+        "losses": "3",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "25",
+        "pointsAgainst": "20"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "SGE leads series 2-1-2",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-01-16T19:30:00Z",
+          "home": "Werder Bremen",
+          "away": "Eintracht Frankfurt",
+          "homeScore": 3,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-08-23T13:30:00Z",
+          "home": "Eintracht Frankfurt",
+          "away": "Werder Bremen",
+          "homeScore": 4,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-04-05T16:30:00Z",
+          "home": "Werder Bremen",
+          "away": "Eintracht Frankfurt",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-11-23T17:30:00Z",
+          "home": "Eintracht Frankfurt",
+          "away": "Werder Bremen",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-04-05T18:30:00Z",
+          "home": "Eintracht Frankfurt",
+          "away": "Werder Bremen",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Schalke 04",
+    "away": "Borussia Dortmund",
+    "date": "2026-12-06T14:30:00.000Z",
+    "league": "Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga",
+    "gameId": "401884711",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "16",
+        "wins": "1",
+        "losses": "6",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "6",
+        "pointsAgainst": "19"
+      },
+      "away": {
+        "rank": "4",
+        "wins": "7",
+        "losses": "1",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "18",
+        "pointsAgainst": "9"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "DOR leads series 4-0-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2023-03-11T17:30:00Z",
+          "home": "Schalke 04",
+          "away": "Borussia Dortmund",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2022-09-17T13:30:00Z",
+          "home": "Borussia Dortmund",
+          "away": "Schalke 04",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2021-02-20T17:30:00Z",
+          "home": "Schalke 04",
+          "away": "Borussia Dortmund",
+          "homeScore": 0,
+          "awayScore": 4,
+          "isCompleted": true
+        },
+        {
+          "date": "2020-10-24T16:30:00Z",
+          "home": "Borussia Dortmund",
+          "away": "Schalke 04",
+          "homeScore": 3,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2020-05-16T13:30:00Z",
+          "home": "Borussia Dortmund",
+          "away": "Schalke 04",
+          "homeScore": 4,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Paris FC",
+    "away": "Le Mans",
+    "date": "2026-12-05T19:45:00.000Z",
+    "league": "Ligue 1",
+    "sport": "soccer",
+    "espnSport": "soccer_ligue1",
+    "gameId": "401876381",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "2",
+        "wins": "7",
+        "losses": "3",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "21",
+        "pointsAgainst": "11"
+      },
+      "away": {
+        "rank": "13",
+        "wins": "3",
+        "losses": "4",
+        "ties": "6",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "17",
+        "pointsAgainst": "22"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "MNS leads series 1-0",
+      "totalGames": 1,
+      "games": [
+        {
+          "date": "2019-12-21T14:00:00Z",
+          "home": "Paris FC",
+          "away": "Le Mans",
+          "homeScore": 0,
+          "awayScore": 3,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Strasbourg",
+    "away": "Lorient",
+    "date": "2026-12-05T19:45:00.000Z",
+    "league": "Ligue 1",
+    "sport": "soccer",
+    "espnSport": "soccer_ligue1",
+    "gameId": "401876379",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "14",
+        "wins": "4",
+        "losses": "8",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "21",
+        "pointsAgainst": "26"
+      },
+      "away": {
+        "rank": "9",
+        "wins": "5",
+        "losses": "4",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "12",
+        "pointsAgainst": "11"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 2-2-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-04-26T13:00:00Z",
+          "home": "Lorient",
+          "away": "Strasbourg",
+          "homeScore": 2,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-12-14T16:15:00Z",
+          "home": "Strasbourg",
+          "away": "Lorient",
+          "homeScore": 0,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-02-18T12:00:00Z",
+          "home": "Strasbourg",
+          "away": "Lorient",
+          "homeScore": 1,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2023-12-17T14:00:00Z",
+          "home": "Lorient",
+          "away": "Strasbourg",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2023-06-03T19:00:00Z",
+          "home": "Lorient",
+          "away": "Strasbourg",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Troyes",
+    "away": "Lyon",
+    "date": "2026-12-06T14:00:00.000Z",
+    "league": "Ligue 1",
+    "sport": "soccer",
+    "espnSport": "soccer_ligue1",
+    "gameId": "401876377",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "16",
+        "wins": "3",
+        "losses": "7",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "11",
+        "pointsAgainst": "22"
+      },
+      "away": {
+        "rank": "8",
+        "wins": "6",
+        "losses": "4",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "17",
+        "pointsAgainst": "12"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "LYON leads series 5-0",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2023-02-04T18:00:00Z",
+          "home": "Troyes",
+          "away": "Lyon",
+          "homeScore": 1,
+          "awayScore": 3,
+          "isCompleted": true
+        },
+        {
+          "date": "2022-08-19T19:00:00Z",
+          "home": "Lyon",
+          "away": "Troyes",
+          "homeScore": 4,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2022-01-16T16:05:00Z",
+          "home": "Troyes",
+          "away": "Lyon",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2021-09-22T19:00:00Z",
+          "home": "Lyon",
+          "away": "Troyes",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2018-05-06T14:30:00Z",
+          "home": "Lyon",
+          "away": "Troyes",
+          "homeScore": 3,
+          "awayScore": 0,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Tottenham Hotspur",
+    "away": "Arsenal",
+    "date": "2026-12-06T16:30:00.000Z",
+    "league": "Premier League",
+    "sport": "soccer",
+    "espnSport": "soccer_epl",
+    "gameId": "401879209",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "10",
+        "wins": "5",
+        "losses": "4",
+        "ties": "4",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "15",
+        "pointsAgainst": "12"
+      },
+      "away": {
+        "rank": "1",
+        "wins": "9",
+        "losses": "1",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "20",
+        "pointsAgainst": "10"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "ARS leads series 4-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-22T16:30:00Z",
+          "home": "Tottenham Hotspur",
+          "away": "Arsenal",
+          "homeScore": 1,
+          "awayScore": 4,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-11-23T16:30:00Z",
+          "home": "Arsenal",
+          "away": "Tottenham Hotspur",
+          "homeScore": 4,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-07-31T11:30:00Z",
+          "home": "Arsenal",
+          "away": "Tottenham Hotspur",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-15T20:00:00Z",
+          "home": "Arsenal",
+          "away": "Tottenham Hotspur",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-09-15T13:00:00Z",
+          "home": "Tottenham Hotspur",
+          "away": "Arsenal",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Juventus",
+    "away": "Udinese",
+    "date": "2026-12-06T17:00:00.000Z",
+    "league": "Serie A",
+    "sport": "soccer",
+    "espnSport": "soccer_seriea",
+    "gameId": "401875006",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "8",
+        "wins": "6",
+        "losses": "4",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "19",
+        "pointsAgainst": "15"
+      },
+      "away": {
+        "rank": "17",
+        "wins": "2",
+        "losses": "8",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "14",
+        "pointsAgainst": "26"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "JUV leads series 5-0",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-03-14T19:45:00Z",
+          "home": "Udinese",
+          "away": "Juventus",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-12-02T20:00:00Z",
+          "home": "Juventus",
+          "away": "Udinese",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-10-29T17:30:00Z",
+          "home": "Juventus",
+          "away": "Udinese",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-05-18T18:45:00Z",
+          "home": "Juventus",
+          "away": "Udinese",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-11-02T17:00:00Z",
+          "home": "Udinese",
+          "away": "Juventus",
+          "homeScore": 0,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Milan",
+    "away": "Parma",
+    "date": "2026-12-06T19:45:00.000Z",
+    "league": "Serie A",
+    "sport": "soccer",
+    "espnSport": "soccer_seriea",
+    "gameId": "401874995",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "4",
+        "wins": "9",
+        "losses": "1",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "29",
+        "pointsAgainst": "14"
+      },
+      "away": {
+        "rank": "19",
+        "wins": "2",
+        "losses": "9",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "10",
+        "pointsAgainst": "25"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "Series tied 2-2-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-02-22T17:00:00Z",
+          "home": "AC Milan",
+          "away": "Parma",
+          "homeScore": 0,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-11-08T19:45:00Z",
+          "home": "Parma",
+          "away": "AC Milan",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-26T11:30:00Z",
+          "home": "AC Milan",
+          "away": "Parma",
+          "homeScore": 3,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-08-24T16:30:00Z",
+          "home": "Parma",
+          "away": "AC Milan",
+          "homeScore": 2,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2021-04-10T16:00:00Z",
+          "home": "Parma",
+          "away": "AC Milan",
+          "homeScore": 1,
+          "awayScore": 3,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "ADO Den Haag",
+    "away": "Excelsior",
+    "date": "2026-12-06T15:45:00.000Z",
+    "league": "Eredivisie",
+    "sport": "soccer",
+    "espnSport": "soccer_eredivisie",
+    "gameId": "401875529",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "17",
+        "wins": "2",
+        "losses": "9",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "19",
+        "pointsAgainst": "32"
+      },
+      "away": {
+        "rank": "10",
+        "wins": "5",
+        "losses": "7",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "20",
+        "pointsAgainst": "31"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "EXC leads series 5-0",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2025-01-26T11:15:00Z",
+          "home": "Excelsior",
+          "away": "ADO Den Haag",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-08-30T18:00:00Z",
+          "home": "ADO Den Haag",
+          "away": "Excelsior",
+          "homeScore": 0,
+          "awayScore": 5,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-05-25T18:00:00Z",
+          "home": "Excelsior",
+          "away": "ADO Den Haag",
+          "homeScore": 7,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-05-22T16:45:00Z",
+          "home": "ADO Den Haag",
+          "away": "Excelsior",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2022-05-29T16:00:00Z",
+          "home": "ADO Den Haag",
+          "away": "Excelsior",
+          "homeScore": 4,
+          "awayScore": 4,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Elversberg",
+    "away": "VfB Stuttgart",
+    "date": "2026-12-06T16:30:00.000Z",
+    "league": "Bundesliga",
+    "sport": "soccer",
+    "espnSport": "soccer_bundesliga",
+    "gameId": "401884710",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "15",
+        "wins": "4",
+        "losses": "6",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "17",
+        "pointsAgainst": "24"
+      },
+      "away": {
+        "rank": "11",
+        "wins": "4",
+        "losses": "5",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "17",
+        "pointsAgainst": "17"
+      }
+    },
+    "h2h": null
+  },
+  {
+    "home": "Marseille",
+    "away": "Nice",
+    "date": "2026-12-06T19:45:00.000Z",
+    "league": "Ligue 1",
+    "sport": "soccer",
+    "espnSport": "soccer_ligue1",
+    "gameId": "401876383",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "5",
+        "wins": "7",
+        "losses": "5",
+        "ties": "0",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "26",
+        "pointsAgainst": "17"
+      },
+      "away": {
+        "rank": "7",
+        "wins": "6",
+        "losses": "4",
+        "ties": "2",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "21",
+        "pointsAgainst": "16"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "OLM leads series 2-1-2",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-04-26T18:45:00Z",
+          "home": "Marseille",
+          "away": "Nice",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-11-21T19:45:00Z",
+          "home": "Nice",
+          "away": "Marseille",
+          "homeScore": 1,
+          "awayScore": 5,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-01-26T19:45:00Z",
+          "home": "Nice",
+          "away": "Marseille",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-09-14T15:00:00Z",
+          "home": "Marseille",
+          "away": "Nice",
+          "homeScore": 2,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-04-24T19:00:00Z",
+          "home": "Marseille",
+          "away": "Nice",
+          "homeScore": 2,
+          "awayScore": 2,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Venezia",
+    "away": "Sassuolo",
+    "date": "2026-12-07T17:30:00.000Z",
+    "league": "Serie A",
+    "sport": "soccer",
+    "espnSport": "soccer_seriea",
+    "gameId": "401875011",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "20",
+        "wins": "2",
+        "losses": "10",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "8",
+        "pointsAgainst": "25"
+      },
+      "away": {
+        "rank": "18",
+        "wins": "2",
+        "losses": "8",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "16",
+        "pointsAgainst": "31"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "SAS leads series 2-0",
+      "totalGames": 2,
+      "games": [
+        {
+          "date": "2022-03-06T14:00:00Z",
+          "home": "Venezia",
+          "away": "Sassuolo",
+          "homeScore": 1,
+          "awayScore": 4,
+          "isCompleted": true
+        },
+        {
+          "date": "2021-10-23T16:00:00Z",
+          "home": "Sassuolo",
+          "away": "Venezia",
+          "homeScore": 3,
+          "awayScore": 1,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "date": "2026-12-07T19:45:00.000Z",
+    "league": "Serie A",
+    "sport": "soccer",
+    "espnSport": "soccer_seriea",
+    "gameId": "401875107",
+    "injuries": {
+      "home": [],
+      "away": []
+    },
+    "standings": {
+      "home": {
+        "rank": "16",
+        "wins": "2",
+        "losses": "8",
+        "ties": "3",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "17",
+        "pointsAgainst": "29"
+      },
+      "away": {
+        "rank": "12",
+        "wins": "5",
+        "losses": "7",
+        "ties": "1",
+        "winPercent": null,
+        "gamesBehind": null,
+        "pointsFor": "10",
+        "pointsAgainst": "18"
+      }
+    },
+    "h2h": {
+      "source": "seasonseries",
+      "text": "FIO leads series 3-1-1",
+      "totalGames": 5,
+      "games": [
+        {
+          "date": "2026-01-24T17:00:00Z",
+          "home": "Fiorentina",
+          "away": "Cagliari",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-08-24T16:30:00Z",
+          "home": "Cagliari",
+          "away": "Fiorentina",
+          "homeScore": 1,
+          "awayScore": 1,
+          "isCompleted": true
+        },
+        {
+          "date": "2025-04-23T16:30:00Z",
+          "home": "Cagliari",
+          "away": "Fiorentina",
+          "homeScore": 1,
+          "awayScore": 2,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-12-08T11:30:00Z",
+          "home": "Fiorentina",
+          "away": "Cagliari",
+          "homeScore": 1,
+          "awayScore": 0,
+          "isCompleted": true
+        },
+        {
+          "date": "2024-05-23T18:45:00Z",
+          "home": "Cagliari",
+          "away": "Fiorentina",
+          "homeScore": 2,
+          "awayScore": 3,
+          "isCompleted": true
+        }
+      ]
+    }
+  },
+  {
     "home": "Calgary Flames",
     "away": "Washington Capitals",
     "date": "2026-12-05T20:30:00.000Z",
@@ -50,7 +3200,7 @@
         "losses": "17",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "20",
+        "gamesBehind": "22",
         "pointsFor": "76",
         "pointsAgainst": "110"
       },
@@ -60,7 +3210,7 @@
         "losses": "13",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "17",
+        "gamesBehind": "19",
         "pointsFor": "100",
         "pointsAgainst": "97"
       }
@@ -133,7 +3283,7 @@
         "losses": "17",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "23",
+        "gamesBehind": "25",
         "pointsFor": "89",
         "pointsAgainst": "106"
       },
@@ -143,7 +3293,7 @@
         "losses": "8",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "1",
+        "gamesBehind": "3",
         "pointsFor": "118",
         "pointsAgainst": "88"
       }
@@ -169,7 +3319,7 @@
         "losses": "8",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "10",
+        "gamesBehind": "12",
         "pointsFor": "91",
         "pointsAgainst": "83"
       },
@@ -179,7 +3329,7 @@
         "losses": "14",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "20",
+        "gamesBehind": "22",
         "pointsFor": "68",
         "pointsAgainst": "82"
       }
@@ -237,7 +3387,7 @@
         "losses": "10",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "10",
+        "gamesBehind": "12",
         "pointsFor": "85",
         "pointsAgainst": "90"
       },
@@ -247,7 +3397,7 @@
         "losses": "10",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "8",
+        "gamesBehind": "10",
         "pointsFor": "95",
         "pointsAgainst": "86"
       }
@@ -305,7 +3455,7 @@
         "losses": "10",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "10",
+        "gamesBehind": "12",
         "pointsFor": "99",
         "pointsAgainst": "80"
       },
@@ -315,7 +3465,7 @@
         "losses": "16",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "22",
+        "gamesBehind": "24",
         "pointsFor": "73",
         "pointsAgainst": "88"
       }
@@ -382,7 +3532,7 @@
         "losses": "15",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "18",
+        "gamesBehind": "20",
         "pointsFor": "114",
         "pointsAgainst": "114"
       },
@@ -392,7 +3542,7 @@
         "losses": "12",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "18",
+        "gamesBehind": "20",
         "pointsFor": "87",
         "pointsAgainst": "95"
       }
@@ -424,6 +3574,11 @@
     "injuries": {
       "home": [
         {
+          "name": "Jake DeBrusk",
+          "status": "Out",
+          "detail": ""
+        },
+        {
           "name": "Zeev Buium",
           "status": "Out",
           "detail": ""
@@ -440,11 +3595,6 @@
         },
         {
           "name": "Brendan Gallagher",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Guillaume Brisebois",
           "status": "Injured Reserve",
           "detail": ""
         }
@@ -479,7 +3629,7 @@
         "losses": "23",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "32",
+        "gamesBehind": "34",
         "pointsFor": "84",
         "pointsAgainst": "137"
       },
@@ -489,7 +3639,7 @@
         "losses": "11",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "14",
+        "gamesBehind": "16",
         "pointsFor": "93",
         "pointsAgainst": "97"
       }
@@ -557,7 +3707,7 @@
         "losses": "11",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "13",
+        "gamesBehind": "15",
         "pointsFor": "95",
         "pointsAgainst": "90"
       },
@@ -567,7 +3717,7 @@
         "losses": "16",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "20",
+        "gamesBehind": "22",
         "pointsFor": "75",
         "pointsAgainst": "111"
       }
@@ -644,7 +3794,7 @@
         "losses": "10",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "12",
+        "gamesBehind": "14",
         "pointsFor": "87",
         "pointsAgainst": "84"
       },
@@ -654,7 +3804,7 @@
         "losses": "17",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "18",
+        "gamesBehind": "20",
         "pointsFor": "86",
         "pointsAgainst": "125"
       }
@@ -715,7 +3865,7 @@
         "losses": "11",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "13",
+        "gamesBehind": "15",
         "pointsFor": "95",
         "pointsAgainst": "90"
       },
@@ -725,7 +3875,7 @@
         "losses": "8",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "10",
+        "gamesBehind": "12",
         "pointsFor": "91",
         "pointsAgainst": "83"
       }
@@ -810,7 +3960,7 @@
         "losses": "17",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "23",
+        "gamesBehind": "25",
         "pointsFor": "89",
         "pointsAgainst": "106"
       },
@@ -820,7 +3970,7 @@
         "losses": "17",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "18",
+        "gamesBehind": "20",
         "pointsFor": "86",
         "pointsAgainst": "125"
       }
@@ -852,6 +4002,11 @@
     "injuries": {
       "home": [
         {
+          "name": "Jake DeBrusk",
+          "status": "Out",
+          "detail": ""
+        },
+        {
           "name": "Zeev Buium",
           "status": "Out",
           "detail": ""
@@ -868,11 +4023,6 @@
         },
         {
           "name": "Brendan Gallagher",
-          "status": "Injured Reserve",
-          "detail": ""
-        },
-        {
-          "name": "Guillaume Brisebois",
           "status": "Injured Reserve",
           "detail": ""
         }
@@ -907,7 +4057,7 @@
         "losses": "23",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "32",
+        "gamesBehind": "34",
         "pointsFor": "84",
         "pointsAgainst": "137"
       },
@@ -917,7 +4067,7 @@
         "losses": "9",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "10",
+        "gamesBehind": "12",
         "pointsFor": "83",
         "pointsAgainst": "74"
       }
@@ -980,7 +4130,7 @@
         "losses": "13",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "22",
+        "gamesBehind": "24",
         "pointsFor": "77",
         "pointsAgainst": "86"
       },
@@ -990,7 +4140,7 @@
         "losses": "12",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "11",
+        "gamesBehind": "13",
         "pointsFor": "104",
         "pointsAgainst": "111"
       }
@@ -1044,28 +4194,28 @@
     "standings": {
       "home": {
         "rank": "1",
-        "wins": "20",
+        "wins": "21",
         "losses": "5",
         "ties": null,
         "winPercent": null,
         "gamesBehind": "-",
-        "pointsFor": "113",
-        "pointsAgainst": "76"
+        "pointsFor": "115",
+        "pointsAgainst": "77"
       },
       "away": {
         "rank": "13",
         "wins": "10",
-        "losses": "15",
+        "losses": "16",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "19",
-        "pointsFor": "80",
-        "pointsAgainst": "105"
+        "gamesBehind": "21",
+        "pointsFor": "81",
+        "pointsAgainst": "107"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "MIN leads series 1-0",
+      "text": "MIN wins series 2-0",
       "totalGames": 1,
       "games": [
         {
@@ -1121,28 +4271,28 @@
     "standings": {
       "home": {
         "rank": "3",
-        "wins": "17",
+        "wins": "18",
         "losses": "7",
         "ties": null,
         "winPercent": null,
         "gamesBehind": "6",
-        "pointsFor": "106",
-        "pointsAgainst": "89"
+        "pointsFor": "109",
+        "pointsAgainst": "91"
       },
       "away": {
         "rank": "9",
         "wins": "14",
-        "losses": "11",
+        "losses": "12",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "13",
-        "pointsFor": "94",
-        "pointsAgainst": "98"
+        "gamesBehind": "15",
+        "pointsFor": "96",
+        "pointsAgainst": "101"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "VGK leads series 1-0",
+      "text": "VGK leads series 2-0",
       "totalGames": 1,
       "games": [
         {
@@ -1168,7 +4318,7 @@
       "home": [
         {
           "name": "Warren Foegele",
-          "status": "Day-To-Day",
+          "status": "Out",
           "detail": ""
         },
         {
@@ -1178,6 +4328,11 @@
         }
       ],
       "away": [
+        {
+          "name": "Emil Lilleberg",
+          "status": "Out",
+          "detail": ""
+        },
         {
           "name": "Sam O'Reilly",
           "status": "Out",
@@ -1197,39 +4352,34 @@
           "name": "Anthony Cirelli",
           "status": "Out",
           "detail": ""
-        },
-        {
-          "name": "Brandon Hagel",
-          "status": "Injured Reserve",
-          "detail": ""
         }
       ]
     },
     "standings": {
       "home": {
         "rank": "3",
-        "wins": "18",
+        "wins": "19",
         "losses": "9",
         "ties": null,
         "winPercent": null,
         "gamesBehind": "6",
-        "pointsFor": "96",
+        "pointsFor": "100",
         "pointsAgainst": "88"
       },
       "away": {
         "rank": "5",
         "wins": "17",
-        "losses": "8",
+        "losses": "9",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "9",
+        "gamesBehind": "11",
         "pointsFor": "91",
-        "pointsAgainst": "79"
+        "pointsAgainst": "83"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "OTT leads series 1-0",
+      "text": "OTT leads series 2-0",
       "totalGames": 1,
       "games": [
         {
@@ -1314,19 +4464,19 @@
         "losses": "12",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "14",
-        "pointsFor": "82",
-        "pointsAgainst": "78"
+        "gamesBehind": "15",
+        "pointsFor": "85",
+        "pointsAgainst": "82"
       },
       "away": {
         "rank": "4",
-        "wins": "18",
+        "wins": "19",
         "losses": "7",
         "ties": null,
         "winPercent": null,
         "gamesBehind": "7",
-        "pointsFor": "116",
-        "pointsAgainst": "77"
+        "pointsFor": "120",
+        "pointsAgainst": "80"
       }
     },
     "h2h": null
@@ -1383,13 +4533,13 @@
     "standings": {
       "home": {
         "rank": "1",
-        "wins": "21",
+        "wins": "22",
         "losses": "4",
         "ties": null,
         "winPercent": null,
         "gamesBehind": "-",
-        "pointsFor": "113",
-        "pointsAgainst": "61"
+        "pointsFor": "117",
+        "pointsAgainst": "64"
       },
       "away": {
         "rank": "12",
@@ -1397,9 +4547,9 @@
         "losses": "15",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "19",
-        "pointsFor": "91",
-        "pointsAgainst": "100"
+        "gamesBehind": "20",
+        "pointsFor": "94",
+        "pointsAgainst": "104"
       }
     },
     "h2h": null
@@ -1470,19 +4620,19 @@
         "losses": "10",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "12",
+        "gamesBehind": "14",
         "pointsFor": "87",
         "pointsAgainst": "84"
       },
       "away": {
         "rank": "4",
-        "wins": "18",
+        "wins": "19",
         "losses": "7",
         "ties": null,
         "winPercent": null,
         "gamesBehind": "7",
-        "pointsFor": "116",
-        "pointsAgainst": "77"
+        "pointsFor": "120",
+        "pointsAgainst": "80"
       }
     },
     "h2h": null
@@ -1548,7 +4698,7 @@
         "losses": "12",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "18",
+        "gamesBehind": "20",
         "pointsFor": "87",
         "pointsAgainst": "95"
       },
@@ -1558,7 +4708,7 @@
         "losses": "11",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "14",
+        "gamesBehind": "16",
         "pointsFor": "93",
         "pointsAgainst": "97"
       }
@@ -1606,19 +4756,19 @@
         "losses": "15",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "18",
+        "gamesBehind": "20",
         "pointsFor": "114",
         "pointsAgainst": "114"
       },
       "away": {
         "rank": "9",
         "wins": "14",
-        "losses": "11",
+        "losses": "12",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "13",
-        "pointsFor": "94",
-        "pointsAgainst": "98"
+        "gamesBehind": "15",
+        "pointsFor": "96",
+        "pointsAgainst": "101"
       }
     },
     "h2h": {
@@ -1703,7 +4853,7 @@
         "losses": "16",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "20",
+        "gamesBehind": "22",
         "pointsFor": "75",
         "pointsAgainst": "111"
       },
@@ -1713,7 +4863,7 @@
         "losses": "7",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "2",
+        "gamesBehind": "4",
         "pointsFor": "116",
         "pointsAgainst": "92"
       }
@@ -1754,7 +4904,7 @@
       "away": [
         {
           "name": "Warren Foegele",
-          "status": "Day-To-Day",
+          "status": "Out",
           "detail": ""
         },
         {
@@ -1771,18 +4921,18 @@
         "losses": "10",
         "ties": null,
         "winPercent": null,
-        "gamesBehind": "10",
+        "gamesBehind": "12",
         "pointsFor": "85",
         "pointsAgainst": "90"
       },
       "away": {
         "rank": "3",
-        "wins": "18",
+        "wins": "19",
         "losses": "9",
         "ties": null,
         "winPercent": null,
         "gamesBehind": "6",
-        "pointsFor": "96",
+        "pointsFor": "100",
         "pointsAgainst": "88"
       }
     },
@@ -1972,6 +5122,16 @@
     "injuries": {
       "home": [
         {
+          "name": "Paul Reed",
+          "status": "Day-To-Day",
+          "detail": ""
+        },
+        {
+          "name": "Javonte Green",
+          "status": "Out",
+          "detail": ""
+        },
+        {
           "name": "Cade Cunningham",
           "status": "Out",
           "detail": ""
@@ -1991,29 +5151,29 @@
     },
     "standings": {
       "home": {
-        "rank": "3",
-        "wins": "14",
-        "losses": "7",
-        "ties": null,
-        "winPercent": ".667",
-        "gamesBehind": "2.5",
-        "pointsFor": "2341",
-        "pointsAgainst": "2217"
-      },
-      "away": {
         "rank": "5",
         "wins": "14",
         "losses": "8",
         "ties": null,
         "winPercent": ".636",
         "gamesBehind": "3",
-        "pointsFor": "2443",
-        "pointsAgainst": "2265"
+        "pointsFor": "2444",
+        "pointsAgainst": "2334"
+      },
+      "away": {
+        "rank": "3",
+        "wins": "15",
+        "losses": "8",
+        "ties": null,
+        "winPercent": ".652",
+        "gamesBehind": "2.5",
+        "pointsFor": "2560",
+        "pointsAgainst": "2368"
       }
     },
     "h2h": {
       "source": "seasonseries",
-      "text": "DET leads series 1-0",
+      "text": "Series tied 1-1",
       "totalGames": 1,
       "games": [
         {
@@ -2471,24 +5631,14 @@
           "detail": "Soreness"
         },
         {
-          "name": "Darius Garland",
-          "status": "Day-To-Day",
-          "detail": "Soreness"
-        },
-        {
-          "name": "Brandon Ingram",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
-          "name": "Rui Hachimura",
-          "status": "Day-To-Day",
-          "detail": ""
-        },
-        {
           "name": "Bradley Beal",
           "status": "Out",
           "detail": "Inflammation"
+        },
+        {
+          "name": "Jordan Miller",
+          "status": "Out",
+          "detail": "Surgery"
         }
       ]
     },
