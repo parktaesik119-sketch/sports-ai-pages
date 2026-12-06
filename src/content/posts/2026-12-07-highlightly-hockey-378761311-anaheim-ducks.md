@@ -19,7 +19,7 @@ summary: "애너하임 덕스는 홈에서 직전 경기 7대 4 대승으로 분
 homeRecent: "[{\"date\":\"26.12.05\",\"home\":\"애너하임 덕스\",\"away\":\"시애틀 크라켄\",\"score\":\"7-4\",\"result\":\"🟢승\"},{\"date\":\"26.12.02\",\"home\":\"애너하임 덕스\",\"away\":\"미네소타 와일드\",\"score\":\"4-5\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"LA 킹스\",\"away\":\"애너하임 덕스\",\"score\":\"5-4\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"애너하임 덕스\",\"away\":\"LA 킹스\",\"score\":\"3-5\",\"result\":\"🔴패\"},{\"date\":\"26.11.26\",\"home\":\"애너하임 덕스\",\"away\":\"산호세 샤크스\",\"score\":\"7-0\",\"result\":\"🟢승\"}]"
 awayRecent: "[{\"date\":\"26.12.03\",\"home\":\"유타 매머드\",\"away\":\"위니펙 제츠\",\"score\":\"6-5\",\"result\":\"🔴패\"},{\"date\":\"26.12.01\",\"home\":\"위니펙 제츠\",\"away\":\"시카고 블랙호크스\",\"score\":\"2-3\",\"result\":\"🔴패\"},{\"date\":\"26.11.29\",\"home\":\"뉴저지 데블스\",\"away\":\"위니펙 제츠\",\"score\":\"2-1\",\"result\":\"🔴패\"},{\"date\":\"26.11.28\",\"home\":\"뉴욕 아일런더스\",\"away\":\"위니펙 제츠\",\"score\":\"1-3\",\"result\":\"🟢승\"},{\"date\":\"26.11.26\",\"home\":\"보스턴 브루인스\",\"away\":\"위니펙 제츠\",\"score\":\"2-4\",\"result\":\"🟢승\"}]"
 injuryHome: "A.J. Greer[주요](Injured Reserve)"
-injuryAway: "없음"
+injuryAway: "Dylan DeMelo[주요](Injured Reserve) | Vladislav Namestnikov[주요](Injured Reserve - Not Specified) | Nick Bjugstad[주요](Injured Reserve - Surgery)"
 homeLineup: "[\"선발투수 L. Dostal|https://a.espncdn.com/i/headshots/mlb/players/full/4588165.png\"]"
 awayLineup: "[\"선발투수 S. Skinner|https://a.espncdn.com/i/headshots/mlb/players/full/4268767.png\"]"
 homeFormation: ""
